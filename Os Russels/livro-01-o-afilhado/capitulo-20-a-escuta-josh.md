@@ -80,7 +80,7 @@ Ela pousou a caneca. Devagar.
 
 Ele quase riu. Segurou. Ela viu que ele segurou, e isso pareceu dar coragem a ela, porque se inclinou um pouco sobre a mesa.
 
-— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ser o que... — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
+— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ser... você sabe o que — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
 
 — Amigos?
 
@@ -154,9 +154,11 @@ Aurora olhou para a mesa um momento. Ela sabia o que era não ter lugar. A mesti
 
 O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha chamado aquilo de coragem. Lá, estudar era só o que sobrava pra ele fazer, já que não tinha lugar pra ele na terra.
 
-— Obrigado. — A voz falhou no meio da palavra. Ele pigarreou, tentando disfarçar. — É o café.
+Josh ficou um segundo sem reação, pego de surpresa.
 
-— O café está fraco, Josh. Está horrível, mas está fraco.
+— Obrigado — disse, baixo, surpreso com o próprio elogio. A voz falhou no meio da palavra, e ele pigarreou, sem graça, tentando disfarçar.
+
+— É o café, Josh? — Aurora riu. — O café está fraco. Não acho que seja ele te deixando rouco assim.
 
 Ele escondeu a cara na caneca, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
 
@@ -240,13 +242,15 @@ Aurora não respondeu. Josh percebeu, tarde, que tinha dito sobre ela uma coisa 
 
 — A minha mãe é a pessoa mais difícil de explicar que eu conheço. Eu vou precisar de mais café.
 
-— Desse café?
+— Desse café? — Aurora ergueu uma sobrancelha.
 
-— De qualquer café.
+Josh riu, tímido.
+
+— De qualquer café. Esse aí que eu fiz não teve jeito.
 
 Aurora levantou, foi até o fogão, e dessa vez procurou ela mesma. Achou o pote certo atrás de um saco de farinha, onde a Fru Larsen escondia de quem não merecia, e fez outro bule. Josh olhou as costas dela enquanto ela media o pó. Era a primeira vez em cinco meses que ele olhava para Aurora sem precisar fingir que olhava para outra coisa. Ela virou a cabeça no meio do gesto e pegou o olhar dele no ar. A cor subiu pelo pescoço dela, do lado direito primeiro. Nenhum dos dois desviou. Foi ela quem voltou para o café, e voltou depressa.
 
-Amigos, Josh repetiu para si mesmo. Como é que ele ia ser amigo daquela mulher? Ele tinha acabado de beijá-la contra uma estante. Ela o atraía de um jeito que ele não sabia explicar, e agora ria assim, na frente dele, pedindo amizade. Ele não ia aguentar. Mais cedo ou mais tarde, ia perder a cabeça.
+Amigos, Josh repetiu para si mesmo. Como é que ele ia ser amigo daquela moça? Ele tinha acabado de beijá-la contra uma estante. Ela o atraía de um jeito que ele não sabia explicar, e agora ria assim, na frente dele, pedindo amizade. Ele não ia aguentar. Mais cedo ou mais tarde, ia perder a cabeça.
 
 Ela encheu a caneca dele. Sentou. As orelhas ainda estavam vermelhas.
 
@@ -318,7 +322,7 @@ Ela parou na porta. Olhou para ele por cima do ombro.
 
 Teve uma pausa antes do *amigo*. Pequena. Ele ouviu.
 
-E saiu.
+E ela saiu.
 
 O cheiro dela ficou. Morno, de cama recém-deixada, mais fundo do que de costume. Josh ficou parado no meio da cozinha com as mãos abertas ao longo do corpo, e o corpo dele queria uma coisa só, simples e inteira: ir atrás, alcançar o pulso dela no corredor, puxar de volta. Não foi. Antes daquela madrugada ele só imaginava. Agora sabia como era. E saber, ele estava descobrindo, era muito pior do que imaginar, porque o que a gente imagina ainda dá pra negar.
 
@@ -332,7 +336,7 @@ Apagou a vela. Subiu.
 
 A estante grande do canto leste ficava de lado para a janela e deixava, entre ela e a parede, um corredorzinho onde ele tinha se acostumado a sentar no chão com o livro do dia. Da porta, ninguém via quem estivesse ali. Ele tinha descoberto isso no segundo mês e guardado a descoberta como quem guarda um esconderijo de criança.
 
-Abriu o Grotius que o padrinho tinha posto na lista da semana. Leu a primeira página duas vezes. Não entrou uma palavra. Entrava a cozinha. Entrava *amigo*, com a pausa antes.
+Abriu o Grotius que o padrinho tinha posto na lista da semana. Leu a primeira página duas vezes. Não entrou uma palavra. Entrava a cozinha. Entrava *amigo*, com a pausa antes. Ele não conseguia se concentrar: só pensava no beijo, e no fato de Aurora ter colocado os dois no patamar de amigos. Como manter a compostura? Como manter essa imagem de amizade, se tudo o que ele queria era voltar à boca dela?
 
 Foi quando a porta abriu. Sem cuidado nenhum. Os passos firmes de Raj, de sapato, e atrás os de Eleonora, mais leves. E a voz dela já no meio de uma frase, num tom que Josh nunca tinha ouvido nela:
 
@@ -374,7 +378,7 @@ Atrás da estante, Josh apertou os punhos. Estava ouvindo o que não tinha o dir
 
 — Então os Lundgren.
 
-— A senhora Lundgren me adora, mas tem três filhas casadoiras e nenhum canto pra uma quarta moça. E mora a vinte minutos daqui. Vinte minutos não é distância, Raj.
+— A senhora Lundgren me adora, mas já tem três filhas em idade de casar e nenhum canto pra mais uma moça. E mora a vinte minutos daqui. Vinte minutos não é distância, Raj.
 
 — A Karoline.
 
