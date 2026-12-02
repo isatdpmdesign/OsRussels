@@ -48,7 +48,7 @@ completo das decisões está em `producao-audiolivro.md` (nesta mesma pasta).
   personagem. Pode cortar enchimento; **não muda trama nem fala**.
 - **Ler é diferente de ouvir: mastigar o contexto.** Quem ouve não volta a página.
   - **Vinheta** em todo capítulo: "Você está ouvindo O Afilhado. Uma produção
-    Romance no Bolso. Capítulo N: título." Sem "fim do capítulo" no encerramento.
+    Romance no Bolso. Capítulo N: título." **Encerramento (regra revista, 02/12):** a autora pediu de volta o fechamento — "Fim do capítulo N. O Afilhado continua no capítulo N+1." (derruba a regra anterior de não ter "fim do capítulo").
   - **Abertura:** de quem é o POV, onde está e o que aconteceu antes que importa
     ("Este capítulo volta aos olhos de Aurora. No capítulo anterior…").
   - **Primeira aparição** de cada pessoa no capítulo: quem é ("Helle, a criada";
@@ -280,6 +280,8 @@ degrau que range (cap 19).
 6. Regra nova da autora vira linha neste arquivo e em `producao-audiolivro.md`.
 
 ## Pronúncia (escrever como se fala)
+
+| Jutlândia | **Jutelândia** | saía "Diutilândia" |
 
 Mapa completo do que foi usado nos capítulos 1 a 19. A coluna da esquerda é como
 está no livro; a do meio é como se escreve no roteiro de áudio.
