@@ -101,7 +101,7 @@ def gera(bid, sufixo=""):
                 {"speaker": f, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ[f]}}} for f in sorted({f for _, f, _ in linhas})]}}}}
     req = f"{OUT}/{bid}{sufixo}.req"; js = f"{OUT}/{bid}{sufixo}.json"; json.dump(body, open(req, "w"))
     k = os.environ.get("GKEY"); u = URL + ("?key=" + k if k else "")
-    for t in range(3):
+    for t in range(5):
         subprocess.run(["curl", "-sS", "-X", "POST", u, "-H", "Content-Type: application/json", "-d", "@" + req, "-o", js], timeout=300)
         d = json.load(open(js))
         try:
@@ -201,10 +201,12 @@ if __name__ == "__main__":
             a = sf.read(f"{OUT}/{bid}.wav", dtype="float32")[0]
         else:
             a = None
+            falhou = False
             for t in range(1, takes + 1):
                 x = gera(bid, f".t{t}" if takes > 1 else "")
-                if x is None: print("ABORT", bid); sys.exit(1)
+                if x is None: print("FALHOU, pulando bloco", bid); falhou = True; break
                 if a is None: a = x
+            if falhou: continue  # segue pros próximos blocos em vez de matar o processo inteiro
             if takes > 1: sf.write(f"{OUT}/{bid}.wav", a, SR)
         if not recorta(bid, a) or so_recorte: continue
         for tent in range(3):  # timbre e o nome "Aurora": refaz o bloco se falhar
