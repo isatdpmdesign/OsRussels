@@ -311,6 +311,10 @@ if __name__ == "__main__":
                 a = apply_af(a, slug + "_lento", "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.4,atempo=0.92")
         elif vk == "N" and os.path.exists(pf):
             a = load(pf); src="cache_p"
+        elif slug in _P:
+            # fala pertence a um diálogo contínuo e ainda não foi gerada em bloco: NUNCA gerar solo
+            # aqui (perde o contexto emocional). Rodar blocos20.py para o bloco correspondente primeiro.
+            print("FALTA BLOCO para", slug, "— rode blocos20.py antes de continuar"); break
         else:
             a = tts(slug, V[vk], text)
             if a is None: print("ABORT em", slug); break
