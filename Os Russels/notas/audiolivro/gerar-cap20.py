@@ -96,7 +96,7 @@ SEG = [
  ('r031', 'JOSH', 'Amigos, então', 0.25),
  ('r032', 'N', 'Aurora estendeu a mão por cima da mesa, formal, de fechar negócio. Josh olhou para a mão, olhou para ela, e apertou. Apertou rápido, e soltou mais rápido ainda.', 0.3),
  ('r033', 'AU', 'Muito bem. Então, como sua amiga, eu preciso te dizer uma coisa.', 0.25),
- ('r034', 'JOSH', 'O quê?', 0.25),
+ ('r034', 'JOSH', 'O quê, Aurôra?', 0.25),
  ('r035', 'AU', 'Esse café está horrível.', 0.25),
  ('r036', 'N', 'Ele olhou para ela. Ela manteve a cara séria por um, dois segundos, e perdeu.', 0.3),
  ('r037', 'JOSH', 'Eu achei o pó no armário pequeno', 0.25),
