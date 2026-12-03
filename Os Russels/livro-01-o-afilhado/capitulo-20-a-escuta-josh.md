@@ -156,9 +156,17 @@ O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha cham
 
 Josh ficou um segundo sem reação, pego de surpresa.
 
-— Obrigado — disse, baixo, surpreso com o próprio elogio. A voz falhou no meio da palavra, e ele pigarreou, sem graça, tentando disfarçar.
+— Co... coragem? — A voz raspou no meio da palavra. Ele pigarreou, alto, tentando disfarçar. — Desculpa. É o café. Está forte.
 
-— É o café, Josh? — Aurora riu. — O café está fraco. Não acho que seja ele te deixando rouco assim.
+— O café está fraco, Josh.
+
+Aurora deu uma risadinha curta.
+
+— Eu sei. Está péssimo, na verdade. — Ele sorriu, meio sem graça. — É que eu fui pego de surpresa.
+
+Desviou o olhar para a caneca. Aurora olhou para baixo, sorrindo, sem dizer nada.
+
+— Obrigado — disse Josh. — De verdade.
 
 Ele escondeu a cara na caneca, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
 
