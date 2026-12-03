@@ -37,9 +37,10 @@ FAIXAS = {
         "honesto, até ceder e aceitar ser amigo dela. Depois, com o café ruim que ele mesmo fez, o gelo quebra: ela faz "
         "piada, e os dois riem de verdade, uma risada genuína, sonora, espontânea, não contida — é a primeira vez em cinco "
         "meses que eles riem assim um com o outro."),
- "K2": ("r047", "r065", "Cozinha, de madrugada, agora como amigos. " + AU + "Ela pergunta por que ele foi estudar; ele explica "
-        "com calma e sinceridade, um pouco desarmado. Quando ela fala em coragem, ele fica visivelmente surpreso e comovido, "
-        "e o obrigado sai rouco, baixo, emocionado — ele tenta disfarçar culpando o café, e ela ri, sem maldade."),
+ "K2": ("r047", "r064j", "Cozinha, de madrugada, agora como amigos. " + AU + "Ela pergunta por que ele foi estudar; ele explica "
+        "com calma e sinceridade, um pouco desarmado. Quando ela fala em coragem, ele se engasga de leve, a voz raspa, e ele "
+        "tenta se desculpar culpando o café. Ela corrige, rindo baixinho; ele ri de si mesmo, sem graça, e agradece de "
+        "verdade, mais sério dessa vez."),
  "K3": ("r067", "r108", "Cozinha, de madrugada. " + AU + "Ele fala dos irmãos com carinho e humor, rindo de si mesmo; ela ri "
         "alto, de verdade, várias vezes — risadas genuínas, sonoras, à vontade, às vezes ela ri tanto que quase não "
         "consegue falar — e provoca. Na cadeira vazia do pai dele e do irmão dela, os dois ficam sérios por um momento, e "
