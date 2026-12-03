@@ -48,7 +48,7 @@ A vela estalou. Lá fora, um cachorro da rua latiu duas vezes e desistiu.
 
 — Josh. — Ela respirou. — Posso te fazer uma pergunta?
 
-Ele girou a caneca entre as mãos.
+Ele rodou a caneca nas mãos.
 
 — Depende. — Tentou sorrir, e o sorriso saiu pela metade. — Da última vez que você me pediu pra fazer uma pergunta, você pediu pra ser beijada. E te beijar, Aurora... definitivamente não foi uma boa ideia.
 
@@ -80,7 +80,7 @@ Ela pousou a caneca. Devagar.
 
 Ele quase riu. Segurou. Ela viu que ele segurou, e isso pareceu dar coragem a ela, porque se inclinou um pouco sobre a mesa.
 
-— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ser... você sabe o que — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
+— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ficar... — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
 
 — Amigos?
 
