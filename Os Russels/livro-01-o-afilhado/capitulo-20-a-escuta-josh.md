@@ -154,19 +154,19 @@ Aurora olhou para a mesa um momento. Ela sabia o que era não ter lugar. A mesti
 
 O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha chamado aquilo de coragem. Lá, estudar era só o que sobrava pra ele fazer, já que não tinha lugar pra ele na terra.
 
-Josh ficou um segundo sem reação, pego de surpresa.
+Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz saiu rouca.
 
-— Co... coragem? — A voz raspou no meio da palavra. Ele pigarreou, alto, tentando disfarçar. — Desculpa. É o café. Está forte.
+— Co... coragem?
 
-— O café está fraco, Josh.
+Pigarreou, tentando disfarçar.
 
-Aurora deu uma risadinha curta.
+— Desculpa. É o café. Está forte.
 
-— Eu sei. Está péssimo, na verdade. — Ele sorriu, meio sem graça. — É que eu fui pego de surpresa.
+— O café está fraco, Josh — ela riu, baixinho.
 
-Desviou o olhar para a caneca. Aurora olhou para baixo, sorrindo, sem dizer nada.
+Ele riu também, sem graça, e desviou o olhar para a caneca.
 
-— Obrigado — disse Josh. — De verdade.
+— Obrigado. De verdade.
 
 Ele escondeu a cara na caneca, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
 
