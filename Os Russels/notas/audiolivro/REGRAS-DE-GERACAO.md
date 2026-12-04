@@ -366,6 +366,28 @@ está no livro; a do meio é como se escreve no roteiro de áudio.
 - **Raj fica fora do bloco**: as vozes do Raj e do Josh são próximas e o modelo
   troca os dois.
 
+## Lições do cap 20 (escuta da autora, 04/12)
+
+- **Encerramento:** "Você acaba de ouvir o capítulo N de O Afilhado, uma produção
+  Romance no Bolso. Continue ouvindo no capítulo N+1."
+- **Cache velho:** o gerador reaproveita `{slug}.seg.wav` sem conferir o texto. Mudou
+  o texto de um slug → apagar o cache dele. Slug de bloco → apagar o bloco
+  (`blocos/Kx.y.*`) e regerar pelo `blocosNN.py`, nunca solo.
+- **Cauda inventada:** fala longa pode terminar com palavras que não estão no texto
+  e um silêncio longo (cap 20: "Nada... amigo dela" depois de "nem se eu quiser").
+  Conferir o fim de toda fala com mais de 4 s; se sobrar, cortar o áudio no fim
+  da última palavra certa.
+- **Josh em carta/fala longa afina:** prefixo `JCP` ("Diga com voz de rapaz de vinte
+  e um anos, grave e calma, lendo baixinho uma carta para a mãe:"). Medir o tom
+  (≤ 118 Hz).
+- **Pronúncia:** Berta → **Bérta** (saía "Berto").
+- **Sons gravados (risada, pigarro, risadinha):** ElevenLabs, efeito sonoro, 4
+  opções por prompt; a autora escolhe. Entram no roteiro como
+  `('slug', 'SFX', 'sfx/arquivo.wav', pausa)`. Risada do Josh: pedir "21-year-old,
+  ordinary youthful masculine laugh, not a teenager, not an old man, not feminine".
+- **Recorte para a autora ouvir:** sempre em segundos (`-ss 470`), nunca "7:50"
+  passado por variável de shell.
+
 ## Formato de entrega (Spotify)
 
 - **MP3 CBR 192 kbps, 44,1 kHz, mono**, a partir do `capNN-completo.wav` (nunca
