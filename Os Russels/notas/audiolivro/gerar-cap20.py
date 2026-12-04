@@ -60,6 +60,7 @@ J = "Diga com voz masculina grave e firme, de um homem de vinte e um anos: "
 BR = "Diga em português do Brasil, com sotaque brasileiro: "
 AI = "Diga em português do Brasil, com sotaque brasileiro, num tom sincero e contido, sem animação: "
 ELP = "Diga com voz de senhora madura, grave e contida: "
+JCP = "Diga com voz de rapaz de vinte e um anos, grave e calma, lendo baixinho uma carta para a mãe: "
 VB = "Diga em português do Brasil, com sotaque brasileiro, com alegria espontânea: "
 P1 = "Diga com voz de homem jovem, grave, baixa e aveludada, calma, sem animação: "
 INT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ref-josh-aurora-intenso.wav")
@@ -129,14 +130,12 @@ SEG = [
  ('r062', 'AU', 'Pra você isso deve parecer simples, Josh. Pra mim parece coragem.', 0.25),
  ('r063', 'N', 'O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha chamado aquilo de coragem. Lá, estudar era só o que sobrava pra ele fazer, já que não tinha lugar pra ele na terra. Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz saiu rouca.', 0.2),
  ('r064', 'JOSH', 'Coragem?', 0.1),
- ('r064g', 'SFX', 'sfx/trim_throat1.wav', 0.15),
- ('r064b', 'N', 'Pigarreou, tentando disfarçar.', 0.2),
+ ('r064b', 'N', 'A voz raspou. Ele pigarreou alto, tentando disfarçar.', 0.1),
+ ('r064g', 'SFX', 'sfx/trim_throat1.wav', 0.25),
  ('r064c', 'JOSH', 'Desculpa. É o café. Está forte.', 0.25),
  ('r064d', 'AU', 'O café está fraco, Josh.', 0.1),
  ('r064g2', 'SFX', 'sfx/trim_giggle_o2.wav', 0.2),
- ('r064e', 'N', 'Aurora olhou para baixo sem dizer nada.', 0.3),
- ('r064j', 'JOSH', 'Obrigado. De verdade.', 0.25),
- ('r064i', 'N', 'Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.', 0.3),
+ ('r064i', 'N', 'Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido ela rir assim nenhuma vez em cinco meses.', 0.3),
  ('r066', 'N', 'Amigos, Josh pensou. Aquilo ia ser muito mais difícil do que ele imaginava.', 0.3),
  ('r067', 'AU', 'Tá. Agora me conta dos seus irmãos', 0.25),
  ('r068', 'N', 'Ele sorriu, e sabia exatamente qual sorriso era, porque tinha nome.', 0.3),
@@ -295,9 +294,10 @@ SEG = [
  ('r218', 'RAJ', 'Muita gente, no seu lugar, teria mentido. Por isso eu reparei.', 0.25),
  ('r219', 'N', 'Josh apertou a mão do padrinho. Eleonora não se mexeu. Continuou com a mão no encosto da poltrona, olhando para ele. E quando Josh virou para sair, encontrou os olhos da madrinha por um instante e leu neles a frase que ela nunca ia dizer: eu não te conheço tão bem quanto eu achava. E eu vou prestar atenção. Ele assentiu de leve para ela, sem que Ráge visse. Eu sei que a senhora desconfia. Eu não vou explicar. E a senhora vai esperar. Ela não devolveu o gesto. Josh saiu da biblioteca, fechou a porta sem barulho e subiu para o quarto leste. Sentou na escrivaninha, pegou papel, pena e tinteiro, e a pena ficou parada na folha um bom tempo. O padrinho ia escrever a carta de verdade, com o convite e a formalidade. A dele era outra.', 0.3),
  ('r220', 'JOSH', 'Mãe, Quando esta carta chegar, o padrinho já vai ter escrito à senhora com tudo organizado, então eu não vou repetir. Vou escrever o que ele não vai. A Aurôra vem pra Sorô. A filha dele. Vem com a prima, a Vibêke, ficam duas semanas, e eu vou junto. Por um motivo que não me cabe contar nem nesta carta. A senhora vai gostar dela, mãe. Eu sei que vai. E é por isso que eu estou escrevendo agora, antes do meio-dia, com a cabeça zonza de uma noite sem dormir. Eu passei cinco meses aqui sendo uma versão de mim que cabe na cidade. Agora eu vou levar a Aurôra pra dentro da única versão de mim que é inteira, a dos pés na terra, a que a senhora conhece. E eu não sei o que acontece quando a pessoa que a gente mais quer no mundo vê a gente sem disfarce nenhum. A senhora vai entender o resto sem eu escrever. A senhora sempre entende.', 0.3),
- ('r221', 'JOSH', 'Diga ao Joseph que a casa vai ter visita longa. Diga ao Dylan que eu vou estar de olho. Diga ao Matias que separe a coleção do papai. E diga à Meridiana que eu contei da Berta pra alguém, e que esse alguém não riu. Riu, na verdade.', 0.3),
- ('r221b', 'JOSH', 'Mas não da Berta.', 0.25),
- ('r221c', 'JOSH', 'Do seu filho do meio, Josh.', 0.3),
+ ('r221', 'JOSH', JCP + 'Diga ao Joseph que a casa vai ter visita longa. Diga ao Dylan que eu vou estar de olho. Diga ao Matias que separe a coleção do papai.', 0.25),
+ ('r221a', 'JOSH', JCP + 'E diga à Meridiana que eu contei da Bérta pra alguém, e que esse alguém não riu. Riu, na verdade.', 0.3),
+ ('r221b', 'JOSH', 'Mas não da Bérta.', 0.4),
+ ('r221c', 'JOSH', JCP + 'Do seu filho do meio, Josh.', 0.3),
  ('r222', 'N', 'Selou e pôs na pilha do correio. Foi até a janela e abriu. Entrou o ar de agosto, morno, com cheiro de cavalo da cocheira e de pão da padaria três casas adiante. Lá embaixo, no pátio, Réle estendia um lençol. O vento encheu o lençol de ar, e por um instante ele ficou parado no alto, branco contra o céu, antes de cair sobre a corda. Josh pensou em Aurora do outro lado do andar, terminando o francês com Fru Dahl, sem saber que na segunda-feira ia entrar numa carruagem para uma fazenda na Zelândia. Pensou que faltavam pouco mais de dois meses para a prova, e que boa parte desse tempo ele ia passar debaixo de um telhado de palha, com ela dentro da mesma casa. Pensou que Eleonora desconfiava de uma coisa que não sabia nomear, que o padrinho não sabia de nada, e que ele sabia de tudo e não podia contar para nenhum dos dois. E pensou em amigo. Com a pausa antes.', 0.3),
  ('r223', 'N', 'Fechou a janela. Abriu o Grôcius pela quarta vez e conseguiu ler três parágrafos antes de a cabeça voltar para a cozinha. Não brigou com ela. Fechou o livro. Duas semanas eram pouco. E eram demais. E ele preferia mil vezes ter essas duas semanas a não ter nada.', 0.3),
  ('r224', 'N', 'Você acaba de ouvir o capítulo vinte de O Afilhado, uma produção Romance no Bolso. Continue ouvindo no capítulo vinte e um.', 0.0),

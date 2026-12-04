@@ -158,17 +158,13 @@ Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz sa
 
 — Coragem?
 
-Pigarreou, tentando disfarçar.
+A voz raspou. Ele pigarreou alto, tentando disfarçar.
 
 — Desculpa. É o café. Está forte.
 
 — O café está fraco, Josh — ela riu, baixinho.
 
-Ele riu também, sem graça, e desviou o olhar para a caneca.
-
-— Obrigado. De verdade.
-
-Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
+Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido ela rir assim nenhuma vez em cinco meses.
 
 Amigos, Josh pensou. Aquilo ia ser muito mais difícil do que ele imaginava.
 
