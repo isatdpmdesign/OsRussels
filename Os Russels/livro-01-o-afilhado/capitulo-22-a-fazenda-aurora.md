@@ -10,7 +10,7 @@
 
 Aurora reconheceu pela mudança do som que estavam chegando. O cascalho que vinha rolando sob a carruagem havia oito horas (com aquela monotonia uniforme de pedrinha pequena espalhada por mãos de empreitada distantes) começou a ralear, depois ficou irregular, depois cedeu lugar à terra batida. O ruído da roda virou um som mais surdo, mais quente. Os pássaros se aproximaram. O cheiro mudou, também: a poeira clara da estrada principal deu lugar a outra coisa, mais funda, com palha, com fumaça leve de fogão a lenha lá longe, com maçã madura que Aurora ainda não enxergava mas que já reconhecia pelo nariz.
 
-Vibeke, que tinha dormido cinco das oito horas no ombro de Aurora (do começo da segunda hora até quase a chegada, com a única interrupção de dez minutos no fim da quinta hora pra perguntar onde estavam e voltar a dormir antes da resposta), acabou de acordar com os cabelos do lado esquerdo achatados como se tivessem sido prensados a ferro. Sentou-se mais reta. Espreitou pela janela.
+Vibeke, que tinha dormido cinco das oito horas no ombro de Aurora (da metade da segunda hora até quase a chegada, com a única interrupção de dez minutos no fim da quinta hora pra perguntar onde estavam e voltar a dormir antes da resposta), acabou de acordar com os cabelos do lado esquerdo achatados como se tivessem sido prensados a ferro. Sentou-se mais reta. Espreitou pela janela.
 
 — Aurora. — A voz dela era a voz de menina diante de presente. — Aurora, olha.
 
@@ -28,7 +28,7 @@ Aurora assentiu.
 
 Josh abriu a porta. Pisou no chão da Sorø e desviou de um buraco que estava ali fazia décadas. Conhecia o caminho. Estendeu a mão pra Vibeke; Vibeke pulou pra fora sem precisar de mão e foi conversar com o cocheiro sobre o caminho. Josh esperou. Esperou Aurora descer pelos próprios pés do estribo até onde ele estava e então, com uma firmeza nova que Aurora não tinha sentido antes, pegou a mão dela.
 
-Era a mesma mão. Aurora reconheceu na palma. Mas o aperto era outro. Na Bredgade, todas as vezes (no salão dos Frederiksen, no degrau da pérgola, na partida das quatro e meia daquela manhã), o aperto tinha sido o aperto de um hóspede recebendo uma anfitriã. Cortesia precisa, sem reivindicação. Aqui era outra coisa. Aqui o aperto dizia bem-vinda. Dizia entra. Dizia isto também é meu, e eu estou te recebendo. Aurora pisou na terra dos Russel com a mão de Josh fechada na sua, e por um segundo (um segundo que não devia ter durado o que durou) deixou os dedos esquecerem que tinham que soltar.
+Era a mesma mão. Aurora reconheceu na palma. Mas o aperto era outro. Na Bredgade, todas as vezes (no salão dos Frederiksen, no degrau da pérgola, na partida daquela manhã), o aperto tinha sido o aperto de um hóspede recebendo uma anfitriã. Cortesia precisa, sem reivindicação. Aqui era outra coisa. Aqui o aperto dizia bem-vinda. Dizia entra. Dizia isto também é meu, e eu estou te recebendo. Aurora pisou na terra dos Russel com a mão de Josh fechada na sua, e por um segundo (um segundo que não devia ter durado o que durou) deixou os dedos esquecerem que tinham que soltar.
 
 Josh soltou primeiro. Deu um passo à frente.
 
@@ -56,7 +56,7 @@ Casandra repetiu, com a mesma sinceridade, com Vibeke. Vibeke abraçou Casandra 
 
 Foi nesse momento que Aurora ouviu a corrida.
 
-Vinha do pomar. Passos rápidos na terra, alguém respirando alto. Aurora virou a cabeça antes da figura aparecer, e quando a figura apareceu — uma moça loira de cabelo preso meio caindo, vestido bege, cesta de macieiras no braço, descalça (descalça, Aurora registrou) — Aurora soube na hora quem era, porque Josh tinha contado.
+Vinha do pomar. Passos rápidos na terra, alguém respirando alto. Aurora virou a cabeça antes da figura aparecer, e quando a figura apareceu — uma moça loira de cabelo preso meio caindo, vestido bege, cesta de maçãs no braço, descalça (descalça, Aurora registrou) — Aurora soube na hora quem era, porque Josh tinha contado.
 
 — JOSH!
 
@@ -198,7 +198,7 @@ Esta era a casa do Josh.
 
 *
 
-Na sala de jantar não tinha toalha bordada. Tinha uma toalha de linho cru, com uma mancha de azeite no canto que ninguém tinha se importado em esconder. A mesa era de madeira bruta, com marcas de faca antigas. Sete cadeiras. Uma estava na cabeceira.
+Na sala de jantar não tinha toalha bordada. Tinha uma toalha de linho cru, com uma mancha de azeite no canto que ninguém tinha se importado em esconder. A mesa era de madeira bruta, com marcas de faca antigas. Nove cadeiras. Uma estava na cabeceira.
 
 A cabeceira estava vazia.
 
@@ -206,7 +206,7 @@ Aurora não precisou perguntar. Viu Casandra atravessar a sala com uma travessa 
 
 Aurora reconheceu o gesto pelo avesso. Era o gesto que Eleonora não fazia com a cadeira do Aarav.
 
-Josh estava do outro lado da mesa, e Josh tinha estado olhando pra Aurora exatamente no momento em que Aurora reconheceu. Aurora viu Josh perceber que ela viu. Josh sustentou o olhar pelo tempo que era seguro sustentar à mesa de jantar com a casa inteira dentro de seis cadeiras. Depois desceu os olhos pro prato.
+Josh estava do outro lado da mesa, e Josh tinha estado olhando pra Aurora exatamente no momento em que Aurora reconheceu. Aurora viu Josh perceber que ela viu. Josh sustentou o olhar pelo tempo que era seguro sustentar à mesa de jantar com a casa inteira em volta. Depois desceu os olhos pro prato.
 
 — Senta, senta. — Casandra. — Vibeke aqui do meu lado. Aurora ali, na frente do Josh. Matias entre Josh e Dylan. Joseph do meu outro lado. Meridiana de frente pra mim.
 
@@ -360,7 +360,7 @@ Josh fez uma pausa.
 
 Josh respirou.
 
-— Eu acho que foi ali, Aurora. Eu acho que naquela cozinha, com o meu pai oferecendo café sem ter feito uma única pergunta de origem antes, Raj encontrou pela primeira vez em vinte anos de Dinamarca um lugar onde ele podia ser ele mesmo sem ter que se justificar antes. E que por isso a amizade dos dois durou três décadas. Que por isso a minha mãe escreveu pro padrinho dela mandar carta dizendo que tinha um afilhado precisando de estudo. E que por isso eu estou hoje em Copenhague.
+— Eu acho que foi ali, Aurora. Eu acho que naquela cozinha, com o meu pai oferecendo café sem ter feito uma única pergunta de origem antes, Raj encontrou pela primeira vez em vinte anos de Dinamarca um lugar onde ele podia ser ele mesmo sem ter que se justificar antes. E que por isso a amizade dos dois durou três décadas. Que por isso a minha mãe escreveu pro Raj — que já era meu padrinho — dizendo que o afilhado dele estava precisando de estudo. E que por isso eu estou hoje em Copenhague.
 
 Aurora ficou um tempo sem dizer nada.
 
@@ -430,7 +430,7 @@ Aurora respirou de leve. Não interrompeu.
 
 Aurora ficou olhando pra ele.
 
-— Você nunca se apaixonou antes. Você não sabe ainda, Aurora, se o que você sente comigo é a paixão da sua vida ou se é a primeira coisa que parece paixão. — Josh balançou a cabeça uma vez. — Eu tenho quase quatro anos a mais que você. Eu sei que tem diferença. Eu sei exatamente o que eu estou sentindo, mas você não. Você pode descobrir daqui a dois anos, três, que o que você tem hoje passou. E aí já não vai dar pra desfazer.
+— Você nunca se apaixonou antes. Você não sabe ainda, Aurora, se o que você sente comigo é a paixão da sua vida ou se é a primeira coisa que parece paixão. — Josh balançou a cabeça uma vez. — Eu tenho uns dois anos e meio a mais que você. Eu sei que tem diferença. Eu sei exatamente o que eu estou sentindo, mas você não. Você pode descobrir daqui a dois anos, três, que o que você tem hoje passou. E aí já não vai dar pra desfazer.
 
 Pausa longa.
 
