@@ -290,7 +290,7 @@ Aurora pegou o café. Bebeu. Vibeke bebeu o dela em três goles e perguntou se p
 
 Era hora.
 
-Os baús foram colocados. Vibeke entrou na carruagem primeiro, falando com o cocheiro sobre alguma coisa que ela achava importante. Josh ajudou Aurora a subir oferecendo a mão, e foi um gesto que durou exatamente o que tinha que durar (três segundos, talvez), mas Aurora sentiu, na palma da mão dele, o calo da pena que ela já tinha sentido na madrugada do beijo, e teve que se concentrar pra não fechar a mão na dele.
+Os baús foram colocados. Vibeke entrou na carruagem primeiro, falando com o cocheiro sobre alguma coisa que ela achava importante. Josh ajudou Aurora a subir oferecendo a mão, e foi um gesto que durou exatamente o que tinha que durar (três segundos, talvez), mas Aurora sentiu, na palma da mão dele, o calo áspero que ela já tinha sentido na madrugada do beijo, e teve que se concentrar pra não fechar a mão na dele.
 
 Soltou. Sentou no banco do fundo, do lado da Vibeke.
 
