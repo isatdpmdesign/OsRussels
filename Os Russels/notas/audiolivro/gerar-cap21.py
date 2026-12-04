@@ -60,6 +60,7 @@ J = "Diga com voz masculina grave e firme, de um homem de vinte e um anos: "
 BR = "Diga em português do Brasil, com sotaque brasileiro: "
 AI = "Diga em português do Brasil, com sotaque brasileiro, num tom sincero e contido, sem animação: "
 ELP = "Diga com voz de senhora madura, grave e contida: "
+JHS = "Diga com voz de rapaz de vinte e um anos, grave e calma, com humor seco: "
 JCP = "Diga com voz de rapaz de vinte e um anos, grave e calma, lendo baixinho uma carta para a mãe: "
 VB = "Diga em português do Brasil, com sotaque brasileiro, com alegria espontânea: "
 P1 = "Diga com voz de homem jovem, grave, baixa e aveludada, calma, sem animação: "
@@ -129,11 +130,11 @@ SEG = [
  ('a062', 'N', 'E agora era ela que ia precisar aprender a falar com vacas, e talvez, até mesmo, com macieiras. Sorriu discretamente ao se lembrar de Josh contando que Meridiana, a irmã dele, conversava com as árvores.', 1.1),
  ('a063', 'N', 'No jantar, Josh apareceu como sempre nos últimos cinco meses: no horário, com uma camisa de gola alta perfeitamente alinhada pelo ferro e o pequeno broche bordado pela mãe na lapela. Sentou-se no lugar dele, em frente a Aurora. Cumprimentou e a tratou da mesma forma que em qualquer outro jantar, com cortesia e quase nenhuma interação. Tudo saía exatamente calibrado, como se o beijo da madrugada e a conversa da cozinha não tivessem acontecido. Aurora reconheceu o esforço, porque conhecia Josh: era o trabalho de alguém forçando a fachada justamente porque tudo tinha mudado.', 0.25),
  ('a064', 'N', 'Ninguém desconfiou de nada, porque Josh manteve as aparências, e Vibêke ajudou sem saber que estava ajudando, perguntando sobre absolutamente tudo o que pudesse passar pela cabeça dela, e desviando assim a atenção de todos. Como tinha avisado, virou-se pro Josh com a primeira da noite: se a Casandra cavalgava. Às vezes, sim, ele respondeu, mais por necessidade do que por prazer. Se tinha cachorro. Dois: o Gorm, velho, e a Liv, jovem e mordedora. Vaca? Catorze. Ovelha? Não, mas tinha cabra, três. E pernilongo? Josh demorou meio segundo a responder essa.', 0.25),
- ('a065', 'JOSH', 'Vibêke, eu não quero te assustar antes da viagem. Mas tem pernilongo, sim.', 0.2),
+ ('a065', 'JOSH', JHS + 'Vibêke, eu não quero te assustar antes da viagem. Mas tem pernilongo, sim.', 0.2),
  ('a066', 'VIB', VB + 'Muito, Josh?', 0.2),
- ('a067', 'JOSH', 'A Zelândia rural em agosto é o que ela é.', 0.2),
+ ('a067', 'JOSH', JHS + 'A Zelândia rural em agosto é o que ela é.', 0.2),
  ('a068', 'VIB', VB + 'E o que ela é?', 0.2),
- ('a069', 'JOSH', 'A Zelândia rural em agosto.', 0.3),
+ ('a069', 'JOSH', JHS + 'A Zelândia rural em agosto.', 0.3),
  ('a070', 'N', 'Ráge escondeu um sorriso atrás do guardanapo. Eleonora ergueu meio milímetro o canto da boca, o que, pra Eleonora, era a versão dela de uma risada. Aurora, do outro lado da mesa, levantou os olhos do prato pela primeira vez na noite e encontrou os olhos do Josh por um segundo inteiro. Josh sustentou. Não disfarçou. Aurora voltou pro prato. E não foi por timidez. Foi porque, se ela tivesse continuado olhando, o resto da mesa ia perceber que ela tinha esquecido como mastigar.', 1.1),
  ('a071', 'N', 'A sexta-feira passou em malas, em listas, e em Vibêke querendo experimentar três vestidos diferentes pra ver qual era o de chegada. Aurora encontrou Josh duas vezes naquele dia. Uma vez no corredor do andar de cima, quando ele saía do quarto leste com um livro debaixo do braço. Os dois se cruzaram, trocaram um bom dia educado, seguiram. Foi um cruzamento como qualquer outro dos cento e cinquenta dias anteriores. Foi também o mais longo da semana, porque os dois levaram meio segundo a mais do que de costume pra passar um pelo outro, e Aurora sentiu o ar entre eles encolher um centímetro.', 0.3),
  ('a072', 'N', 'A segunda vez foi no jardim, no fim da tarde, quando Aurora desceu pra cortar uma rosa pra Vibêke. A prima tinha decidido, por motivos próprios, que precisava de uma rosa no quarto antes de viajar; Vibêke decidia coisas assim. Josh estava sentado no banco de madeira sob a pérgola de glicínias do jardim, com o livro de botânica aberto no colo e o pé descalço apoiado no banco. Não a viu chegar. Aurora parou na soleira da porta dos fundos. Considerou voltar pra cima. Não voltou.', 0.25),
@@ -141,7 +142,7 @@ SEG = [
  ('a074', 'N', 'Ele ergueu os olhos do livro. Não se levantou. Não enrijeceu. Apenas a olhou.', 0.2),
  ('a075', 'JOSH', 'CLIP:josh_aurora', 0.3),
  ('a076', 'AU', AI + 'Vou cortar uma rosa pra Vibêke.', 0.2),
- ('a077', 'JOSH', 'Quer ajuda?', 0.2),
+ ('a077', 'JOSH', 'Quer que eu te ajude?', 0.2),
  ('a078', 'AU', AI + 'Não. Eu já cortei mais rosa neste jardim do que você comeu pão.', 0.2),
  ('a079', 'N', 'Aurora chegou perto da roseira. Tirou a tesoura de poda do bolso do avental.', 0.2),
  ('a080', 'AU', AI + 'Mas pode ficar.', 0.3),
@@ -197,7 +198,7 @@ SEG = [
  ('a130', 'N', 'Eles iam ter oito horas.', 1.1),
  ('a131', 'N', 'Antes de a carruagem sair, no entanto, Eleonora se aproximou da janela do lado de Aurora.', 0.2),
  ('a132', 'EL', ELP + 'Querida...', 0.2),
- ('a133', 'N', 'Aurora se inclinou pra mãe.', 0.2),
+ ('a133', 'N', 'Aurora se inclinou na direção da mãe.', 0.2),
  ('a134', 'AU', AI + 'Sim, mamãe.', 0.3),
  ('a135', 'N', 'Eleonora pôs a mão na grade da janela. Não tocou na filha. Olhou pra ela com a calma de sempre, e disse, sem levantar a voz, só para Aurora ouvir:', 0.2),
  ('a136', 'EL', ELP + 'Cuida da Vibêke. Você é mais ajuizada do que ela.', 0.2),
@@ -222,7 +223,7 @@ SEG = [
  ('a155', 'AU', AI + 'Tenho.', 0.3),
  ('a156', 'N', 'Josh assentiu. Não acreditou. Aurora viu que ele não acreditou pela maneira como desviou os olhos meio segundo depois e depois voltou pra ela, como quem confere uma segunda vez. A frase saiu da boca dela antes que a cabeça aprovasse, e Aurora reconheceu, com aquela honestidade que ela só tinha consigo mesma, que tinha aprendido essa coragem específica recentemente, na madrugada de quinta.', 0.2),
  ('a157', 'AU', AI + 'Tem alguma coisa que você queria me perguntar, Josh?', 0.3),
- ('a158', 'N', 'Josh pensou um instante.', 0.2),
+ ('a158', 'N', 'Ele pensou um instante.', 0.2),
  ('a159', 'JOSH', 'Não. Tem várias. Mas nenhuma pra fazer aqui dentro de uma carruagem, com a Vibêke dormindo no seu ombro.', 0.2),
  ('a160', 'AU', AI + 'Justo.', 0.2),
  ('a161', 'JOSH', 'Sim. Justo.', 0.4),
