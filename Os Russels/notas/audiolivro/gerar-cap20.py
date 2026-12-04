@@ -103,12 +103,14 @@ SEG = [
  ('r038', 'AU', 'O do armário pequeno é o que a Fru Larsen usa pra arear o bule.', 0.25),
  ('r039', 'JOSH', 'Você está brincando!', 0.25),
  ('r040', 'AU', 'Eu nunca brinco com o bule da Fru Larsen.', 0.25),
- ('r041', 'N', 'E Josh riu. Riu de verdade, com o ombro, alto demais para aquela hora, e teve que tapar a boca com a mão para não acordar a casa. Aurora ficou olhando para ele com uma cara que ele não soube ler. Satisfeita, e outra coisa.', 0.3),
+ ('r041', 'N', 'E Josh riu. Riu de verdade, com o ombro, alto demais para aquela hora,', 0.05),
+ ('r041g', 'SFX', 'sfx/trim_josh_laugh2.wav', 0.15),
+ ('r041b', 'N', 'e teve que tapar a boca com a mão para não acordar a casa. Aurora ficou olhando para ele com uma cara que ele não soube ler. Satisfeita, e outra coisa.', 0.3),
  ('r042', 'JOSH', 'O que foi?', 0.25),
  ('r043', 'AU', 'Nada. No baile, você riu assim com a Vibêke.', 0.25),
  ('r044', 'JOSH', 'Ela me contou de um bode que o Lauritz tentou domar. Era impossível não rir.', 0.25),
- ('r045', 'AU', 'Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibêke. Eu nunca vi você rir tão alto quanto você ri com ela.', 0.25),
- ('r046', 'N', 'Josh não soube o que responder. Bebeu o café horrível para ter onde pôr a boca.', 0.3),
+ ('r045', 'AU', 'Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibêke. Eu nunca vi você rir tão alto quanto você ri com ela. Quero que você ria assim comigo também.', 0.25),
+ ('r046', 'N', 'Josh não respondeu. Balançou a cabeça em concordância, bebendo o café horrível para ter onde pôr a boca.', 0.3),
  ('r047', 'AU', 'Então. Agora que somos amigos. Por que você resolveu fazer faculdade?', 0.25),
  ('r048', 'JOSH', 'Você não desiste, não é?', 0.25),
  ('r049', 'AU', 'Não desisto. Me responde: por quê?', 0.25),
@@ -126,13 +128,15 @@ SEG = [
  ('r061', 'JOSH', 'Sou.', 0.25),
  ('r062', 'AU', 'Pra você isso deve parecer simples, Josh. Pra mim parece coragem.', 0.25),
  ('r063', 'N', 'O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha chamado aquilo de coragem. Lá, estudar era só o que sobrava pra ele fazer, já que não tinha lugar pra ele na terra. Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz saiu rouca.', 0.2),
- ('r064', 'JOSH', 'Co... coragem?', 0.2),
+ ('r064', 'JOSH', 'Coragem?', 0.1),
+ ('r064g', 'SFX', 'sfx/trim_throat1.wav', 0.15),
  ('r064b', 'N', 'Pigarreou, tentando disfarçar.', 0.2),
  ('r064c', 'JOSH', 'Desculpa. É o café. Está forte.', 0.25),
- ('r064d', 'AU', 'O café está fraco, Josh.', 0.3),
- ('r064e', 'N', 'Ela riu, baixinho.', 0.2),
- ('r064i', 'N', 'Ele riu também, sem graça, e desviou o olhar para a caneca.', 0.2),
+ ('r064d', 'AU', 'O café está fraco, Josh.', 0.1),
+ ('r064g2', 'SFX', 'sfx/trim_giggle1.wav', 0.2),
+ ('r064e', 'N', 'Aurora olhou para baixo sem dizer nada.', 0.3),
  ('r064j', 'JOSH', 'Obrigado. De verdade.', 0.25),
+ ('r064i', 'N', 'Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.', 0.3),
  ('r066', 'N', 'Amigos, Josh pensou. Aquilo ia ser muito mais difícil do que ele imaginava.', 0.3),
  ('r067', 'AU', 'Tá. Agora me conta dos seus irmãos', 0.25),
  ('r068', 'N', 'Ele sorriu, e sabia exatamente qual sorriso era, porque tinha nome.', 0.3),
@@ -140,7 +144,8 @@ SEG = [
  ('r070', 'JOSH', 'Nada.', 0.25),
  ('r071', 'AU', 'Você está sorrindo de um jeito.', 0.25),
  ('r072', 'JOSH', 'O Dylan chama esse sorriso de cara de idiota satisfeito.', 0.25),
- ('r073', 'N', 'Aurora tapou a boca. Tarde demais.', 0.3),
+ ('r073', 'N', 'Aurora tapou a boca. Tarde demais.', 0.1),
+ ('r073g', 'SFX', 'sfx/trim_softsmile1.wav', 0.3),
  ('r074', 'AU', 'É exatamente isso.', 0.25),
  ('r075', 'JOSH', 'Eu sei. Ele inventou quando eu tinha quinze anos e nunca mais largou.', 0.25),
  ('r076', 'AU', 'Então começa por ele.', 0.25),
@@ -165,7 +170,9 @@ SEG = [
  ('r095', 'JOSH', 'Fala. Tem uma macieira velha no pomar, perto do tanque, que ela batizou de Berta. A Meridiana conta o dia pra Berta, pede opinião. Ela acha que árvore guarda tudo o que aconteceu debaixo dela. A primeira vez que eu vi, achei que era brincadeira de criança. E essa é a parte que eu não conto pra ninguém. Às vezes eu falo com a Berta também.', 0.25),
  ('r096', 'AU', 'E ela responde?', 0.25),
  ('r097', 'JOSH', 'Ela é bem mais educada que o Dylan.', 0.25),
- ('r098', 'N', 'Aurora riu tanto que deitou a cabeça nos braços, em cima da mesa, com os ombros sacudindo, tentando não fazer barulho. Quando levantou o rosto, estava com os olhos molhados de rir.', 0.3),
+ ('r098a', 'N', 'Aurora riu tanto que deitou a cabeça nos braços, em cima da mesa, com os ombros sacudindo, tentando não fazer barulho.', 0.1),
+ ('r098g', 'SFX', 'sfx/trim_biglaugh2.wav', 0.2),
+ ('r098', 'N', 'Quando levantou o rosto, estava com os olhos molhados de rir.', 0.3),
  ('r099', 'AU', 'Eu queria conhecer a sua irmã.', 0.25),
  ('r100', 'JOSH', 'Vocês iam se dar bem. As duas escolhem o que dizem. Nenhuma fala sem pensar. Só que você aprendeu a ficar calada porque precisava. Numa rua inteira de Copenhague, você é a única com o rosto indiano, a pele morena, o cabelo escuro e ondulado. E desde menina descobriu que ser notada custa caro. A Meridiana é calada porque a fazenda é calada. Vocês iam reconhecer uma na outra o que falta e o que sobra.', 0.25),
  ('r101', 'N', 'Aurora não respondeu. Josh percebeu, tarde, que tinha dito sobre ela uma coisa que ninguém nunca tinha dito. Não voltou atrás. Ela também não pediu.', 0.3),
@@ -174,7 +181,8 @@ SEG = [
  ('r104', 'AU', 'E a sua mãe? A comadre do papai.', 0.25),
  ('r105', 'JOSH', 'A minha mãe é a pessoa mais difícil de explicar que eu conheço. Eu vou precisar de mais café.', 0.25),
  ('r106', 'AU', 'Desse café?', 0.25),
- ('r107', 'N', 'Josh riu, tímido.', 0.3),
+ ('r107', 'N', 'Josh riu, tímido.', 0.1),
+ ('r107g', 'SFX', 'sfx/trim_josh_chuckle1.wav', 0.2),
  ('r108', 'JOSH', 'De qualquer café. Esse aí que eu fiz não teve jeito.', 0.25),
  ('r109', 'N', 'Aurora levantou, foi até o fogão, e dessa vez procurou ela mesma. Achou o pote certo atrás de um saco de farinha, onde a Fru Larsen escondia de quem não merecia, e fez outro bule. Josh olhou as costas dela enquanto ela media o pó. Era a primeira vez em cinco meses que ele olhava para Aurora sem precisar fingir que olhava para outra coisa. Ela virou a cabeça no meio do gesto e pegou o olhar dele no ar. A cor subiu pelo pescoço dela, do lado direito primeiro. Nenhum dos dois desviou. Foi ela quem voltou para o café, e voltou depressa. Amigos, Josh repetiu para si mesmo. Como é que ele ia ser amigo daquela moça? Ele tinha acabado de beijá-la contra uma estante. Ela o atraía de um jeito que ele não sabia explicar, e agora ria assim, na frente dele, pedindo amizade. Ele não ia aguentar. Mais cedo ou mais tarde, ia perder a cabeça.', 0.3),
  ('r110', 'N', 'Ela encheu a caneca dele. Sentou. As orelhas ainda estavam vermelhas.', 0.3),
@@ -288,10 +296,12 @@ SEG = [
  ('r218', 'RAJ', 'Muita gente, no seu lugar, teria mentido. Por isso eu reparei.', 0.25),
  ('r219', 'N', 'Josh apertou a mão do padrinho. Eleonora não se mexeu. Continuou com a mão no encosto da poltrona, olhando para ele. E quando Josh virou para sair, encontrou os olhos da madrinha por um instante e leu neles a frase que ela nunca ia dizer: eu não te conheço tão bem quanto eu achava. E eu vou prestar atenção. Ele assentiu de leve para ela, sem que Ráge visse. Eu sei que a senhora desconfia. Eu não vou explicar. E a senhora vai esperar. Ela não devolveu o gesto. Josh saiu da biblioteca, fechou a porta sem barulho e subiu para o quarto leste. Sentou na escrivaninha, pegou papel, pena e tinteiro, e a pena ficou parada na folha um bom tempo. O padrinho ia escrever a carta de verdade, com o convite e a formalidade. A dele era outra.', 0.3),
  ('r220', 'JOSH', 'Mãe, Quando esta carta chegar, o padrinho já vai ter escrito à senhora com tudo organizado, então eu não vou repetir. Vou escrever o que ele não vai. A Aurôra vem pra Sorô. A filha dele. Vem com a prima, a Vibêke, ficam duas semanas, e eu vou junto. Por um motivo que não me cabe contar nem nesta carta. A senhora vai gostar dela, mãe. Eu sei que vai. E é por isso que eu estou escrevendo agora, antes do meio-dia, com a cabeça zonza de uma noite sem dormir. Eu passei cinco meses aqui sendo uma versão de mim que cabe na cidade. Agora eu vou levar a Aurôra pra dentro da única versão de mim que é inteira, a dos pés na terra, a que a senhora conhece. E eu não sei o que acontece quando a pessoa que a gente mais quer no mundo vê a gente sem disfarce nenhum. A senhora vai entender o resto sem eu escrever. A senhora sempre entende.', 0.3),
- ('r221', 'JOSH', 'Diga ao Joseph que a casa vai ter visita longa. Diga ao Dylan que eu vou estar de olho. Diga ao Matias que separe a coleção do papai. E diga à Meridiana que eu contei da Berta pra alguém, e que esse alguém não riu. Riu, na verdade. Mas não da Berta. Do seu filho do meio, Josh', 0.3),
+ ('r221', 'JOSH', 'Diga ao Joseph que a casa vai ter visita longa. Diga ao Dylan que eu vou estar de olho. Diga ao Matias que separe a coleção do papai. E diga à Meridiana que eu contei da Berta pra alguém, e que esse alguém não riu. Riu, na verdade.', 0.3),
+ ('r221b', 'JOSH', 'Mas não da Berta.', 0.25),
+ ('r221c', 'JOSH', 'Do seu filho do meio, Josh.', 0.3),
  ('r222', 'N', 'Selou e pôs na pilha do correio. Foi até a janela e abriu. Entrou o ar de agosto, morno, com cheiro de cavalo da cocheira e de pão da padaria três casas adiante. Lá embaixo, no pátio, Réle estendia um lençol. O vento encheu o lençol de ar, e por um instante ele ficou parado no alto, branco contra o céu, antes de cair sobre a corda. Josh pensou em Aurora do outro lado do andar, terminando o francês com Fru Dahl, sem saber que na segunda-feira ia entrar numa carruagem para uma fazenda na Zelândia. Pensou que faltavam pouco mais de dois meses para a prova, e que boa parte desse tempo ele ia passar debaixo de um telhado de palha, com ela dentro da mesma casa. Pensou que Eleonora desconfiava de uma coisa que não sabia nomear, que o padrinho não sabia de nada, e que ele sabia de tudo e não podia contar para nenhum dos dois. E pensou em amigo. Com a pausa antes.', 0.3),
  ('r223', 'N', 'Fechou a janela. Abriu o Grôcius pela quarta vez e conseguiu ler três parágrafos antes de a cabeça voltar para a cozinha. Não brigou com ela. Fechou o livro. Duas semanas eram pouco. E eram demais. E ele preferia mil vezes ter essas duas semanas a não ter nada.', 0.3),
- ('r224', 'N', 'Fim do capítulo vinte. O Afilhado continua no capítulo vinte e um.', 0.0),
+ ('r224', 'N', 'Você acaba de ouvir o capítulo vinte de O Afilhado, uma produção Romance no Bolso. Continue ouvindo no capítulo vinte e um.', 0.0),
 ]
 
 def _falas_de_bloco():
@@ -308,6 +318,10 @@ if __name__ == "__main__":
         seg_f = f"{BASE}/{slug}.seg.wav"; pf = f"{BASE}/{slug}_p.wav"
         if text.startswith("CLIP:"):
             ref = INT if text[5:] == "josh_aurora_intenso" else os.path.join(os.path.dirname(INT), "josh_aurora.wav")
+            subprocess.run(["ffmpeg","-y","-i",ref,"-ac","1","-ar",str(SR),seg_f,"-loglevel","error"],check=True)
+        if vk == "SFX" and not os.path.exists(seg_f):
+            # som gravado (riso, pigarro) gerado fora do pipeline de TTS: só converte pro padrão do capítulo
+            ref = os.path.join(os.path.dirname(os.path.abspath(__file__)), text)
             subprocess.run(["ffmpeg","-y","-i",ref,"-ac","1","-ar",str(SR),seg_f,"-loglevel","error"],check=True)
         if os.path.exists(seg_f):
             a = load(seg_f); src="cache"

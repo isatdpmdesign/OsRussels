@@ -116,9 +116,9 @@ E Josh riu. Riu de verdade, com o ombro, alto demais para aquela hora, e teve qu
 
 — Ela me contou de um bode que o Lauritz tentou domar. Era impossível não rir.
 
-— Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibeke. — Ela deu de ombros. Importava. — Eu nunca vi você rir tão alto quanto você ri com ela.
+— Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibeke. — Ela deu de ombros. Importava. — Eu nunca vi você rir tão alto quanto você ri com ela. Quero que você ria assim comigo também.
 
-Josh não soube o que responder. Bebeu o café horrível para ter onde pôr a boca.
+Josh não respondeu. Balançou a cabeça em concordância, bebendo o café horrível para ter onde pôr a boca.
 
 — Então — disse Aurora, satisfeita consigo mesma. — Agora que somos amigos. Por que você resolveu fazer faculdade?
 
@@ -156,7 +156,7 @@ O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha cham
 
 Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz saiu rouca.
 
-— Co... coragem?
+— Coragem?
 
 Pigarreou, tentando disfarçar.
 
@@ -168,7 +168,7 @@ Ele riu também, sem graça, e desviou o olhar para a caneca.
 
 — Obrigado. De verdade.
 
-Ele escondeu a cara na caneca, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
+Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
 
 Amigos, Josh pensou. Aquilo ia ser muito mais difícil do que ele imaginava.
 
