@@ -20,17 +20,17 @@ Aurora levantou-se. Alisou a saia devagar e saiu da sala de costura. Atravessou 
 
 Bateu. Entrou.
 
-Raj estava sentado na escrivaninha grande, com os óculos de leitura na ponta do nariz e uma carta aberta na frente dele. Eleonora estava em pé ao lado da janela, com as mãos cruzadas na altura da cintura, e Aurora soube, antes de qualquer um dos dois falar, que essa não era uma das conversas em que a mãe entrava no escritório por acaso.
+Raj estava sentado na escrivaninha grande, com os óculos de leitura na ponta do nariz. Eleonora estava em pé ao lado da janela, com as mãos cruzadas na altura da cintura, e Aurora soube, antes de qualquer um dos dois falar, que essa não era uma das conversas em que a mãe entrava no escritório por acaso.
 
 — Senta, querida.
 
 Aurora sentou na poltrona em frente ao pai. Pôs as mãos no colo. Esperou.
 
-— Recebi carta da Casandra Russel — disse Raj. — Você se lembra dela? A mãe do Josh.
+— Casandra Russel — disse Raj. — Você se lembra dela? A mãe do Josh.
 
 — Lembro.
 
-— Casandra mandou um convite pra você. Pra você e pra Vibeke. Ela quer que vocês passem duas semanas na propriedade dela, em Sorø. Diz que depois da temporada inteira na cidade, você merece um pouco de ar do campo, e que Vibeke, já que está hospedada aqui, pode ir junto para conhecer a Zelândia rural. Eu concordo.
+— Casandra sempre disse que receberia você em Sorø quando a temporada acabasse. Eu resolvi aceitar o convite agora. Pra você e pra Vibeke. Duas semanas na propriedade dela. Depois da temporada inteira na cidade, você merece um pouco de ar do campo, e Vibeke, já que está hospedada aqui, pode ir junto conhecer a Zelândia rural.
 
 Aurora não disse nada de imediato.
 
