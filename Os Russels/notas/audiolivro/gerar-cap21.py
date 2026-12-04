@@ -161,7 +161,7 @@ SEG = [
  ('a094', 'AU', AI + 'Eu suo na Brédigueide no verão também.', 0.2),
  ('a095', 'JOSH', 'Você sua na Brédigueide como quem está educadamente desconfortável. Você vai suar em Sorô como quem está em Sorô. E o calor que vai sentir lá não tem como esconder.', 0.3),
  ('a096', 'N', 'Josh passou a mão pelo cabelo, devagar. Aurora ergueu uma sobrancelha. Foi um gesto herdado da mãe.', 0.2),
- ('a097', 'AU', AI + 'Continue.', 0.2),
+ ('a097', 'AU', AI + 'Continue, Josh.', 0.2),
  ('a098', 'JOSH', 'Terra. Em toda parte. A propriedade tem caminho de cascalho perto da casa, mas dali pra frente é terra. Terra seca em agosto. Terra que entra na bainha do vestido na primeira meia hora. Terra que entra no sapato na primeira hora. Terra que vai pra cama com você na primeira noite, se você não tomar cuidado de bater bem a roupa antes de deitar. Você vai descobrir uma intimidade com a terra que vai te surpreender.', 0.3),
  ('a099', 'N', 'Vai pra cama com você na primeira noite. Josh estava falando de terra. Mas tudo o que passava na cabeça dela era Josh indo pra cama com ela na primeira noite. Ela tentou soar irônica:', 0.2),
  ('a100', 'AU', AI + 'Que delícia.', 0.3),
