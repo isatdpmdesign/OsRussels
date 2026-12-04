@@ -272,7 +272,7 @@ def main():
     cmd = ["ffmpeg", "-y", "-v", "error", "-stats"] + entradas + [
            "-filter_complex", filtro,
            "-map", "[v]", "-map", "2:a",
-           "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "28",
+           "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", os.environ.get("CRF", "28"),
            "-g", str(FPS * 4), "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
            "-movflags", "+faststart", "-shortest", a.saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
