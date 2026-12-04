@@ -180,7 +180,7 @@ SEG = [
  ('r104', 'AU', 'E a sua mãe? A comadre do papai.', 0.25),
  ('r105', 'JOSH', 'A minha mãe é a pessoa mais difícil de explicar que eu conheço. Eu vou precisar de mais café.', 0.25),
  ('r106', 'AU', 'Desse café?', 0.25),
- ('r107', 'N', 'Josh riu, tímido.', 0.3),
+ ('r107', 'N', 'Josh sorriu, sem jeito.', 0.3),
  ('r108', 'JOSH', 'De qualquer café. Esse aí que eu fiz não teve jeito.', 0.25),
  ('r109', 'N', 'Aurora levantou, foi até o fogão, e dessa vez procurou ela mesma. Achou o pote certo atrás de um saco de farinha, onde a Fru Larsen escondia de quem não merecia, e fez outro bule. Josh olhou as costas dela enquanto ela media o pó. Era a primeira vez em cinco meses que ele olhava para Aurora sem precisar fingir que olhava para outra coisa. Ela virou a cabeça no meio do gesto e pegou o olhar dele no ar. A cor subiu pelo pescoço dela, do lado direito primeiro. Nenhum dos dois desviou. Foi ela quem voltou para o café, e voltou depressa. Amigos, Josh repetiu para si mesmo. Como é que ele ia ser amigo daquela moça? Ele tinha acabado de beijá-la contra uma estante. Ela o atraía de um jeito que ele não sabia explicar, e agora ria assim, na frente dele, pedindo amizade. Ele não ia aguentar. Mais cedo ou mais tarde, ia perder a cabeça.', 0.3),
  ('r110', 'N', 'Ela encheu a caneca dele. Sentou. As orelhas ainda estavam vermelhas.', 0.3),

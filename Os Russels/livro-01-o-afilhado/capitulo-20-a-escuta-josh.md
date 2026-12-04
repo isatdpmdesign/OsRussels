@@ -248,7 +248,7 @@ Aurora não respondeu. Josh percebeu, tarde, que tinha dito sobre ela uma coisa 
 
 — Desse café? — Aurora ergueu uma sobrancelha.
 
-Josh riu, tímido.
+Josh sorriu, sem jeito.
 
 — De qualquer café. Esse aí que eu fiz não teve jeito.
 
