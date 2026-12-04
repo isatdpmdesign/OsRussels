@@ -36,7 +36,7 @@ E Casandra apareceu na soleira.
 
 *
 
-Não era Casandra que Aurora tinha desenhado na cabeça depois daquela madrugada na cozinha das cinco e quarenta e cinco, quando Josh tinha contado dela com a caneca girando entre as duas mãos — uma mulher que levava tudo pra dentro pra não pôr nos outros, que sabia puxar a orelha do Dylan na hora certa e deixar Matias em paz na hora certa, que falava pouco mas falava sempre certeiro. Casandra real era menor. Mãos vermelhas — tinha acabado de fazer alguma coisa (sopa? massa de pão? Aurora não saberia). Cabelos castanhos presos com um lenço azul-claro lavado mil vezes. Um avental que tinha sido novo um dia.
+Não era Casandra que Aurora tinha desenhado na cabeça depois daquela madrugada na cozinha das cinco e quarenta e cinco, quando Josh tinha contado dela com a caneca girando entre as duas mãos — uma mulher reservada, que levava tudo pra dentro pra não pôr nos outros, que falava pouco e nem precisava falar, porque bastava um olhar dela e a casa inteira entendia. Casandra real era menor. Mãos vermelhas — tinha acabado de fazer alguma coisa (sopa? massa de pão? Aurora não saberia). Cabelos castanhos presos com um lenço azul-claro lavado mil vezes. Um avental que tinha sido novo um dia.
 
 Casandra desceu os dois degraus do alpendre. Cinco meses em cada um.
 

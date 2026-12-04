@@ -32,20 +32,25 @@ RAJ = "Raj é o padrinho de Josh, homem maduro: barítono contido, sério, autor
 
 # bloco: (primeira fala, última fala, direção de cena daquele momento)
 FAIXAS = {
- "K1": ("p008", "p041", "Cozinha de um casarão, de madrugada, horas depois do primeiro beijo dos dois. " + AU +
-        "Os dois estão sem jeito. Ela puxa conversa e insiste, cobra, provoca, sem desistir; ele recua por honra, firme e "
-        "honesto, até ceder e aceitar ser amigo dela. Depois, com o café ruim, o gelo quebra: ela faz piada, ele ri de "
-        "verdade, e ela confessa, sem drama, que quer o amigo que ri alto."),
- "K2": ("p042", "p061", "Cozinha, de madrugada, agora como amigos. " + AU + "Ela pergunta por que ele foi estudar; ele explica "
-        "com calma e sinceridade, um pouco desarmado. Quando ela fala em coragem, o obrigado dele sai rouco, grave, emocionado, "
-        "e ele culpa o café; ela ri."),
- "K3": ("p062", "p102", "Cozinha, de madrugada. " + AU + "Ele fala dos irmãos com carinho e humor, rindo de si mesmo; ela ri alto "
-        "e provoca. Na cadeira vazia do pai dele e do irmão dela, os dois ficam sérios por um momento, e depois voltam a rir."),
- "K4": ("p103", "p129", "Cozinha, de madrugada, quase amanhecendo. " + AU + "Ele fala da mãe com ternura; os dois contam das mortes "
+ "K1": ("r010", "r044", "Cozinha de um casarão, de madrugada, horas depois do primeiro beijo dos dois. " + AU +
+        "Os dois estão sem jeito. Ela pergunta por ele e insiste, cobra, provoca, sem desistir; ele recua por honra, firme e "
+        "honesto, até ceder e aceitar ser amigo dela. Depois, com o café ruim que ele mesmo fez, o gelo quebra: ela faz "
+        "piada, e os dois riem de verdade, uma risada genuína, sonora, espontânea, não contida — é a primeira vez em cinco "
+        "meses que eles riem assim um com o outro."),
+ "K2": ("r047", "r064j", "Cozinha, de madrugada, agora como amigos. " + AU + "Ela pergunta por que ele foi estudar; ele explica "
+        "com calma e sinceridade, um pouco desarmado. Quando ela fala em coragem, ele se engasga de leve, a voz raspa, e ele "
+        "tenta se desculpar culpando o café. Ela corrige, rindo baixinho; ele ri de si mesmo, sem graça, e agradece de "
+        "verdade, mais sério dessa vez."),
+ "K3": ("r067", "r108", "Cozinha, de madrugada. " + AU + "Ele fala dos irmãos com carinho e humor, rindo de si mesmo; ela ri "
+        "alto, de verdade, várias vezes — risadas genuínas, sonoras, à vontade, às vezes ela ri tanto que quase não "
+        "consegue falar — e provoca. Na cadeira vazia do pai dele e do irmão dela, os dois ficam sérios por um momento, e "
+        "depois voltam a rir."),
+ "K4": ("r111", "r136", "Cozinha, de madrugada, quase amanhecendo. " + AU + "Ele fala da mãe com ternura; os dois contam das mortes "
         "na família, ela com a voz firme, sem chorar, ele com luto próprio. No fim, se despedem como amigos, mas nenhum dos dois "
         "acredita: o de nada... amigo dela tem uma pausa, e o dele também."),
- "R1": ("p179", "p211", "Biblioteca de manhã. " + RAJ + "Josh acaba de ser pego ouvindo uma conversa particular: está de pé, "
-        "respeitoso, firme, assumindo a culpa sem se encolher, com culpa contida por outra coisa que o padrinho não sabe."),
+ "R1": ("r183", "r218", "Biblioteca de manhã. " + RAJ + "Josh acaba de ser pego ouvindo uma conversa particular: está de pé, "
+        "respeitoso, firme, assumindo a culpa sem se encolher, com culpa contida por outra coisa que o padrinho não sabe. "
+        "A voz de Josh aqui é a mesma da cozinha: grave e aveludada, nunca mais grossa, nunca impostada."),
 }
 
 _PREF = re.compile(r"^Diga[^:]*:\s*")
@@ -97,7 +102,7 @@ def gera(bid, sufixo=""):
                 {"speaker": f, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ[f]}}} for f in sorted({f for _, f, _ in linhas})]}}}}
     req = f"{OUT}/{bid}{sufixo}.req"; js = f"{OUT}/{bid}{sufixo}.json"; json.dump(body, open(req, "w"))
     k = os.environ.get("GKEY"); u = URL + ("?key=" + k if k else "")
-    for t in range(3):
+    for t in range(5):
         subprocess.run(["curl", "-sS", "-X", "POST", u, "-H", "Content-Type: application/json", "-d", "@" + req, "-o", js], timeout=300)
         d = json.load(open(js))
         try:
@@ -197,10 +202,12 @@ if __name__ == "__main__":
             a = sf.read(f"{OUT}/{bid}.wav", dtype="float32")[0]
         else:
             a = None
+            falhou = False
             for t in range(1, takes + 1):
                 x = gera(bid, f".t{t}" if takes > 1 else "")
-                if x is None: print("ABORT", bid); sys.exit(1)
+                if x is None: print("FALHOU, pulando bloco", bid); falhou = True; break
                 if a is None: a = x
+            if falhou: continue  # segue pros próximos blocos em vez de matar o processo inteiro
             if takes > 1: sf.write(f"{OUT}/{bid}.wav", a, SR)
         if not recorta(bid, a) or so_recorte: continue
         for tent in range(3):  # timbre e o nome "Aurora": refaz o bloco se falhar
