@@ -10,19 +10,19 @@
 
 Josh não dormiu.
 
-Subiu para o quarto leste e deitou de costas, com o braço atravessado sobre o rosto. Não adiantou. A boca de Aurora continuava na boca dele. A nuca dela continuava na palma da mão direita. E a estante, Deus do céu, a estante balançando nas costas dela e o livro caindo no assoalho, e nenhum dos dois olhando.
+Subiu para o quarto leste e deitou de costas, com o braço atravessado sobre o rosto. Não adiantou. A boca de Aurora continuava na boca dele. A nuca dela continuava na palma da mão direita. E, Deus do céu, o jeito como Aurora se deixou conduzir pelas mãos dele até as costas dela baterem na estante, e um livro despencar lá de cima, e nenhum dos dois olhar.
 
-Tinha parado. Isso ele repetia para si mesmo no escuro, contando nos dedos: tinha parado. Tirou a boca antes que a boca o levasse, tirou a mão antes que a outra mão quisesse subir, e subiu a escada sozinho.
+Mas ele tinha parado. Ele tinha conseguido parar. Isso ele repetia para si mesmo no escuro. Tinha afastado a boca antes que ela tomasse conta dele e o levasse a fazer o que nem ele ia conseguir conter. Tinha tirado a mão da cintura dela antes que a mão quisesse subir.
 
-Grande coisa.
+Grande coisa, pensou.
 
-Duas das paredes continuavam de pé, exatamente onde ele as tinha deixado na madrugada: ele não tinha um tostão, e se alguém descobrisse, quem pagava era o nome dela. A primeira parede era a que não deixava ele pregar o olho. O padrinho. O homem que o tirou de uma fazenda na Zelândia e deu a ele um quarto, uma mesa, os livros da própria biblioteca. E o pior de tudo era que Raj nunca ia saber. Ia continuar dizendo *meu rapaz* com aquele orgulho contido, ia continuar emprestando os livros com a própria mão, e Josh ia continuar aceitando, sabendo.
+E nada daquilo mudava o que ele era. Um rapaz do campo, sem um tostão, que não tinha como pedir a mão de moça nenhuma, muito menos a da filha de Raj Svensson. O afilhado do pai dela, quase um irmão, aos olhos da cidade. E se alguém descobrisse o que tinha acontecido naquela sala, era a reputação dela que ia ficar manchada, não a dele. Mas o que não deixava ele pregar o olho era o padrinho. O homem que o tirou de uma fazenda na Zelândia e deu a ele um quarto, uma mesa, os livros da própria biblioteca. E o pior de tudo era que Raj nunca ia saber. Ia continuar dizendo *meu rapaz* com aquele orgulho contido, ia continuar emprestando os livros com a própria mão, e Josh ia continuar aceitando, mesmo sabendo o que tinha feito.
 
-Ser pego, pelo menos, acabava com a mentira.
+Ser pego, pelo menos, acabaria com a mentira.
 
-Levantou às quatro e dez. Lavou o rosto na bacia. Trocou a camisa de gola alta do baile, amassada de uma noite inteira de cama sem sono, por uma das camisas de algodão cru que usava nos dias comuns, a que parecia mais com a fazenda do que com a Bredgade. Não calçou. A casa estava no silêncio mais fundo do dia, aquele em que até os ratos da despensa desistem de trabalhar.
+Levantou às quatro e dez. Lavou o rosto na bacia. Trocou a camisa de gola alta do baile, amassada de uma noite inteira de cama sem sono, por uma das camisas de algodão cru que usava nos dias comuns, a que parecia mais com a fazenda do que com a Bredgade. A casa estava no silêncio mais fundo do dia, aquele em que até os ratos da despensa desistem de trabalhar.
 
-Desceu descalço.
+Desceu descalço, para não fazer barulho e não acordar a casa.
 
 *
 
@@ -30,7 +30,7 @@ A cozinha estava fria. Fru Larsen só chegava às seis e quarenta e cinco. Josh 
 
 Sentou no lado esquerdo da mesa de madeira bruta, no lugar que tinha virado dele sem ninguém decidir. O café ferveu. Ele serviu e ficou com a caneca entre as mãos, sem beber.
 
-Ouviu os passos antes de qualquer outra coisa. Leves, curtos, com uma pausa mínima antes de cada apoio, de quem cresceu numa casa onde o assoalho dedurava. Ele conhecia aqueles passos melhor do que os de qualquer pessoa daquela casa, e naquele momento preferia não conhecer.
+Ouviu os passos antes de qualquer outra coisa. Leves, curtos, com uma pausa mínima antes de cada apoio, de quem cresceu numa casa onde o assoalho dedurava. Ele conhecia aqueles passos melhor do que os de qualquer pessoa daquela casa, e naquele momento preferia não conhecer. E ele sabia, lá no fundo, por que tinha descido tão cedo, depois de dormir quase nada. Não era o café. Ele sabia que ela ia descer. E tinha descido porque queria vê-la.
 
 Aurora apareceu na soleira de camisola e roupão. O roupão de algodão grosso, amarrado de qualquer jeito. Os cabelos soltos. O lado direito do tecido tinha escorregado e deixava o ombro à mostra, a clavícula à mostra, a mesma clavícula onde ele tinha estado com a boca quatro horas antes.
 
@@ -46,15 +46,21 @@ Josh esperou que ela dissesse alguma coisa sobre o café. Ela não disse. Bebeu 
 
 A vela estalou. Lá fora, um cachorro da rua latiu duas vezes e desistiu.
 
-— Josh. — Ela respirou. — Faz cinco meses que você mora aqui. E eu não sei quase nada de você. Me conta. Da sua casa, da sua família, de você.
+— Josh. — Ela respirou. — Posso te fazer uma pergunta?
 
-Ele girou a caneca entre as mãos.
+Ele rodou a caneca nas mãos.
+
+— Depende. — Tentou sorrir, e o sorriso saiu pela metade. — Da última vez que você me pediu pra fazer uma pergunta, você pediu pra ser beijada. E te beijar, Aurora... definitivamente não foi uma boa ideia.
+
+A cor subiu pelo pescoço dela. Ela endireitou as costas na cadeira, sem jeito.
+
+— A minha pergunta não é sobre isso. É sobre você. Eu beijei um homem ontem e não sei nada sobre ele. Faz cinco meses que você mora aqui, e eu não sei quase nada de você. Me conta. Da sua casa, da sua família, de você.
 
 — Melhor não, Aurora.
 
 — Melhor não por quê?
 
-— Porque se eu começar a te contar da minha vida, a gente fica mais perto. E eu não posso ficar mais perto de você.
+— Porque quanto mais eu te conto de mim, mais perto a gente fica. E isso só piora as coisas.
 
 Ela pousou a caneca. Devagar.
 
@@ -74,13 +80,13 @@ Ela pousou a caneca. Devagar.
 
 Ele quase riu. Segurou. Ela viu que ele segurou, e isso pareceu dar coragem a ela, porque se inclinou um pouco sobre a mesa.
 
-— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ser o que... — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
+— Não precisa esquecer. Eu não quero que você esqueça. Mas também não quero que você fuja de mim pelos corredores porque aconteceu. Se a gente não pode ficar... — ela tropeçou, e decidiu não terminar aquela frase — então a gente pode ser amigos. Não pode?
+
+— Amigos?
 
 — Amigos.
 
-— Amigos.
-
-Josh olhou para ela muito tempo. Era a pior ideia do mundo, e era a única que deixava ele ficar ali, naquela cozinha, do outro lado daquela mesa. Ele sabia disso. Achava que ela não sabia.
+Josh olhou para ela muito tempo. Era a pior ideia do mundo. E era a única que deixava ele ficar ali, do outro lado daquela mesa, perto dela. Ele sabia que era uma desculpa. Sabia que não ia dar certo. E cedeu mesmo assim, porque, no fundo, ele também não queria ficar longe dela.
 
 — Amigos, então — disse ele, como quem assina uma rendição.
 
@@ -98,7 +104,7 @@ Ele olhou para ela. Ela manteve a cara séria por um, dois segundos, e perdeu.
 
 — O do armário pequeno é o que a Fru Larsen usa pra arear o bule.
 
-— Você está brincando.
+— Você está brincando!
 
 — Eu nunca brinco com o bule da Fru Larsen.
 
@@ -110,53 +116,59 @@ E Josh riu. Riu de verdade, com o ombro, alto demais para aquela hora, e teve qu
 
 — Ela me contou de um bode que o Lauritz tentou domar. Era impossível não rir.
 
-— Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibeke. — Ela deu de ombros. Importava. — Eu nunca vi você rir tão alto quanto você ri com ela.
+— Você já foi meu professor. Já foi meu conselheiro. Agora eu quero que você seja meu amigo. Como você é amigo da Vibeke. — Ela deu de ombros. Importava. — Eu nunca vi você rir tão alto quanto você ri com ela. Quero que você ria assim comigo também.
 
-Josh não soube o que responder. Bebeu o café horrível para ter onde pôr a boca.
+Josh não respondeu. Balançou a cabeça em concordância, bebendo o café horrível para ter onde pôr a boca.
 
 — Então — disse Aurora, satisfeita consigo mesma. — Agora que somos amigos. Por que você resolveu fazer faculdade?
 
-— Você não desiste.
+— Você não desiste, não é?
 
-— Não. Por quê?
+— Não desisto. Me responde: por quê?
 
 — Como assim, por quê?
 
-— Você é do campo, Josh. Você consertou a pérgola com as próprias mãos. Você fala de poda como se tivesse nascido podando. O Erik vai herdar as terras do pai, os Frederiksen vão herdar o nome, todo homem que eu conheço nasceu pra ficar onde está. Você podia ter ficado na fazenda e ninguém ia achar estranho. Mas atravessou a Zelândia pra estudar pra uma prova numa universidade. O que tem aqui que não tinha lá?
+— Você é do campo, Josh. Você consertou a pérgola do jardim com as próprias mãos. Você fala de poda de rosas como se tivesse nascido podando. Você é feito pra viver no campo, qualquer um vê. Olha os rapazes que eu conheço: o Erik vai herdar as terras do pai, os Frederiksen vão herdar o nome. Todo homem que eu conheço nasceu pra ficar onde está. Você podia ter ficado na fazenda, e ninguém ia achar estranho. Mas atravessou a Zelândia pra estudar pra uma prova de universidade. O que tem aqui que não tinha lá?
 
 — Lugar.
 
 — Lugar?
 
-— Na fazenda não sobra lugar pra mim. E eu não falo isso com mágoa, falo como quem soma uma conta. O Joseph é o mais velho, então ele cuida da propriedade. A Meridiana cuida da casa e do pomar com a minha mãe. O Dylan vai ficar com a terra, porque é bom nisso e gosta, mesmo fingindo que não gosta de nada. O Matias ainda é criança. E eu sou o do meio. O do meio não tem função. Se eu ficasse, ia passar a vida fazendo o que sobrava do trabalho dos outros. Ia ser útil. Mas útil não é a mesma coisa que necessário. E um homem precisa de pelo menos um lugar onde façam falta dele.
+— Na fazenda não tem lugar pra mim. E eu não falo isso com mágoa. É só conta. A terra é pequena e não sustenta cinco filhos pra sempre. Hoje o Joseph cuida de tudo, porque é o mais velho, mas cada um de nós vai ter que achar o próprio caminho, mais cedo ou mais tarde. E eu senti isso antes dos outros. Lá eu era útil. Ajudava em tudo, fazia o que sobrava. Mas útil não é a mesma coisa que necessário. E um homem precisa de pelo menos um lugar onde façam falta dele.
 
 — E a sua mãe deixou?
 
-— A minha mãe viu antes de mim. Ela não empurra ninguém, ela espera a pessoa chegar sozinha onde ela já está. Quando eu finalmente disse que queria estudar, ela já tinha escrito pro seu pai havia um ano. Ele é meu padrinho. Prometeu ao meu pai que cuidaria da educação de um dos filhos se fizesse falta. Fez falta.
+— A minha mãe resolveu tudo antes de mim. Antes mesmo de eu dizer que queria estudar, ela já tinha escrito pro seu pai, pedindo que ele me recebesse aqui e me preparasse pra prova. Ele é meu padrinho. Prometeu ao meu pai que cuidaria da educação de um dos filhos, se fosse preciso. Foi preciso.
 
 Aurora olhou para a mesa um momento. Ela sabia o que era não ter lugar. A mestiça de sangue indiano visível no rosto, numa cidade que olhava duas vezes quando ela entrava num salão. Ele viu que ela pensou nisso, e viu que ela decidiu não falar.
 
 — E o que você quer estudar? — perguntou ela.
 
-— Eu gosto de entender como as coisas funcionam. Quando eu era menino, eu desmontava tudo na fazenda pra ver o que tinha dentro. O meu pai brigava. A minha mãe dizia pra deixar, que eu ia montar de novo melhor do que estava. Lei, política, é tudo a mesma coisa. Só que agora o que eu quero desmontar é como os homens decidem viver juntos. O seu pai acha que a Dinamarca vai ter uma constituição antes de eu ficar velho. Eu quero estar na sala onde isso for discutido. Não na plateia. Na sala.
+— Eu gosto de entender como as coisas funcionam por dentro. Quando eu tinha uns oito anos, desmontei o relógio da cozinha da minha mãe, peça por peça, pra ver como os ponteiros andavam. O meu pai quase me matou. Mas eu montei de novo, e o relógio passou a atrasar menos do que antes. A minha mãe nunca deixou ele esquecer disso. Com a lei é a mesma coisa. Eu quero entender como funciona por dentro. Só que agora a máquina é outra: é como as pessoas decidem viver juntas. Quem manda, quem obedece, quem faz as regras. O seu pai acha que a Dinamarca vai ter uma constituição antes de eu ficar velho. Eu quero estar na sala onde isso for discutido. Não na plateia. Na sala.
 
 — Na sala — repetiu Aurora, devagar, provando a palavra. — Você é o primeiro da sua família a estudar, não é?
 
 — Sou.
 
-— Você atravessou a Zelândia sozinho pra abrir um caminho que ninguém da sua casa abriu. Sem ninguém pra te contar como é lá dentro. Pra você isso deve parecer simples, Josh. Pra mim parece coragem.
+— Pra você isso deve parecer simples, Josh. Pra mim parece coragem.
 
-O sangue subiu pelo pescoço dele inteiro. Na fazenda aquilo nunca tinha tido nome de coragem. Tinha nome de "o que mais você ia fazer".
+O sangue subiu pelo pescoço dele inteiro. Na fazenda, ninguém nunca tinha chamado aquilo de coragem. Lá, estudar era só o que sobrava pra ele fazer, já que não tinha lugar pra ele na terra.
 
-— Obrigado. — Saiu rouco. Ele pigarreou. — É o café.
+Josh ficou um segundo sem reação, pego de surpresa. Quando respondeu, a voz saiu rouca.
 
-— O café está fraco, Josh. Está horrível, mas está fraco.
+— Coragem?
 
-Ele escondeu a cara na caneca, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha de um jeito que a vela não dava conta. Ele nunca tinha ouvido Aurora rir assim. Nem uma vez em cinco meses.
+A voz raspou. Ele pigarreou alto, tentando disfarçar.
 
-Amigos, Josh pensou. Amigos.
+— Desculpa. É o café. Está forte.
 
-— Me conta dos seus irmãos — disse ela, ainda com o riso nos olhos.
+— O café está fraco, Josh — ela riu, baixinho.
+
+Ele escondeu a cara na caneca e fez uma careta, e ela riu. Riu alto, com a mão na boca, e o riso dela encheu a cozinha. Aurora tinha se permitido rir com vontade. Ele nunca tinha ouvido ela rir assim nenhuma vez em cinco meses.
+
+Amigos, Josh pensou. Aquilo ia ser muito mais difícil do que ele imaginava.
+
+— Tá. Agora me conta dos seus irmãos — disse Aurora, mudando de assunto, ainda com o riso nos olhos.
 
 Ele sorriu, e sabia exatamente qual sorriso era, porque tinha nome.
 
@@ -176,7 +188,7 @@ Aurora tapou a boca. Tarde demais.
 
 — Então começa por ele.
 
-— O Dylan é o pior. Começo pelo Joseph, que é o mais fácil. Tem vinte e quatro. Assumiu a propriedade quando o meu pai morreu, e nunca reclamou uma vez. O problema é que ele assumiu junto a ideia de que quem carrega a casa não tem direito de sentir nada. Então ele trabalha. Do escuro ao escuro. Enquanto trabalha, ele não pensa, e enquanto não pensa, não sente falta do meu pai. Antes ele ria muito. Aprontava, dava trabalho pra minha mãe, namorava metade das moças da freguesia.
+— O Dylan é o pior. Começo pelo Joseph, que é o mais fácil. Tem vinte e quatro anos. Desde que o meu pai morreu, é ele que cuida da fazenda, e nunca reclamou uma vez. Mas parou de rir. Trabalha do nascer ao pôr do sol, e acha que quem cuida da casa não tem tempo de sentir falta de ninguém. Antes ele era o mais bagunceiro de nós. Dava trabalho pra minha mãe, namorava metade das moças da freguesia.
 
 — Metade?
 
@@ -198,57 +210,61 @@ As duas casas, tão diferentes em tudo, guardavam o mesmo lugar vazio na mesa. F
 
 — Agora o Dylan.
 
-— Dezenove. Diz tudo o que a sala inteira está pensando e ninguém tem coragem de dizer, e diz com cara de quem está falando de chuva. Tem um canivete que ele afiou até a lâmina ficar mais fina que a do meu pai. E chuta a porteira do celeiro toda manhã quando passa. Toda. Nunca explicou pra ninguém por quê.
+— O Dylan. Dezenove anos. Diz tudo o que a sala inteira está pensando e ninguém tem coragem de dizer, e diz com cara de quem está falando de chuva. Tem um canivete que ele afiou até a lâmina ficar mais fina que a do meu pai. E chuta a porteira do celeiro toda manhã quando passa. Toda. Nunca explicou pra ninguém por quê.
 
 — E você gosta dele?
 
 — Adoro. Mas se ele souber, fica insuportável. Com o Dylan, afeto é que nem cachorro bravo: sem movimento brusco.
 
+Aurora riu, e perguntou:
+
 — E a sua irmã?
 
-— A Meridiana. Vinte anos. A minha mãe pôs esse nome porque já sabia, antes de ela nascer, que ela ia ser a do meio que segura a casa. E a Meridiana fala com as árvores.
+— A Meridiana. Vinte anos. A minha mãe pôs esse nome porque já sabia, antes de ela nascer, que ela ia ser a filha do meio, a que segura a casa. E ela é completamente maluca. — Josh riu. — Ela fala com as árvores.
 
-— Fala com as árvores?
+— Ela fala com as árvores? — Aurora riu.
 
-— Fala. Tem uma macieira velha no pomar, perto do tanque. O nome dela é Berta. A Meridiana conta o dia pra Berta, pede opinião. Ela acha que árvore guarda tudo o que aconteceu debaixo dela. A primeira vez que eu vi, achei que era brincadeira de criança. — Ele baixou a voz, de quem confessa crime. — E essa é a parte que eu não conto pra ninguém. Às vezes eu falo com a Berta também.
+— Fala. Tem uma macieira velha no pomar, perto do tanque, que ela batizou de Berta. A Meridiana conta o dia pra Berta, pede opinião. Ela acha que árvore guarda tudo o que aconteceu debaixo dela. A primeira vez que eu vi, achei que era brincadeira de criança. — Ele baixou a voz, de quem confessa crime. — E essa é a parte que eu não conto pra ninguém. Às vezes eu falo com a Berta também.
 
 — E ela responde?
 
 — Ela é bem mais educada que o Dylan.
 
-Aurora riu com a testa quase encostada na mesa. Quando levantou a cabeça, estava com os olhos molhados de rir.
+Aurora riu tanto que deitou a cabeça nos braços, em cima da mesa, com os ombros sacudindo, tentando não fazer barulho. Quando levantou o rosto, estava com os olhos molhados de rir.
 
 — Eu queria conhecer a sua irmã.
 
-— Vocês iam se dar bem. As duas escolhem o que dizem. Nenhuma fala sem pensar. — Ele hesitou, e disse assim mesmo. — Só que você aprendeu a ficar calada porque precisava. Numa rua inteira de Copenhague, você é a única com o rosto que tem, e desde menina descobriu que ser notada custa caro. A Meridiana é calada porque a fazenda é calada. Vocês iam reconhecer uma na outra o que falta e o que sobra.
+— Vocês iam se dar bem. As duas escolhem o que dizem. Nenhuma fala sem pensar. — Ele hesitou, e disse assim mesmo. — Só que você aprendeu a ficar calada porque precisava. Numa rua inteira de Copenhague, você é a única com o rosto indiano, a pele morena, o cabelo escuro e ondulado. E desde menina descobriu que ser notada custa caro. A Meridiana é calada porque a fazenda é calada. Vocês iam reconhecer uma na outra o que falta e o que sobra.
 
 Aurora não respondeu. Josh percebeu, tarde, que tinha dito sobre ela uma coisa que ninguém nunca tinha dito. Não voltou atrás. Ela também não pediu.
 
 — Tem mais irmãos? — perguntou ela, por fim.
 
-— O Matias. Treze anos. O caçula. É a parte da família que ainda não aprendeu a esconder o que sente, e a gente protege ele disso o quanto pode. Chora em livro triste sem vergonha nenhuma. Ri alto em livro engraçado. E faz pergunta de menino com a cabeça de quem tem trinta anos. Da morte, do tempo, de Deus. Pergunta no jantar, pergunta no terreiro, pergunta na porta do meu quarto antes de dormir. Foi com o Matias que eu aprendi a responder pergunta difícil sem mentir. Ele percebe na hora. E fica magoado. Não com a verdade. Com a tentativa de pouparem ele dela.
+— O Matias. Treze anos. O caçula. Ainda não aprendeu a esconder o que sente: chora em livro triste e ri alto em livro engraçado. E pergunta. Pergunta o tempo todo, como toda criança. Da morte, do meu pai, de Deus. Pergunta no jantar, e pergunta na porta do meu quarto antes de dormir. Foi com ele que eu aprendi a responder pergunta difícil sem mentir. Ele percebe na hora quando alguém mente pra ele. E fica magoado.
 
 — E a sua mãe? — Aurora girou a caneca. — A comadre do papai.
 
 — A minha mãe é a pessoa mais difícil de explicar que eu conheço. Eu vou precisar de mais café.
 
-— Desse café?
+— Desse café? — Aurora ergueu uma sobrancelha.
 
-— De qualquer café.
+Josh sorriu, sem jeito.
+
+— De qualquer café. Esse aí que eu fiz não teve jeito.
 
 Aurora levantou, foi até o fogão, e dessa vez procurou ela mesma. Achou o pote certo atrás de um saco de farinha, onde a Fru Larsen escondia de quem não merecia, e fez outro bule. Josh olhou as costas dela enquanto ela media o pó. Era a primeira vez em cinco meses que ele olhava para Aurora sem precisar fingir que olhava para outra coisa. Ela virou a cabeça no meio do gesto e pegou o olhar dele no ar. A cor subiu pelo pescoço dela, do lado direito primeiro. Nenhum dos dois desviou. Foi ela quem voltou para o café, e voltou depressa.
 
-Amigos.
+Amigos, Josh repetiu para si mesmo. Como é que ele ia ser amigo daquela moça? Ele tinha acabado de beijá-la contra uma estante. Ela o atraía de um jeito que ele não sabia explicar, e agora ria assim, na frente dele, pedindo amizade. Ele não ia aguentar. Mais cedo ou mais tarde, ia perder a cabeça.
 
 Ela encheu a caneca dele. Sentou. As orelhas ainda estavam vermelhas.
 
-— A sua mãe — disse, como se nada.
+— A sua mãe — disse Aurora, retomando o assunto como se nada tivesse acontecido. Como se não tivesse percebido nada.
 
 — Ela me escreve toda semana. Desde março, não passou uma semana sem carta. Escreve do joelho do Joseph, que está ruim de novo. Do Dylan, que ainda não consertou a cerca do pasto norte porque o Dylan não faz nada antes da terceira vez que pedem. Da Meridiana, que arrumou uma macieira nova pra conversar esse ano. Do preço do trigo. De um gato que apareceu na cozinha e que ninguém teve coragem de tirar. Conta tudo. Menos dela. Eu pergunto se a dor nas costas voltou, e ela responde *estou bem* e passa pro próximo parágrafo.
 
 — E você aceita?
 
-— Eu desisti de discutir com ela por carta. Ela ganha sempre. — Josh sorriu. — Ela leva tudo pra dentro pra não pôr nos outros. E é a única pessoa daquela casa que sabe puxar a orelha do Dylan na hora certa, e deixar o Matias em paz na hora certa, e saber quando o Joseph precisa de briga e quando precisa de silêncio. Fala pouco. Mas quando fala, parece que ensaiou a frase a semana inteira. Nunca erra. Eu cresci ouvindo conselho dela disfarçado de comentário. Ela nunca dizia *faz isso*. Dizia: *o Pedersen pôs o filho mais novo pra cuidar do estábulo, e o estábulo melhorou*. E era ela me mandando tomar conta da minha parte. Eu só fui entender lá pelos dezenove anos.
+— Eu desisti de discutir com ela por carta. Ela ganha sempre. — Josh sorriu. — A minha mãe é reservada. Leva tudo pra dentro, pra não pôr nos outros. Fala pouco. Mas nem precisa: basta ela olhar, e todo mundo em casa já sabe o que ela quer dizer. Até o Joseph abaixa a cabeça. Ela é muito respeitada. E ela nunca dá conselho direto. Ela nunca diz *faz isso*. Ela diz: *o Pedersen pôs o filho mais novo pra cuidar do estábulo, e o estábulo melhorou*. E era ela me mandando tomar conta da minha parte. Eu só fui entender lá pelos dezenove anos.
 
 — Eu ia gostar dela.
 
@@ -292,7 +308,7 @@ Aurora viu. Respirou fundo, piscou depressa duas vezes, e quando falou a voz já
 
 — Então a gente está indo bem.
 
-— A gente está indo muito bem — disse Josh, e nenhum dos dois acreditou.
+— É. Acho que a gente está indo bem — disse Josh, e nenhum dos dois acreditou.
 
 A vela estava no fim. Dava para ouvir a cera escorrendo. Josh olhou para a boca dela, uma vez só, e desviou para o ponto seguro acima do ombro. Bastava levantar, contornar a mesa, três passos. Ele sabia o número. Sabia que não ia dar nenhum.
 
@@ -310,11 +326,11 @@ Ela parou na porta. Olhou para ele por cima do ombro.
 
 Teve uma pausa antes do *amigo*. Pequena. Ele ouviu.
 
-— De nada, amiga — respondeu Josh, e ela saiu antes que ele visse o rosto dela.
+E ela saiu.
 
 O cheiro dela ficou. Morno, de cama recém-deixada, mais fundo do que de costume. Josh ficou parado no meio da cozinha com as mãos abertas ao longo do corpo, e o corpo dele queria uma coisa só, simples e inteira: ir atrás, alcançar o pulso dela no corredor, puxar de volta. Não foi. Antes daquela madrugada ele só imaginava. Agora sabia como era. E saber, ele estava descobrindo, era muito pior do que imaginar, porque o que a gente imagina ainda dá pra negar.
 
-Amigos. Ele tinha aceitado ser amigo da mulher que ele beijou contra uma estante quatro horas antes.
+Amigos. Claro. Ele tinha aceitado ser amigo da mulher que ele tinha beijado contra uma estante quatro horas antes.
 
 Apagou a vela. Subiu.
 
@@ -324,7 +340,7 @@ Apagou a vela. Subiu.
 
 A estante grande do canto leste ficava de lado para a janela e deixava, entre ela e a parede, um corredorzinho onde ele tinha se acostumado a sentar no chão com o livro do dia. Da porta, ninguém via quem estivesse ali. Ele tinha descoberto isso no segundo mês e guardado a descoberta como quem guarda um esconderijo de criança.
 
-Abriu o Grotius que o padrinho tinha posto na lista da semana. Leu a primeira página duas vezes. Não entrou uma palavra. Entrava a cozinha. Entrava *amigo*, com a pausa antes.
+Abriu o Grotius que o padrinho tinha posto na lista da semana. Leu a primeira página duas vezes. Não entrou uma palavra. Entrava a cozinha. Entrava *amigo*, com a pausa antes. Ele não conseguia se concentrar: só pensava no beijo, e no fato de Aurora ter colocado os dois no patamar de amigos. Como manter a compostura? Como manter essa imagem de amizade, se tudo o que ele queria era voltar à boca dela?
 
 Foi quando a porta abriu. Sem cuidado nenhum. Os passos firmes de Raj, de sapato, e atrás os de Eleonora, mais leves. E a voz dela já no meio de uma frase, num tom que Josh nunca tinha ouvido nela:
 
@@ -366,7 +382,7 @@ Atrás da estante, Josh apertou os punhos. Estava ouvindo o que não tinha o dir
 
 — Então os Lundgren.
 
-— A senhora Lundgren me adora, mas tem três filhas casadoiras e nenhum canto pra uma quarta moça. E mora a vinte minutos daqui. Vinte minutos não é distância, Raj.
+— A senhora Lundgren me adora, mas já tem três filhas em idade de casar e nenhum canto pra mais uma moça. E mora a vinte minutos daqui. Vinte minutos não é distância, Raj.
 
 — A Karoline.
 
@@ -543,3 +559,4 @@ Duas semanas eram pouco. E eram demais. E ele preferia mil vezes ter essas duas 
 ---
 
 *Continua no Capítulo 21...*
+

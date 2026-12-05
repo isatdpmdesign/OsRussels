@@ -48,7 +48,7 @@ completo das decisões está em `producao-audiolivro.md` (nesta mesma pasta).
   personagem. Pode cortar enchimento; **não muda trama nem fala**.
 - **Ler é diferente de ouvir: mastigar o contexto.** Quem ouve não volta a página.
   - **Vinheta** em todo capítulo: "Você está ouvindo O Afilhado. Uma produção
-    Romance no Bolso. Capítulo N: título." Sem "fim do capítulo" no encerramento.
+    Romance no Bolso. Capítulo N: título." **Encerramento (regra revista, 02/12):** a autora pediu de volta o fechamento — "Fim do capítulo N. O Afilhado continua no capítulo N+1." (derruba a regra anterior de não ter "fim do capítulo").
   - **Abertura:** de quem é o POV, onde está e o que aconteceu antes que importa
     ("Este capítulo volta aos olhos de Aurora. No capítulo anterior…").
   - **Primeira aparição** de cada pessoa no capítulo: quem é ("Helle, a criada";
@@ -281,6 +281,8 @@ degrau que range (cap 19).
 
 ## Pronúncia (escrever como se fala)
 
+| Jutlândia | **Jutelândia** | saía "Diutilândia" |
+
 Mapa completo do que foi usado nos capítulos 1 a 19. A coluna da esquerda é como
 está no livro; a do meio é como se escreve no roteiro de áudio.
 
@@ -363,6 +365,28 @@ está no livro; a do meio é como se escreve no roteiro de áudio.
   trecho inventado, fala duplicada e fala cortada.
 - **Raj fica fora do bloco**: as vozes do Raj e do Josh são próximas e o modelo
   troca os dois.
+
+## Lições do cap 20 (escuta da autora, 04/12)
+
+- **Encerramento:** "Você acaba de ouvir o capítulo N de O Afilhado, uma produção
+  Romance no Bolso. Continue ouvindo no capítulo N+1."
+- **Cache velho:** o gerador reaproveita `{slug}.seg.wav` sem conferir o texto. Mudou
+  o texto de um slug → apagar o cache dele. Slug de bloco → apagar o bloco
+  (`blocos/Kx.y.*`) e regerar pelo `blocosNN.py`, nunca solo.
+- **Cauda inventada:** fala longa pode terminar com palavras que não estão no texto
+  e um silêncio longo (cap 20: "Nada... amigo dela" depois de "nem se eu quiser").
+  Conferir o fim de toda fala com mais de 4 s; se sobrar, cortar o áudio no fim
+  da última palavra certa.
+- **Josh em carta/fala longa afina:** prefixo `JCP` ("Diga com voz de rapaz de vinte
+  e um anos, grave e calma, lendo baixinho uma carta para a mãe:"). Medir o tom
+  (≤ 118 Hz).
+- **Pronúncia:** Berta → **Bérta** (saía "Berto").
+- **Sons gravados (risada, pigarro, risadinha):** ElevenLabs, efeito sonoro, 4
+  opções por prompt; a autora escolhe. Entram no roteiro como
+  `('slug', 'SFX', 'sfx/arquivo.wav', pausa)`. Risada do Josh: pedir "21-year-old,
+  ordinary youthful masculine laugh, not a teenager, not an old man, not feminine".
+- **Recorte para a autora ouvir:** sempre em segundos (`-ss 470`), nunca "7:50"
+  passado por variável de shell.
 
 ## Formato de entrega (Spotify)
 
