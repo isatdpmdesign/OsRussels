@@ -18,4 +18,4 @@ Próximo: Capítulo 2, O rapaz do campo.
 - Número do episódio: 1 · Temporada: 1 · Tipo: Completo (full)
 - Conteúdo explícito: não
 - Capa do episódio: `spotify/capas/cap01.jpg` (3000×3000, JPG)
-- Áudio: o mesmo MP3 do capítulo (pasta Openbooks no Drive)
+- Áudio: o mesmo do capítulo (pasta Openbooks no Drive)

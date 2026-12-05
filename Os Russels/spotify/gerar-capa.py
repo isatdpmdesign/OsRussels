@@ -7,7 +7,7 @@ marca Romance no Bolso. O número grande é o que se lê na lista de episódios,
 onde a capa aparece pequena.
 
   python3 gerar-capa.py --cap 1 --titulo "O lugar que|ficou vazio" --foco 0.3
---titulo: linhas separadas por "|".
+--titulo: quebra automática; use "|" para forçar as linhas.
 --foco: 0..1, ponto horizontal da imagem que fica no centro do quadrado.
 """
 import argparse, os
@@ -46,6 +46,31 @@ def sombra_txt(base, xy, txt, fonte, cor, blur=16, off=(8, 12), **kw):
     ImageDraw.Draw(sb).text((xy[0] + off[0], xy[1] + off[1]), txt, font=fonte, fill=(0, 0, 0, 200), **kw)
     base.alpha_composite(sb.filter(ImageFilter.GaussianBlur(blur)))
     ImageDraw.Draw(base).text(xy, txt, font=fonte, fill=cor, **kw)
+
+
+def quebrar(d, titulo, largura):
+    """Quebra o título em até 3 linhas, diminuindo a fonte até caber."""
+    if "|" in titulo:
+        linhas = titulo.split("|")
+        for tam in range(210, 100, -10):
+            f = ImageFont.truetype(A("PlayfairDisplay-BlackItalic.ttf"), tam)
+            if max(d.textlength(l, font=f) for l in linhas) <= largura:
+                return linhas, f
+        return linhas, f
+    palavras = titulo.split()
+    for tam in range(210, 100, -10):
+        f = ImageFont.truetype(A("PlayfairDisplay-BlackItalic.ttf"), tam)
+        linhas, atual = [], ""
+        for w in palavras:
+            t = (atual + " " + w).strip()
+            if d.textlength(t, font=f) <= largura:
+                atual = t
+            else:
+                linhas.append(atual); atual = w
+        linhas.append(atual)
+        if len(linhas) <= 3 and all(d.textlength(l, font=f) <= largura for l in linhas):
+            return linhas, f
+    return linhas, f
 
 
 def main():
@@ -90,8 +115,8 @@ def main():
     sombra_txt(base, (m - nl, yb - nb), num, fnum, MAGENTA, blur=30, off=(14, 20))
     xt = m + (nr - nl) + 90
 
-    linhas = a.titulo.split("|")
-    ftit = ImageFont.truetype(A("PlayfairDisplay-BlackItalic.ttf"), 210 if max(map(len, linhas)) <= 12 else 180)
+    largura = S - m - xt
+    linhas, ftit = quebrar(d, a.titulo, largura)
     alt = int(ftit.size * 1.12)
     fser = ImageFont.truetype(A("Montserrat-ExtraBold.ttf"), 78)
     ytit = yb - alt * len(linhas)
@@ -101,7 +126,7 @@ def main():
     for i, ln in enumerate(linhas):
         sombra_txt(base, (xt, ytit + i * alt), ln, ftit, BRANCO)
 
-    base.convert("RGB").save(saida, quality=88, optimize=True, progressive=True)
+    base.convert("RGB").save(saida, quality=84, optimize=True, progressive=True)
     print(saida, os.path.getsize(saida) // 1024, "KB")
 
 
