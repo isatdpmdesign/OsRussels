@@ -1,0 +1,271 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dora Escreve</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Dora Mendes, autora de O Afilhado. Audiolivro grátis no Spotify e no YouTube, com capítulos novos toda semana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+/* Layout: uma coluna estreita de "adesivos" sobre um fundo de papel recortado em raios, como a colagem da foto da Dora. */
+:root {
+  /* cor: identidade Romance no Bolso + colagem de papel */
+  --pink: #FF0864;        /* "Romance" no logo */
+  --blue: #3065DF;        /* "no bolso" no logo */
+  --paper-sky: #8EC5DA;   /* papel azul-claro da colagem */
+  --paper-rose: #F6A9C8;  /* papel rosa da colagem */
+  --paper-berry: #C42A6A; /* papel framboesa da colagem */
+  --ember: #D45F35;       /* contorno do lettering "O Afilhado" */
+  --ink: #1F1630;         /* texto: quase preto puxado pro roxo */
+  --ink-soft: #5A4D6B;
+  --sticker: #FFFFFF;
+  --shadow: rgba(31, 22, 48, .22);
+  /* tipo */
+  --display: "Baloo 2", "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  --text: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+/* Identidade de colagem colorida: um visual só, sem modo escuro (cores todas explícitas). */
+* { box-sizing: border-box; }
+html { background: var(--paper-sky); }
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--text);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(255,255,255,.35), transparent 55%),
+    conic-gradient(from -18deg at 50% 22%,
+      var(--paper-sky) 0 40deg, var(--paper-rose) 40deg 88deg, var(--paper-berry) 88deg 118deg,
+      var(--paper-sky) 118deg 170deg, var(--paper-rose) 170deg 214deg, var(--paper-berry) 214deg 250deg,
+      var(--paper-rose) 250deg 296deg, var(--paper-sky) 296deg 330deg, var(--paper-berry) 330deg 360deg);
+  background-attachment: fixed;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+/* textura de papel por cima dos raios */
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .22; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main {
+  position: relative; z-index: 1;
+  width: 100%; max-width: 440px; margin: 0 auto;
+  padding-block: 36px 28px;
+  display: flex; flex-direction: column; gap: 22px;
+}
+
+/* ---------- perfil ---------- */
+.profile { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.avatar {
+  width: 132px; height: 132px; border-radius: 28px; overflow: hidden;
+  border: 6px solid var(--sticker); box-shadow: 0 10px 24px var(--shadow);
+  transform: rotate(-3deg); background: var(--paper-sky);
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.name {
+  margin: 6px 0 0; font-family: var(--display); font-weight: 800; font-size: 2.1rem; line-height: 1;
+  color: var(--sticker); letter-spacing: .3px;
+  text-shadow: 0 2px 0 var(--pink), 0 4px 0 var(--ink);
+  text-wrap: balance;
+}
+.handle {
+  display: inline-block; font-family: var(--display); font-weight: 700; font-size: 1rem;
+  background: var(--sticker); color: var(--blue); padding: 2px 14px 0; border-radius: 999px;
+  box-shadow: 0 3px 0 var(--ink); transform: rotate(1.5deg);
+}
+.bio {
+  margin: 4px 0 0; max-width: 34ch; font-size: 1rem; line-height: 1.45; font-weight: 600;
+  background: rgba(255,255,255,.88); padding: 10px 14px; border-radius: 14px;
+  box-shadow: 0 6px 16px var(--shadow);
+}
+
+/* ---------- destaque do livro ---------- */
+.book {
+  background: var(--sticker); border-radius: 26px; padding: 10px 10px 16px;
+  box-shadow: 0 14px 30px var(--shadow), 0 0 0 3px var(--ink);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.cover { position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 4.6; max-width: 100%; background: #3a2a22; }
+.cover img.scene { width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block; }
+.cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(31,22,48,.78) 0%, rgba(31,22,48,0) 46%); }
+.cover-text { position: absolute; left: 0; right: 0; bottom: 14px; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-inline: 16px; }
+.cover-text img { width: 82%; max-width: 330px; height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,.35)); }
+.series { color: #FFF6EC; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.badge {
+  position: absolute; top: 12px; left: 12px; z-index: 1;
+  font-family: var(--display); font-weight: 800; font-size: .85rem; line-height: 1;
+  background: var(--pink); color: var(--sticker); padding: 7px 12px 5px; border-radius: 999px;
+  transform: rotate(-4deg); box-shadow: 0 3px 0 var(--ink);
+}
+.book-copy { padding-inline: 8px; display: flex; flex-direction: column; gap: 4px; text-align: center; }
+.book-copy h2 { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.35rem; line-height: 1.1; color: var(--ink); text-wrap: balance; }
+.book-copy p { margin: 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.4; }
+.platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-inline: 4px; }
+.platform { display: block; border-radius: 999px; transition: transform .15s ease; position: relative; }
+.platform img { width: 100%; height: auto; display: block; }
+
+/* ---------- lista de links ---------- */
+.links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.link {
+  display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 12px;
+  min-height: 64px; padding: 10px 16px 10px 10px;
+  background: var(--sticker); color: var(--ink); text-decoration: none;
+  border-radius: 18px; box-shadow: 0 4px 0 var(--ink), 0 10px 18px var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.links li:nth-child(odd) .link { transform: rotate(-.6deg); }
+.links li:nth-child(even) .link { transform: rotate(.5deg); }
+.link .ico { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; color: var(--sticker); }
+.link .ico svg { width: 24px; height: 24px; }
+.ico.pink { background: var(--pink); } .ico.blue { background: var(--blue); }
+.ico.ember { background: var(--ember); } .ico.berry { background: var(--paper-berry); } .ico.ink { background: var(--ink); }
+.link .label { min-width: 0; display: flex; flex-direction: column; }
+.link strong { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.15; }
+.link small { color: var(--ink-soft); font-size: .86rem; line-height: 1.3; }
+.link .go { font-family: var(--display); font-weight: 800; font-size: 1.3rem; color: var(--pink); }
+
+/* link ainda sem endereço */
+.is-soon { pointer-events: none; }
+.link.is-soon { box-shadow: 0 4px 0 var(--ink-soft), 0 10px 18px var(--shadow); }
+.link.is-soon .ico { filter: grayscale(.35); opacity: .8; }
+.soon {
+  font-family: var(--display); font-weight: 800; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--blue); border: 2px dashed var(--blue); border-radius: 999px; padding: 3px 9px 1px; white-space: nowrap;
+}
+.platform.is-soon img { filter: grayscale(.6); opacity: .65; }
+.platform.is-soon::after {
+  content: "em breve"; position: absolute; right: 8px; top: -9px;
+  font-family: var(--display); font-weight: 800; font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
+  background: var(--sticker); color: var(--blue); border-radius: 999px; padding: 2px 8px 0; box-shadow: 0 2px 0 var(--ink);
+}
+
+@media (hover: hover) {
+  .link:not(.is-soon):hover { transform: rotate(0) translateY(-2px); box-shadow: 0 6px 0 var(--ink), 0 14px 22px var(--shadow); }
+  .platform:not(.is-soon):hover { transform: translateY(-2px) scale(1.02); }
+}
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+
+/* ---------- outros livros ---------- */
+.more { display: flex; flex-direction: column; gap: 10px; }
+.more h2 { margin: 0; align-self: center; font-family: var(--display); font-weight: 800; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); background: var(--sticker); padding: 4px 14px 2px; border-radius: 999px; box-shadow: 0 3px 0 var(--ink); transform: rotate(1.5deg); }
+.shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 200px)); justify-content: center; gap: 12px; }
+.tile { display: flex; flex-direction: column; gap: 8px; background: var(--sticker); color: var(--ink); text-decoration: none; border-radius: 18px; padding: 8px 8px 10px; box-shadow: 0 4px 0 var(--ink), 0 10px 18px var(--shadow); transform: rotate(-1deg); transition: transform .15s ease, box-shadow .15s ease; }
+.tile img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; border-radius: 12px; display: block; }
+.tile strong { font-family: var(--display); font-weight: 800; font-size: 1rem; line-height: 1.1; text-align: center; text-wrap: balance; }
+.tile small { color: var(--ink-soft); font-size: .78rem; line-height: 1.25; text-align: center; }
+.tile .buy { align-self: center; font-family: var(--display); font-weight: 800; font-size: .8rem; color: var(--sticker); background: var(--pink); padding: 5px 12px 3px; border-radius: 999px; box-shadow: 0 2px 0 var(--ink); }
+@media (hover: hover) { .tile:hover { transform: rotate(0) translateY(-2px); box-shadow: 0 6px 0 var(--ink), 0 14px 22px var(--shadow); } }
+
+/* ---------- rodapé ---------- */
+footer { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding-top: 6px; }
+footer img { width: 190px; height: auto; display: block; filter: drop-shadow(0 8px 14px var(--shadow)); }
+footer .publisher { font-family: var(--display); font-weight: 800; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); background: var(--sticker); padding: 3px 14px 1px; border-radius: 999px; box-shadow: 0 3px 0 var(--ink); transform: rotate(-2deg); margin-bottom: -4px; }
+footer p { margin: 0; font-size: .8rem; font-weight: 600; color: var(--ink); background: rgba(255,255,255,.8); padding: 4px 12px; border-radius: 999px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .avatar { animation: settle .7s cubic-bezier(.2,.9,.3,1.3) both; }
+  @keyframes settle { from { transform: rotate(-12deg) scale(.85); } to { transform: rotate(-3deg) scale(1); } }
+}
+@media (max-width: 360px) { .name { font-size: 1.8rem; } .platforms { grid-template-columns: 1fr; } }
+</style>
+
+</head><body><main>
+  <header class="profile">
+    <div class="avatar"><img src="assets/dora.webp" alt="Dora sorrindo, segurando um livro aberto" width="320" height="320"></div>
+    <h1 class="name">Dora Mendes</h1>
+    <span class="handle">@dora.escreve</span>
+    <p class="bio">Escrevo romance histórico de fogo baixo: bailes, cartas não enviadas e beijos que quase acontecem.</p>
+  </header>
+
+  <section class="book" aria-labelledby="book-title">
+    <div class="cover">
+      <img class="scene" src="assets/capa-beijo.webp" alt="Josh e Aurora se beijando num cais de Copenhague" width="900" height="1612">
+      <span class="badge">Audiolivro grátis</span>
+      <div class="cover-text">
+        <img src="assets/o-afilhado.png" alt="O Afilhado" width="1088" height="262">
+        <span class="series">Quinlogia Os Russels · Livro 1</span>
+      </div>
+    </div>
+    <div class="book-copy">
+      <h2 id="book-title">Ouça O Afilhado de graça</h2>
+      <p>Capítulos novos toda semana.</p>
+    </div>
+    <div class="platforms">
+      <a class="platform" data-link="spotify" href="#" target="_blank" rel="noopener"><img src="assets/btn-spotify.png" alt="Ouvir no Spotify" width="384" height="139"></a>
+      <a class="platform" data-link="youtube" href="#" target="_blank" rel="noopener"><img src="assets/btn-youtube.png" alt="Ouvir no YouTube" width="384" height="139"></a>
+    </div>
+  </section>
+
+  <ul class="links">
+    <li><a class="link" data-link="livro" href="#" target="_blank" rel="noopener">
+      <span class="ico ember" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></span>
+      <span class="label"><strong>Ler O Afilhado</strong><small>E-book e livro físico</small></span>
+      <span class="go" aria-hidden="true">→</span></a></li>
+    <li><a class="link" data-link="instagram" href="#" target="_blank" rel="noopener">
+      <span class="ico pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+      <span class="label"><strong>Instagram</strong><small>Bastidores e cenas novas</small></span>
+      <span class="go" aria-hidden="true">→</span></a></li>
+    <li><a class="link" data-link="tiktok" href="#" target="_blank" rel="noopener">
+      <span class="ico ink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.4 4.6 5 5"/></svg></span>
+      <span class="label"><strong>TikTok</strong><small>Os episódios curtos de Os Russels</small></span>
+      <span class="go" aria-hidden="true">→</span></a></li>
+    <li><a class="link" data-link="newsletter" href="#" target="_blank" rel="noopener">
+      <span class="ico blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+      <span class="label"><strong>Cartas da Dora</strong><small>Aviso de capítulo novo no seu e-mail</small></span>
+      <span class="go" aria-hidden="true">→</span></a></li>
+    <li><a class="link" data-link="romancenobolso" href="#" target="_blank" rel="noopener">
+      <span class="ico berry" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.7a4.3 4.3 0 0 1 7.5 2.8c0 5.6-7.5 10-7.5 10z"/></svg></span>
+      <span class="label"><strong>Romance no Bolso</strong><small>A editora dos meus livros</small></span>
+      <span class="go" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <section class="more" aria-labelledby="more-title">
+    <h2 id="more-title">Outros livros da Dora</h2>
+    <div class="shelf">
+      <a class="tile" data-link="noivo" href="#" target="_blank" rel="noopener">
+        <img src="assets/noivo-da-minha-irma.jpg" alt="Capa de O Noivo da Minha Irmã" width="333" height="500" loading="lazy">
+        <strong>O Noivo da Minha Irmã</strong>
+        <small>Romance · e-book na Amazon</small>
+        <span class="buy">Ler agora</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span class="publisher">Editora</span>
+    <img src="assets/logo-romance-no-bolso.webp" alt="Romance no Bolso" width="555" height="247">
+    <p>Imagens das cenas criadas com IA a partir do livro.</p>
+  </footer>
+</main>
+
+<script>
+/* ============================================================
+   LINKS — cole cada endereço entre as aspas.
+   Link vazio aparece como "em breve" e não é clicável.
+   ============================================================ */
+const LINKS = {
+  spotify:        "",
+  youtube:        "https://www.youtube.com/playlist?list=PLMzOeRZnDZOg",
+  livro:          "",
+  instagram:      "https://www.instagram.com/dora.escreve/",
+  tiktok:         "",
+  newsletter:     "",
+  romancenobolso: "",
+  noivo:          "https://www.amazon.com.br/dp/B0GPKTFRR4"
+};
+
+document.querySelectorAll("[data-link]").forEach(function (a) {
+  var url = (LINKS[a.dataset.link] || "").trim();
+  if (url) {
+    a.href = url;
+  } else {
+    a.removeAttribute("href");
+    a.classList.add("is-soon");
+    a.setAttribute("aria-disabled", "true");
+    var go = a.querySelector(".go");
+    if (go) { var s = document.createElement("span"); s.className = "soon"; s.textContent = "em breve"; go.replaceWith(s); }
+  }
+});
+</script>
+</body></html>
