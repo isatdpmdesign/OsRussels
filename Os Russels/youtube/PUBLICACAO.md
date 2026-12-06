@@ -19,6 +19,7 @@ Canal: Romance no bolso. Playlist **O Afilhado** (podcast): `PLMzOeRZnDZOg`.
 - Cap 8: ss1DIMYhfIM · Cap 9: muw4a7SU_6c · Cap 10: McVvD7y96Uk · Cap 11: 3konzpa2UHY (publicados 25/11, na playlist)
 - Cap 12: aldbo9u78No · Cap 13: 586NIT-K_oU · Cap 14: 5T0KUMzqTMw · Cap 15: Cg1SLziDDio · Cap 16: NjMvka52OXA (publicados 25–26/11, na playlist)
 - Cap 20: e7aXCcbWlMo (publicado 04/12, na playlist; CRF 33 por ser longo)
+- Cap 21: QsGjh6LgJ6E (publicado 05/12, na playlist)
 - Caps 17, 18, 19: FALHARAM no Metricool ("You have reached your Metricool account limit"). Vídeos prontos em videos/; republicar quando o limite renovar ou subir à mão no Studio.
 - A partir do cap 8: gancho final (narradora + tela "A seguir", 20 s). Tela final clicável do YouTube: a autora configura no Studio (importar de vídeo).
 - Próximo: cap 12. Ritmo de publicação: a definir.
