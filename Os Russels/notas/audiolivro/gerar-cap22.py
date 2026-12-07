@@ -4,11 +4,11 @@ BASE = os.environ.get("GTTS_BASE", "/tmp/gtts") + "/gtts22"
 SCR = os.environ.get("GTTS_BASE", "/tmp/gtts")
 URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent"
 SR = 24000
-# cap 22 — vozes NOVAS a auditar com a autora: Meridiana (Aoede), Joseph (Alnilam), Matias (Sadachbia); Casandra ao vivo (Pulcherrima)
+# cap 22 — vozes NOVAS a auditar com a autora: Meridiana (Aoede), Joseph (Alnilam), Matias (Zephyr; Sadachbia saiu homem adulto, 60–135 Hz); Casandra ao vivo (Pulcherrima)
 V = {"N": "Vindemiatrix", "AU": "Leda", "EL": "Gacrux", "RAJ": "Algieba",
      "JOSH": "Zubenelgenubi", "DYLAN": "Achird",
      "HELLE": "Achernar", "LARSEN": "Kore",
-     "DAHL": "Callirrhoe", "MIK": "Sulafat", "FRED": "Autonoe", "LOV": "Laomedeia", "CAS": "Pulcherrima", "SOL": "Despina", "ING": "Aoede", "CR1": "Erinome", "CR2": "Callirrhoe", "CR3": "Zephyr", "JOSHW": "Zubenelgenubi", "NM": "Vindemiatrix", "ERIK": "Iapetus", "HJ": "Puck", "LYK": "Zephyr", "VIB": "Laomedeia", "LUN": "Sulafat", "MER": "Aoede", "JOSEPH": "Alnilam", "MAT": "Sadachbia"}
+     "DAHL": "Callirrhoe", "MIK": "Sulafat", "FRED": "Autonoe", "LOV": "Laomedeia", "CAS": "Pulcherrima", "SOL": "Despina", "ING": "Aoede", "CR1": "Erinome", "CR2": "Callirrhoe", "CR3": "Zephyr", "JOSHW": "Zubenelgenubi", "NM": "Vindemiatrix", "ERIK": "Iapetus", "HJ": "Puck", "LYK": "Zephyr", "VIB": "Laomedeia", "LUN": "Sulafat", "MER": "Aoede", "JOSEPH": "Alnilam", "MAT": "Zephyr"}
 NARR_AF = "asetrate=24000*0.88,aresample=24000,atempo=1.1364"  # narradora grave
 
 def tts(slug, voice, text, tries=4):
@@ -68,7 +68,7 @@ INT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ref-josh-aurora-
 CASP = "Diga com voz de mulher madura do campo, calorosa, baixa e contida: "
 MERP = "Diga em português do Brasil, com sotaque brasileiro, com voz de moça de vinte anos, alegre e espontânea: "
 JSP = "Diga com voz de homem de vinte e quatro anos, grave, sério e cortês: "
-MTP = "Diga com voz de menino de treze anos, curioso e direto, sem filtro: "
+MTP = "Diga com voz de menino de treze anos, voz de criança, ainda sem mudar, curioso e direto: "
 DYP = "Diga com voz de rapaz de dezenove anos, com humor seco e preguiçoso: "
 SEG = [
  ('f001', 'N', 'Você está ouvindo O Afilhado. Uma produção Romance no Bolso. Capítulo vinte e dois: A fazenda.', 1.2),
@@ -126,11 +126,11 @@ SEG = [
  ('f053', 'N', 'E foi só então que Aurora reparou que tinha mais uma pessoa. Sentado no canto oposto da varanda, encostado num pilar, com uma faca pequena na mão e uma pera quase descascada. Cabelos loiros mais escuros, mais bagunçados, mais compridos. Olhos verdes também. Mas alguma coisa no jeito de olhar era do pai, porque Josh tinha descrito o riso seco do irmão como o riso do Henrik, e Aurora viu o esboço daquele riso antes mesmo dele dizer qualquer coisa. Era Dylan, o irmão de dezenove anos.', 0.25),
  ('f054', 'N', 'Dylan acabou de descascar a pera. Mordeu. Olhou Aurora de cima a baixo. Não como Erik a teria olhado num salão da Brédigueide, com aquele cálculo de pretendente medindo dote, sobrenome e altura. Sem cálculo. Dylan estava só olhando. E disse, mastigando:', 0.25),
  ('f055', 'DYLAN', DYP + 'Então essa é a famosa Aurora Svensson de Copenhague. Não imaginei tão pequena.', 0.3),
- ('f056', 'N', 'Josh cortou, em tom de aviso:', 0.2),
+ ('f056', 'N', 'Josh interveio, em tom de aviso:', 0.2),
  ('f057', 'JOSH', JHS + 'Dylan. Olha os modos.', 0.3),
  ('f058', 'N', 'Dylan ergueu os ombros, sem soltar a faca nem a pera.', 0.2),
  ('f059', 'DYLAN', DYP + 'O que foi. Ela é pequena mesmo, ora. Não estou dizendo nada de mal.', 0.25),
- ('f060', 'N', 'E pra Aurora:', 0.2),
+ ('f060', 'N', 'E disse pra Aurora:', 0.2),
  ('f061', 'DYLAN', DYP + 'Bem-vinda à fazenda.', 0.3),
  ('f062', 'N', 'Aurora sentiu a porcelana da Brédigueide subir sozinha. Cortesia afiada. Não levantou a voz. Não levantou o queixo. Sorriu o sorriso que Madame Solberg teria aprovado em qualquer alpendre.', 0.25),
  ('f063', 'AU', BR + 'Obrigada. E você deve ser o Dylan. O Josh me avisou.', 0.3),
@@ -141,7 +141,7 @@ SEG = [
  ('f068', 'N', 'Dylan voltou à pera. Pra ele o assunto tinha terminado, e o próximo já estava começando.', 0.2),
  ('f069', 'DYLAN', DYP + 'Sacanagem. Quem ganhou o nosso jogo, a Aurora ou eu?', 0.3),
  ('f070', 'N', 'Meridiana respondeu sem hesitar, do lado da cesta caída:', 0.2),
- ('f071', 'MER', MERP + 'A Aurora, claro.', 0.25),
+ ('f071', 'MER', MERP + 'Foi a Aurora, claro.', 0.25),
  ('f072', 'DYLAN', DYP + 'Você está enviesada.', 0.25),
  ('f073', 'MER', MERP + 'Estou, sim.', 0.3),
  ('f074', 'N', 'Aurora não riu, mas algo subiu no peito dela que não era riso e que estava perto. Olhou pra Josh do outro lado do alpendre. Ele estava de pé, com a mão apoiada no parapeito, de olhos fechados. Não mais que meio segundo, e Aurora ia perder se piscasse. Mas não piscou. Josh não estava reagindo ao Dylan. Estava se contendo de reagir, porque qualquer reação maior entregaria, pra mãe, pra Meridiana e talvez até pro Joseph, que Aurora importava pra ele exatamente o que ele importava pra ela.', 0.25),
