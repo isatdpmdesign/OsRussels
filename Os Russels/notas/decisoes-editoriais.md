@@ -9,6 +9,7 @@
 | **peso / pesar / pesava / pesou / pesad-** (em qualquer flexão como metáfora emocional) | Virou jargão de IA. Exceção: usos literais inevitáveis (pesar farinha) confirmar com a autora. | jun/2026 |
 | **"calo da pena"** fora do Cap 19 | Canon antigo. Em capítulos novos, Josh tem mãos brutas de campo (calo de machado, nó dos dedos com arranhão antigo da pérgola). | jun/2026 |
 | **"como quem comenta o clima/tempo"** | Frase do Josh sobre o Dylan em `cap20:143`. Não reciclar em outros POVs. Cada personagem cria a régua própria. | jun/2026 |
+| **"viu e guardou" / "entendeu tudo e ia guardar" / "registrou e não comentou"** (e variações: "guardou para si", "registrou e arquivou", "fingiu não ter visto") | Virou jargão de IA, repetido em quase todos os capítulos. Quando um personagem percebe e decide calar, **mostrar o gesto concreto** (ergue a sobrancelha, volta a ajeitar o vestido, muda de assunto, limpa as mãos no avental) em vez de nomear o silêncio. Cap 22 corrigido em dez/2026; demais caps a varrer. | dez/2026 |
 | **Auto-referência a número de capítulo dentro da narração** ("o beijo do Cap 19", "do dia oito") | O personagem não sabe que está num livro. Usar referência interna do mundo ("a madrugada da sala de estar", "o bosque dos Russels"). | jun/2026 |
 
 ## Voz e estilo

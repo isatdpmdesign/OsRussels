@@ -94,6 +94,9 @@ revisao:
       motivo: "Virou jargão de IA como metáfora emocional."
       excecao: "Usos literais (pesar farinha, carregar coisa pesada) passam — confirmar com a autora."
       desde: "2026-06"
+    - termo: '(viu e guardou|e guardou para si|guardou para si|entendido tudo e (que )?ia guardar|registr(ou|ar|ava) e (arquivou|não comentou)|[Ss]entiu [A-ZÀ-Ú][a-zà-ú]+ não comentar)'
+      motivo: "Jargão de IA: personagem que percebe e cala. Mostrar o gesto concreto, não nomear o silêncio (autora, dez/2026)."
+      desde: "2026-12"
     - termo: 'calo da pena'
       motivo: "Canon antigo. Em capítulos novos Josh tem mãos brutas de campo."
       excecao: "Permitido no capítulo 19."

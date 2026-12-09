@@ -4,11 +4,11 @@ BASE = os.environ.get("GTTS_BASE", "/tmp/gtts") + "/gtts22"
 SCR = os.environ.get("GTTS_BASE", "/tmp/gtts")
 URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent"
 SR = 24000
-# cap 22 — vozes NOVAS a auditar com a autora: Meridiana (Aoede), Joseph (Alnilam), Matias (Zephyr; Sadachbia saiu homem adulto, 60–135 Hz); Casandra ao vivo (Pulcherrima)
+# cap 22 — vozes escolhidas pela autora em 09/12 (Casandra Autonoe, Meridiana Callirrhoe, Matias Puck, Joseph Orus); antes: Meridiana (Aoede), Joseph (Orus, escolha da autora), Matias (Zephyr; Sadachbia saiu homem adulto, 60–135 Hz); Casandra ao vivo (Pulcherrima)
 V = {"N": "Vindemiatrix", "AU": "Leda", "EL": "Gacrux", "RAJ": "Algieba",
      "JOSH": "Zubenelgenubi", "DYLAN": "Achird",
      "HELLE": "Achernar", "LARSEN": "Kore",
-     "DAHL": "Callirrhoe", "MIK": "Sulafat", "FRED": "Autonoe", "LOV": "Laomedeia", "CAS": "Pulcherrima", "SOL": "Despina", "ING": "Aoede", "CR1": "Erinome", "CR2": "Callirrhoe", "CR3": "Zephyr", "JOSHW": "Zubenelgenubi", "NM": "Vindemiatrix", "ERIK": "Iapetus", "HJ": "Puck", "LYK": "Zephyr", "VIB": "Laomedeia", "LUN": "Sulafat", "MER": "Aoede", "JOSEPH": "Alnilam", "MAT": "Zephyr"}
+     "DAHL": "Callirrhoe", "MIK": "Sulafat", "FRED": "Autonoe", "LOV": "Laomedeia", "CAS": "Autonoe", "SOL": "Despina", "ING": "Aoede", "CR1": "Erinome", "CR2": "Callirrhoe", "CR3": "Zephyr", "JOSHW": "Zubenelgenubi", "NM": "Vindemiatrix", "ERIK": "Iapetus", "HJ": "Puck", "LYK": "Zephyr", "VIB": "Laomedeia", "LUN": "Sulafat", "MER": "Callirrhoe", "JOSEPH": "Orus", "MAT": "Puck"}
 NARR_AF = "asetrate=24000*0.88,aresample=24000,atempo=1.1364"  # narradora grave
 
 def tts(slug, voice, text, tries=4):
@@ -65,14 +65,14 @@ JCP = "Diga com voz de rapaz de vinte e um anos, grave e calma, lendo baixinho u
 VB = "Diga em português do Brasil, com sotaque brasileiro, com alegria espontânea: "
 P1 = "Diga com voz de homem jovem, grave, baixa e aveludada, calma, sem animação: "
 INT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ref-josh-aurora-intenso.wav")
-CASP = "Diga com voz de mulher madura do campo, calorosa, baixa e contida: "
-MERP = "Diga em português do Brasil, com sotaque brasileiro, com voz de moça de vinte anos, alegre e espontânea: "
+CASP = "Diga com voz de mulher de cinquenta anos, mãe de fazenda do interior, calorosa, firme e direta, com sotaque do interior, puxando o R: "
+MERP = "Diga em português do Brasil, com voz de moça de vinte anos do interior, espontânea e moleca: "
 JSP = "Diga com voz de homem de vinte e quatro anos, grave, sério e cortês: "
-MTP = "Diga com voz de menino de treze anos, voz de criança, ainda sem mudar, curioso e direto: "
+MTP = "Diga com voz de menino de treze anos, garoto, voz de moleque que ainda não engrossou, curioso e direto: "
 DYP = "Diga com voz de rapaz de dezenove anos, com humor seco e preguiçoso: "
 SEG = [
  ('f001', 'N', 'Você está ouvindo O Afilhado. Uma produção Romance no Bolso. Capítulo vinte e dois: A fazenda.', 1.2),
- ('f002', 'N', 'Este capítulo continua nos olhos de Aurora. No capítulo anterior, ela e a prima Vibêke partiram de Copenhague com Josh, numa carruagem, para passar duas semanas em Sorô, na fazenda da família dele. Foram oito horas de estrada. A Vibêke dormiu no ombro de Aurora quase o caminho inteiro, e Aurora, com uma coragem nova, perguntou ao Josh se ele queria lhe perguntar alguma coisa. Ele respondeu que tinha várias perguntas. Mas nenhuma pra fazer ali dentro.', 1.0),
+ ('f002', 'N', 'Este capítulo continua nos olhos de Aurora. No capítulo anterior, ela e a prima Vibêke partiram de Copenhague com Josh, numa carruagem, para passar duas semanas em Sorô, na fazenda da família dele. Foram oito horas de estrada. A Vibêke dormiu no ombro de Aurora quase o caminho inteiro, e, no chão da carruagem, a bota de Josh encostou na botinha dela. Nenhum dos dois tirou o pé.', 1.0),
  ('f003', 'N', 'Aurora reconheceu pela mudança do som que estavam chegando. O cascalho que vinha rolando sob a carruagem havia oito horas começou a ralear, depois ficou irregular, depois cedeu lugar à terra batida. O ruído da roda virou um som mais surdo, mais quente. Os pássaros se aproximaram. O cheiro mudou, também: a poeira clara da estrada principal deu lugar a outra coisa, mais funda, com palha, com fumaça leve de fogão a lenha lá longe, com maçã madura que Aurora ainda não enxergava, mas que já reconhecia pelo nariz.', 0.25),
  ('f004', 'N', 'Vibêke, que tinha dormido cinco das oito horas no ombro de Aurora, acabou de acordar com os cabelos do lado esquerdo achatados, como se tivessem sido prensados a ferro. Sentou-se mais reta. Espreitou pela janela, e disse, com voz de menina diante de presente:', 0.25),
  ('f005', 'VIB', VB + 'Aurora. Aurora, olha!', 0.3),
@@ -100,10 +100,10 @@ SEG = [
  ('f027', 'N', 'E foi aí que Aurora viu. Talvez três segundos. Quatro. Viu o linho da camisa de Josh esticar nas costas dele quando o braço apertou Meridiana contra o peito. Viu o desenho do músculo da omoplata aparecer e desaparecer sob o tecido com o giro. Viu a linha do braço, a linha que carregava a irmã no ar como se ela pesasse o mesmo que a cesta de maçãs, e era a linha de um corpo que Aurora tinha visto uma vez só na vida: a tarde de maio em que Josh tinha escorado a pérgola do jardim sozinho, segurando uma viga rachada que cedia debaixo das glicínias. A tarde em que Aurora tinha descido o jardim com a desculpa de verificar a pérgola, que ela não estava verificando coisa nenhuma. Aquela tarde tinha sido a primeira vez. Esta era a segunda.', 0.25),
  ('f028', 'N', 'Nas manhãs da cozinha, Josh estava sentado, com a caneca, com o livro. Aurora conhecia Josh sentado. Mas Josh em movimento, segurando, erguendo, carregando, era outro Josh. Um Josh de quem ela tinha tido uma fagulha em maio, e que Copenhague tinha enfiado de novo num casaco de gola alta antes que ela pudesse entender. Aqui o casaco não estava. Aqui era linho fino, simples, amassado da viagem, e o linho não tinha mentido.', 0.3),
  ('f029', 'N', 'Aurora desviou o olhar. Tarde demais.', 0.4),
- ('f030', 'N', 'Meridiana, que ajeitava o vestido depois que Josh a tinha posto no chão, ofegando de tanto rir e tanto correr, tinha visto. Não estava olhando pro irmão. Estava olhando pra Aurora. Tinha visto Aurora ver. Meridiana sorriu. Não falou nada. Aurora reconheceu o silêncio. Era o silêncio de quem já tinha entendido tudo e que ia guardar.', 0.25),
+ ('f030', 'N', 'Meridiana, que ajeitava o vestido depois que Josh a tinha posto no chão, ofegando de tanto rir e tanto correr, tinha visto. Não estava olhando pro irmão. Estava olhando pra Aurora. Tinha visto Aurora ver. Meridiana sorriu. Não falou nada. Ergueu as sobrancelhas pra Aurora, de leve, e voltou a ajeitar o vestido, como se não tivesse visto coisa nenhuma.', 0.25),
  ('f031', 'N', 'Meridiana se aproximou e estendeu a mão, suja de terra. Não tirou a terra. Tinha os olhos verdes, o mesmo verde dos olhos de Josh, só que mais claros.', 0.25),
  ('f032', 'MER', MERP + 'Você deve ser a Aurora. O Josh escreveu sobre você.', 0.3),
- ('f033', 'N', 'Aurora aceitou a mão suja. Não soube como devolver a frase. Apertou. Disse oi. Por dentro, o desmoronamento. Ele escreveu sobre ela. Toda semana? Algumas? Que palavras? Que tipo de frase? Aurora não perguntou. Guardou. Meridiana fez a mesma coisa com Vibêke. Vibêke abraçou.', 0.25),
+ ('f033', 'N', 'Aurora aceitou a mão suja. Não soube como devolver a frase. Apertou. Disse oi. Por dentro, o desmoronamento. Ele escreveu sobre ela. Toda semana? Algumas? Que palavras? Que tipo de frase? Aurora não perguntou. Meridiana fez a mesma coisa com Vibêke. Vibêke abraçou.', 0.25),
  ('f034', 'N', 'Atrás de Meridiana, na sombra da porta da casa, alguém saía agora pra varanda. Mais alto que Josh, mais quadrado nos ombros, ruivo de verdade, cabelo e barba puxados pra cobre, olhos azuis. Aurora soube antes do nome. Joseph, o irmão mais velho, cumprimentou com uma reverência curta, bem-ensinada:', 0.25),
  ('f035', 'JOSEPH', JSP + 'Senhorita Svensson. Bem-vinda.', 0.25),
  ('f036', 'N', 'E pra Vibêke, no mesmo tom:', 0.2),
@@ -117,7 +117,7 @@ SEG = [
  ('f044', 'MAT', MTP + 'Olá. Você gosta?', 0.25),
  ('f045', 'AU', BR + 'De poesia?', 0.25),
  ('f046', 'MAT', MTP + 'É. Porque o Josh me disse que você lê. E eu queria saber se você gosta. Porque a mãe tem uma coleção do papai que ninguém olha mais, e eu queria mostrar.', 0.3),
- ('f047', 'N', 'Aurora riu. Foi pelo nariz, foi curto, foi a primeira risada do dia. E pensou que a última vez que tinha rido pelo nariz tinha sido quinze dias antes, quando Vibêke contou a história do pai sumido na fazenda. Duas risadas pelo nariz em quinze dias era, pra Aurora, uma maratona emocional.', 0.25),
+ ('f047', 'N', 'Aurora riu. Foi pelo nariz, foi curto, foi a primeira risada do dia, e veio antes que ela tivesse tempo de decidir se era educado rir.', 0.25),
  ('f048', 'AU', BR + 'Gosto, sim. Eu adoraria ver.', 0.25),
  ('f049', 'MAT', MTP + 'Pode ser hoje?', 0.25),
  ('f050', 'N', 'Casandra respondeu baixo, atrás de Aurora:', 0.2),
@@ -138,14 +138,14 @@ SEG = [
  ('f065', 'DYLAN', DYP + 'Avisou o quê?', 0.25),
  ('f066', 'N', 'Josh respondeu, seco:', 0.2),
  ('f067', 'JOSH', JHS + 'Tudo, Dylan. Avisei tudo.', 0.3),
- ('f068', 'N', 'Dylan voltou à pera. Pra ele o assunto tinha terminado, e o próximo já estava começando.', 0.2),
+ ('f068', 'N', 'Dylan voltou a descascar a pera. Pra ele o assunto tinha terminado, e o próximo já estava começando.', 0.2),
  ('f069', 'DYLAN', DYP + 'Sacanagem. Quem ganhou o nosso jogo, a Aurora ou eu?', 0.3),
  ('f070', 'N', 'Meridiana respondeu sem hesitar, do lado da cesta caída:', 0.2),
  ('f071', 'MER', MERP + 'Foi a Aurora, é claro.', 0.25),
  ('f072', 'DYLAN', DYP + 'Você está enviesada.', 0.25),
- ('f073', 'MER', MERP + 'Estou, sim.', 0.3),
+ ('f073', 'MER', MERP + 'Estou mesmo. Não tem como defender o Dylan.', 0.3),
  ('f074', 'N', 'Aurora não riu, mas algo subiu no peito dela que não era riso e que estava perto. Olhou pra Josh do outro lado do alpendre. Ele estava de pé, com a mão apoiada no parapeito, de olhos fechados. Não mais que meio segundo, e Aurora ia perder se piscasse. Mas não piscou. Josh não estava reagindo ao Dylan. Estava se contendo de reagir, porque qualquer reação maior entregaria, pra mãe, pra Meridiana e talvez até pro Joseph, que Aurora importava pra ele exatamente o que ele importava pra ela.', 0.25),
- ('f075', 'N', 'Casandra estava do lado do parapeito. Aurora não precisou virar: sentiu Casandra ver. Sentiu Casandra registrar. Sentiu Casandra não comentar. E Casandra disse:', 0.2),
+ ('f075', 'N', 'Casandra estava do lado do parapeito. Aurora não precisou virar pra saber que ela tinha visto o filho fechar os olhos. Casandra limpou as mãos no avental, devagar, e deu as ordens da casa:', 0.2),
  ('f076', 'CAS', CASP + 'Joseph, ajuda com os baús. Meridiana, leva a Aurora e a Vibêke pro quarto. Dylan, larga essa pera e tira a carruagem.', 0.3),
  ('f077', 'N', 'A casa entrou em movimento.', 1.0),
  ('f078', 'N', 'O quarto de Meridiana era pequeno e limpo. Cama de casal com colcha de retalhos. Janela única que dava pro pomar. Uma escrivaninha simples com um caderno aberto, uma caneta, dois ramos secos de alguma planta pendurados no batente. Não tinha lustre. Não tinha cortina grossa. Não tinha o cheiro de cera de móveis da Brédigueide. Meridiana falou, da porta:', 0.25),
@@ -175,13 +175,13 @@ SEG = [
  ('f102', 'CAS', CASP + 'Pulou nada, Dylan.', 0.3),
  ('f103', 'N', 'Matias rachou de rir, com a colher de sopa no meio da boca, e a sopa fez aquele caminho de quase-engasgo que as crianças fazem quando riem sem terminar de engolir. Joseph estendeu a mão sem comentar e bateu duas vezes nas costas do irmão. Matias engoliu. Continuou rindo.', 0.25),
  ('f104', 'N', 'Aurora ficou três segundos sem comer, pra absorver. Não era só o falar mastigando. Era o fato de que ninguém esperava o outro acabar a frase. Ninguém cortava com decoro: cortava porque tinha alguma coisa pra dizer agora, e a coisa não esperava. Casandra não tentou organizar o trânsito da conversa. Ria pelo nariz enquanto Vibêke contava à Meridiana uma história sobre Viborg, que Meridiana ouvia de olhos arregalados, sem largar a colher.', 0.25),
- ('f105', 'N', 'Josh fez uma careta pra Meridiana com o garfo na boca. Meridiana riu de boca cheia e devolveu uma careta com o pão na bochecha. Aurora viu cinco anos virarem zero em três segundos. Matias tentou copiar a careta da irmã e errou. E Dylan, do meio da mesa, olhou pra Aurora:', 0.2),
+ ('f105', 'N', 'Josh fez uma careta pra Meridiana com o garfo na boca. Meridiana riu de boca cheia e devolveu uma careta com o pão na bochecha. Aurora viu cinco meses virarem zero em três segundos. Matias tentou copiar a careta da irmã e errou. E Dylan, do meio da mesa, olhou pra Aurora:', 0.2),
  ('f106', 'DYLAN', DYP + 'Aurora. Como é que vocês comem na Brédigueide?', 0.25),
  ('f107', 'AU', BR + 'De boca fechada.', 0.3),
  ('f108', 'N', 'A sala caiu na risada. Até Joseph deixou o canto da boca subir meio milímetro. Dylan não se ofendeu:', 0.2),
  ('f109', 'DYLAN', DYP + 'Bom, então fica difícil pra você aqui.', 0.25),
  ('f110', 'AU', BR + 'Eu me adapto, Dylan.', 0.3),
- ('f111', 'N', 'Casandra estendeu a mão sem virar a cabeça e deu um cascudo de leve na nuca do Dylan, do jeito que devia fazer havia vinte e seis anos. Dylan reclamou. Ninguém deu atenção.', 0.25),
+ ('f111', 'N', 'Casandra estendeu a mão sem virar a cabeça e deu um cascudo de leve na nuca do Dylan, do jeito que devia fazer desde que o Dylan tinha aprendido a falar. Dylan reclamou. Ninguém deu atenção.', 0.25),
  ('f112', 'N', 'A travessa de batatas, depois de duas voltas pela mesa, ficou com uma única batata no centro. Matias estendeu a mão. Dylan estendeu a mão. Os dois esbarraram no garfo um do outro. Joseph estendeu o próprio garfo, espetou a batata, partiu em duas com a precisão de quem fazia isso desde que a Meridiana nasceu, e pôs as duas metades nos pratos dos dois irmãos. Sem palavra. Voltou pra sopa dele.', 0.25),
  ('f113', 'N', 'Matias riu. Dylan reclamou que a metade dele era menor. Era: Joseph tinha cortado de propósito. Dylan disse que ia se vingar. Alguém chutou alguém debaixo da mesa, e Matias deu um pulinho discreto e fitou Dylan com indignação.', 0.3),
  ('f114', 'N', 'Aurora não tinha palavra na cabeça pra como se sentia. Depois encontrou uma. A palavra era descansar. Aurora descansou.', 0.4),
@@ -189,7 +189,7 @@ SEG = [
  ('f116', 'N', 'Olhando como ele não tinha olhado nenhuma vez na Brédigueide. Sem disfarce. Sem cortesia. Tinha a colher parada no meio do caminho, com a sopa esfriando dentro dela, e tinha esquecido de mastigar. Olhava pra Aurora como uma coisa que ele não esperava ver e que acabou de ver. Aurora rindo. Aurora leve. E Aurora viu Josh ver. E soube que aquela versão dela, a que ria pelo nariz e pela boca na mesa de uma fazenda da Zelândia, era a versão que Josh queria pra si.', 0.25),
  ('f117', 'N', 'Aurora segurou o olhar um segundo a mais do que devia. Depois baixou os olhos pro prato, e falou com a voz firme, no automático de uma vida de treino:', 0.2),
  ('f118', 'AU', BR + 'Vibêke, você tem que provar esse queijo. O Josh me disse que era assim que ele queria que eu provasse o queijo da Casandra, antes da viagem acabar.', 0.3),
- ('f119', 'N', 'Vibêke não desconfiou de nada. E Meridiana, que desconfiou, fingiu não ter desconfiado.', 1.0),
+ ('f119', 'N', 'Vibêke provou o queijo sem desconfiar de nada. Meridiana provou também, e sorriu pro próprio prato.', 1.0),
  ('f120', 'N', 'Quando o jantar acabou, Vibêke subiu pra ajudar Meridiana a levar as coisas da escrivaninha pro quarto novo, e Casandra foi pra cozinha com Joseph organizar a manhã seguinte. Aurora pediu licença pra tomar um ar antes de dormir. Casandra disse:', 0.2),
  ('f121', 'CAS', CASP + 'Vai. Tem um caminho de pedra que sai da porta dos fundos. Segue ele, que ele te leva pro meio do pomar. Não passa do pomar.', 0.3),
  ('f122', 'N', 'Aurora prometeu. Casandra apertou o ombro dela antes que ela saísse. Apertou e soltou. Aurora respirou diferente no caminho da porta. Saiu.', 0.4),
@@ -236,7 +236,7 @@ SEG = [
  ('f163', 'N', 'Silêncio. Aurora viu o pomo de adão do Josh se mexer. Viu o pulso da têmpora dele bater mais rápido. Sabia que ele tinha ouvido. Aurora respirou. A frase seguinte saiu sozinha. Não tinha sido planejada.', 0.2),
  ('f164', 'AU', AI + 'Eu queria caber em mais algum lugar do mundo, Josh, do jeito que eu cabi aqui hoje.', 0.5),
  ('f165', 'N', 'Silêncio. Aurora ouviu Josh respirar fundo. Era uma respiração que ela tinha aprendido a reconhecer: a inspiração mais funda do que o costume, a que Josh dava antes de dizer uma coisa difícil.', 0.3),
- ('f166', 'JOSH', 'CLIP:josh_aurora_intenso', 0.3),
+ ('f166', 'JOSH', 'CLIP:josh_aurora', 0.3),
  ('f167', 'AU', AI + 'Oi, Josh.', 0.3),
  ('f168', 'JOSH', 'Eu...', 0.2),
  ('f169', 'N', 'Josh parou no meio da palavra. Aurora virou meio rosto pra olhar ele de lado. Josh continuava com os olhos fixos no escuro do pomar. A mandíbula travada.', 0.2),
@@ -246,24 +246,24 @@ SEG = [
  ('f173', 'AU', AI + 'Hora pra quê? Fala. Você já começou.', 0.3),
  ('f174', 'N', 'Aurora ouviu, na própria voz, uma firmeza que ela não soube de onde tinha vindo. Foi a primeira vez na vida que ela insistia em alguma coisa com Josh sem cobrir a insistência com cortesia. Josh demorou mais um momento. Aurora não interrompeu o demorar. Por fim, ele disse, mais baixo do que tinha estado a noite inteira:', 0.2),
  ('f175', 'JOSH', 'Se eu falar, eu vou ter que ouvir uma resposta de você. E você só tem duas possíveis, Aurôra. Uma me destrói de um jeito. A outra me destrói por inteiro. Eu não consigo escolher qual é a pior. E enquanto eu não conseguir escolher, eu não consigo perguntar.', 0.3),
- ('f176', 'N', 'Aurora ficou parada.', 0.2),
+ ('f176', 'N', 'Aurora ficou imóvel.', 0.2),
  ('f177', 'AU', AI + 'Que tipo de pergunta?', 0.3),
  ('f178', 'N', 'Josh balançou a cabeça uma vez, como quem se rende a uma coisa que tinha planejado não fazer.', 0.2),
  ('f179', 'JOSH', 'É uma pergunta sobre você caber aqui. Sobre você querer caber aqui. Sobre o que eu faço com a minha vida inteira se a sua resposta for sim. Sobre o que eu faço com a minha vida inteira se a sua resposta for não.', 0.3),
  ('f180', 'N', 'Josh respirou fundo.', 0.2),
  ('f181', 'JOSH', 'Mas tem outras coisas, Aurôra, que vêm com essa pergunta. Coisas que eu sei e que você ainda não calculou.', 0.25),
  ('f182', 'AU', AI + 'Quais coisas?', 0.3),
- ('f183', 'N', 'Josh demorou. Olhou pras macieiras. Voltou.', 0.2),
- ('f184', 'JOSH', P1 + 'Eu sei o que você tem na Brédigueide. Vestido pago por modista. Seda francesa. Bailes de temporada. Casa em rua boa. Cinco talheres de prata por pessoa. Aqui na fazenda, você ia ter o que a minha mãe tem. Que é uma vida boa, Aurôra. É a vida que é. Mas é menos do que você tem hoje, no padrão do mundo. Eu não tenho como te dar de volta o que eu te tirar.', 0.3),
+ ('f183', 'N', 'Josh demorou a responder. Olhou pras macieiras. Voltou.', 0.2),
+ ('f184', 'JOSH', P1 + 'Eu sei o que você tem na Brédigueide: vestido pago por modista, seda francesa, bailes de temporada, casa em rua boa, cinco talheres de prata por pessoa. Aqui na fazenda, você ia ter o que a minha mãe tem, que é uma vida boa, Aurôra, é a vida que é, mas é menos do que você tem hoje no padrão do mundo. Eu não tenho como te dar de volta o que eu te tirar.', 0.3),
  ('f185', 'N', 'Aurora respirou de leve. Não interrompeu.', 0.2),
- ('f186', 'JOSH', P1 + 'E você tem dezoito anos.', 0.3),
+ ('f186', 'JOSH', P1 + 'E você é jovem, Aurôra.', 0.3),
  ('f187', 'N', 'Aurora ficou olhando pra ele.', 0.2),
  ('f188', 'JOSH', P1 + 'Você nunca se apaixonou antes. Você não sabe ainda se o que você sente comigo é a paixão da sua vida, ou se é a primeira coisa que parece paixão. Eu tenho uns dois anos e meio a mais que você. Eu sei que tem diferença. Eu sei exatamente o que eu estou sentindo, mas você não. Você pode descobrir daqui a dois anos, três, que o que você tem hoje passou. E aí já não vai dar pra desfazer.', 0.5),
  ('f189', 'N', 'Uma pausa longa.', 0.3),
  ('f190', 'JOSH', P1 + 'Por isso eu não pergunto. Porque o sim me destrói pelo caminho de te ver perder o que você tinha. E o não, Aurôra... o não eu já não sei se sobrevivo. Eu não consigo perguntar.', 0.4),
  ('f191', 'N', 'Aurora ouviu inteiro sem interromper. Não chorou. Não desviou o olhar. Abriu a boca. Não saiu palavra. Fechou a boca. E entendeu. Não tudo, não em frase fechada, mas o suficiente.', 0.25),
  ('f192', 'N', 'Entendeu que Josh estava perguntando se ela viveria ali. Nesta fazenda. Com Casandra fazendo pão de madrugada, com Meridiana recolhendo ovo antes do sol, com Dylan dizendo que ela era pequena e nada mais. Com Matias mostrando a poesia do pai. Sem porcelana, sem lustre, sem cinco talheres de prata por pessoa, sem Eleonora medindo cada respiração. A vida inteira que Josh podia oferecer, que era essa, porque ele não tinha outra pra dar.', 0.25),
- ('f193', 'N', 'E entendeu por que Josh não tinha feito a pergunta. Não era medo da resposta. Era certeza. A certeza que ele tinha formado em cinco meses do outro lado da mesa da Brédigueide, de casaco preto e gola alta com o bordado da mãe na lapela, de que Aurora merecia coisa melhor do que ele podia oferecer, no padrão do mundo dela. E a certeza, também, que ele acabara de dizer em voz alta: que dezoito anos era jovem demais pra uma decisão sem volta.', 0.25),
+ ('f193', 'N', 'E entendeu por que Josh não tinha feito a pergunta. Não era medo da resposta. Era certeza. A certeza que ele tinha formado em cinco meses do outro lado da mesa da Brédigueide, de casaco preto e gola alta com o bordado da mãe na lapela, de que Aurora merecia coisa melhor do que ele podia oferecer, no padrão do mundo dela. E a certeza, também, que ele acabara de dizer em voz alta: que ela era jovem demais pra uma decisão sem volta.', 0.25),
  ('f194', 'N', 'E entendeu, ali na grama do pomar, com o pé descalço dele a um centímetro da mão dela e a fazenda inteira escura em volta dos dois, que ela cabia. Que tinha desabotoado um casaco que nem sabia estar usando. Que tinha cabido na sopa de cevada, na batata partida ao meio pelo Joseph, na risada do Matias, na zoeira do Dylan, no abraço da Casandra com as duas mãos vermelhas, no silêncio limpo entre Meridiana e ela. Que aquela palavra que tinha encontrado no meio do jantar, descansar, significava, no fundo, ser ela mesma sem ser corrigida. Sem ser medida. Ninguém ali a tinha julgado, em nenhum segundo do dia inteiro.', 0.25),
  ('f195', 'N', 'E entendeu, por último, uma coisa que Josh tinha errado. Aurora sabia o que sentia. Sabia distinguir. Tinha dezoito anos e meio, e tinha aprendido, nos últimos cinco meses olhando Josh atravessar a casa do pai dela, que o que estava sentindo não era primeira coisa nenhuma. Era a única coisa. Não disse isso em voz alta. Não cabia. Mas guardou, dentro, na frase mais limpa que já tinha guardado na vida: eu sei. Você está errado nessa parte. Eu sei.', 0.3),
  ('f196', 'N', 'Aurora não pôs nada disso em palavra. Só sentiu. Desceu pelo peito como uma coisa boa que ela não tinha pedido pra carregar. E disse:', 0.2),

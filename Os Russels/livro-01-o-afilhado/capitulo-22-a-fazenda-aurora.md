@@ -80,9 +80,7 @@ Meridiana, que se reordenava ajeitando o vestido no corpo depois que Josh a tinh
 
 Meridiana sorriu.
 
-Não falou nada.
-
-Aurora reconheceu o silêncio. Era o silêncio de quem já tinha entendido tudo e que ia guardar.
+Não falou nada. Ergueu meio milímetro as sobrancelhas pra Aurora e voltou a ajeitar o vestido, como se não tivesse visto coisa nenhuma.
 
 Meridiana se aproximou. Estendeu a mão (suja de terra; não tirou a terra). Olhos verdes que Aurora ia descobrir, depois, que eram o mesmo verde dos olhos de Josh, só que mais claros.
 
@@ -90,7 +88,7 @@ Meridiana se aproximou. Estendeu a mão (suja de terra; não tirou a terra). Olh
 
 Aurora aceitou a mão suja. Não soube como devolver a frase. Apertou. Disse oi.
 
-Por dentro, o desmoronamento. Ele escreveu sobre ela. Toda semana? Algumas? Que palavras? Que tipo de frase? Aurora não perguntou. Guardou.
+Por dentro, o desmoronamento. Ele escreveu sobre ela. Toda semana? Algumas? Que palavras? Que tipo de frase? Aurora não perguntou.
 
 Meridiana fez a mesma coisa com Vibeke. Vibeke abraçou.
 
@@ -118,7 +116,7 @@ Tinha um menino no canto do alpendre, do outro lado da Casandra. Magro, descalç
 
 — É. Porque Josh me disse que você lê. E eu queria saber se você gosta. Porque a mãe tem uma coleção do papai que ninguém olha mais, e eu queria mostrar.
 
-Aurora riu. Foi pelo nariz, foi curto, foi a primeira risada do dia, e Aurora pensou (porque era impossível não pensar) que tinha rido pelo nariz pela primeira vez em semanas na quarta de quinze dias atrás, quando Vibeke tinha contado a história do pai sumido na fazenda. Duas risadas pelo nariz em quinze dias era, pessoalmente, pra Aurora, uma maratona emocional.
+Aurora riu. Foi pelo nariz, foi curto, foi a primeira risada do dia, e veio antes que ela tivesse tempo de decidir se era educado rir.
 
 — Gosto, sim. Eu adoraria ver.
 
@@ -162,9 +160,7 @@ Aurora não riu, mas algo subiu no peito dela que não era riso e que estava per
 
 Josh estava de pé com a mão apoiada no parapeito. Tinha os olhos fechados. Não mais que meio segundo (Aurora ia perder se piscasse) mas Aurora não piscou. Viu. Josh tinha fechado os olhos exatamente meio segundo. Não estava reagindo ao Dylan. Estava se contendo de reagir ao Dylan, porque qualquer reação maior do que Dylan. com aquele tom seco que Josh acabara de usar entregaria, pra Casandra e pra Meridiana e talvez até pro Joseph, que Aurora importava pra Josh exatamente o que ele importava pra ela.
 
-Casandra estava do lado do parapeito. Aurora não tinha precisado virar pra Casandra: sentiu Casandra ver. Sentiu Casandra registrar. Sentiu Casandra não comentar.
-
-Casandra disse:
+Casandra estava do lado do parapeito. Aurora não precisou virar pra saber que ela tinha visto o filho fechar os olhos. Casandra limpou as mãos no avental, devagar, e deu as ordens da casa:
 
 — Joseph, ajuda com os baús. Meridiana, leva Aurora e Vibeke pro quarto. Dylan, larga essa pera e tira a carruagem.
 
@@ -238,7 +234,7 @@ Aurora ficou três segundos sem comer pra absorver.
 
 Não era só o falar mastigando. Era o fato de que ninguém esperava o outro acabar a frase. Ninguém cortava com decoro: cortava porque tinha alguma coisa pra dizer agora e a coisa não esperava. Casandra não tentou organizar o trânsito da conversa. Casandra ria pelo nariz do lado de cá da mesa enquanto Vibeke contava à Meridiana uma história sobre Viborg que Meridiana ouvia com olhos arregalados sem largar a colher.
 
-Josh, do outro lado da mesa, fez uma careta pra Meridiana com o garfo na boca. Meridiana viu, riu com a boca cheia, e devolveu uma careta com o pão na bochecha. Aurora viu cinco anos virarem zero em três segundos. Joseph não comentou. Matias tentou copiar a careta de Meridiana e errou.
+Josh, do outro lado da mesa, fez uma careta pra Meridiana com o garfo na boca. Meridiana viu, riu com a boca cheia, e devolveu uma careta com o pão na bochecha. Aurora viu cinco meses virarem zero em três segundos. Joseph não comentou. Matias tentou copiar a careta de Meridiana e errou.
 
 Dylan, do meio da mesa, olhou pra Aurora e disse:
 
@@ -252,7 +248,7 @@ A sala caiu na risada. Mesmo Joseph deixou o canto da boca subir meio milímetro
 
 — Eu adapto.
 
-Casandra estendeu a mão sem virar a cabeça e deu um cascudo de leve na nuca do Dylan, do jeito que ela devia fazer há vinte e seis anos. Dylan reclamou. Ninguém deu atenção.
+Casandra estendeu a mão sem virar a cabeça e deu um cascudo de leve na nuca do Dylan, do jeito que ela devia fazer desde que o Dylan tinha aprendido a falar. Dylan reclamou. Ninguém deu atenção.
 
 A travessa de batatas, depois de duas voltas pela mesa, restou com uma única batata no centro. Matias estendeu a mão pra pegar. Dylan estendeu a mão pra pegar. Os dois esbarraram no garfo um do outro. Joseph estendeu o próprio garfo, espetou a batata no meio, partiu em duas com a precisão de quem fazia isso desde a vinda da Meridiana ao mundo, e pôs as duas metades nos pratos dos dois irmãos. Sem palavra. Voltou pra sopa dele.
 
@@ -272,7 +268,7 @@ Aurora segurou o olhar um segundo a mais do que devia. Depois baixou os olhos pr
 
 — Vibeke. — A voz dela saiu firme, no automático de uma vida de treino. — Você tem que provar esse queijo. Josh me disse que era assim que ele queria que eu provasse o queijo da Casandra antes da viagem acabar.
 
-Vibeke não tinha desconfiança de nada, e Meridiana, que tinha, fingiu não ter.
+Vibeke provou o queijo sem desconfiar de nada. Meridiana provou também, e sorriu pro próprio prato.
 
 *
 
