@@ -264,11 +264,11 @@ Em algum momento (Aurora não saberia precisar quando) ela percebeu que ria. Nã
 
 Olhando como ele não tinha olhado nenhuma vez na Bredgade. Sem disfarce. Sem cortesia. Josh tinha a colher parada no meio do caminho entre a tigela e a boca, com a sopa esfriando dentro dela, e tinha esquecido de mastigar. Olhava pra Aurora como uma coisa que ele não esperava ver e que ele acabou de ver. Aurora rindo. Aurora leve. Aurora — não tinha o adjetivo certo pra essa Aurora, e Josh estava olhando ela tentando achar. E Aurora viu Josh ver. E soube que aquela versão dela (a versão que ria pelo nariz e pela boca com o ombro pulando uma vez na mesa de uma fazenda da Zelândia) era a versão que Josh queria pra si.
 
-Aurora segurou o olhar um segundo a mais do que devia. Depois baixou os olhos pro prato e, pra ninguém perceber, puxou outro assunto.
+Aurora segurou o olhar um segundo a mais do que devia. E percebeu que, se segurasse mais um, a mesa inteira ia ver o que ela estava vendo: Josh com a colher parada no ar e a cara de bobo de quem tinha esquecido onde estava. Baixou os olhos pro prato e virou-se pra Casandra.
 
-— Vibeke. — A voz dela saiu firme, no automático de uma vida de treino. — Você tem que provar esse queijo. Josh me disse que queria que eu provasse o queijo da Casandra antes da viagem acabar.
+— A senhora me ensina essa sopa de cevada antes de eu ir embora? — A voz dela saiu firme, no automático de uma vida de treino.
 
-Vibeke provou o queijo sem desconfiar de nada. Meridiana provou também, e sorriu pro próprio prato.
+Casandra disse que ensinava, sim, era só acordar cedo, e a mesa voltou a falar toda ao mesmo tempo. Ninguém reparou em mais nada. Só Meridiana, que sorriu pro próprio prato.
 
 *
 
