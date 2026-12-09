@@ -100,6 +100,10 @@
 | Frederikke | Gemini Autonoe | cap 4 |
 | Lovise | Gemini Laomedeia | cap 4 |
 | Casandra (cartas) | Gemini Pulcherrima | estreia no cap 5 — **a auditar com a autora** |
+| Casandra (ao vivo) | Gemini Autonoe + prefixo de mulher do interior, puxando o R | cap 22, escolhida pela autora (Pulcherrima soava igual à Eleonora) |
+| Meridiana | Gemini Callirrhoe | cap 22 (Aoede soava igual à Aurora) |
+| Joseph | Gemini Orus | cap 22 |
+| Matias | Gemini + filtro de voz de menino do CapCut, aplicado pela autora; falas em `sfx/matias_cap22_*.wav` | cap 22. Gemini puro saiu adulto/feminino; a ElevenLabs bloqueia criar voz de menino |
 | Aarav (morto) | narradora + filtro memória | só em lembrança |
 
 ## Mapa de pronúncia (escrever como se fala)
