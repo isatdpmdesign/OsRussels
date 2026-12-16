@@ -215,3 +215,8 @@ if __name__ == "__main__":
         "loudnorm=I=-16:TP=-1.5:LRA=11","-ar","44100","-codec:a","libmp3lame","-b:a","192k",
         f"{SCR}/cap23-completo.mp3","-loglevel","error"],check=True)
     print("TOTAL", f"{len(mix)/SR:.1f}s")
+
+# Takes escolhidos pela autora (16/12), gravados direto no .seg.wav:
+#   g116 AU  "É o Josh. Eu sei que é você."  (AI)  — take 6b
+#   g131 JOSH "Ei... Aurora."  (P1)  — o "Ei" na frente evita o "Oraurora"
+#   g135 AU  "É, mas achamos uma melhor."  ("…num tom sincero e contido, com um risinho curto no final:") — take 5d
