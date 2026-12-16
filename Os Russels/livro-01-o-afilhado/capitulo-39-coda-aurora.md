@@ -135,8 +135,8 @@ macieira da Meridiana no jardim.
 
 Josh cavou. Aurora plantou. Escolheram o canto
 direito, perto das roseiras do Aarav, de
-propósito e sem precisar dizer o propósito em
-voz alta: a filha da Berta ia crescer do lado
+propósito e sem precisar dizer o propósito
+um ao outro: a filha da Berta ia crescer do lado
 das rosas do irmão, e o jardim da Bredgade ia
 ficar sendo o lugar onde as duas famílias de
 plantas se encostavam.

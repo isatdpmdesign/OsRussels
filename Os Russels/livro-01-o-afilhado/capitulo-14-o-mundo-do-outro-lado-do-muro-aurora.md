@@ -194,7 +194,7 @@ Aurora olhou para ele. E sentiu, debaixo da cautela, debaixo da cicatriz ainda f
 
 Aurora fez o som. O som de antes da briga. O fragmento de riso: curto, rouco, surpreendido com a própria existência. O som que Josh fizera nascer num jardim com uma piada sobre avaliar gado e que Aurora achava ter perdido para sempre e que agora reaparecia, frágil, relutante, mas real.
 
-Josh ouviu o som. E algo aconteceu no rosto dele que Aurora viu e guardou e que ficaria guardado por muito tempo: alívio. Um alívio tão profundo e tão visível que era como ver alguém emergir da água depois de prender a respiração por tempo demais.
+Josh ouviu o som. E algo aconteceu no rosto dele que Aurora ia lembrar por muito tempo: alívio. Um alívio tão profundo e tão visível que era como ver alguém emergir da água depois de prender a respiração por tempo demais.
 
 — Sexta — disse Aurora. — Oito horas. Saímos juntos. Você diz ao meu pai que vai a um encontro do grupo de estudos da universidade. Eu digo que vou dormir na Ingrid. Nós nos encontramos na esquina da Bredgade com a Fredericiagade.
 

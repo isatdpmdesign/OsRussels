@@ -666,7 +666,7 @@ mandado descer. Sentiu o peito dela inteiro tomado
 por uma coisa que ela não tinha como controlar e
 que ela só tinha lido em livro do Aarav: era amor
 em corpo de menina que acabou de ouvir um homem
-dizer que a ama em voz alta pela primeira vez.
+dizer, pela primeira vez, que a ama.
 
 — Eu também te amo, Josh. E agora você tem
 direito.

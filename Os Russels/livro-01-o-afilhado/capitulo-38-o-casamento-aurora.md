@@ -184,7 +184,7 @@ rosto e nós não temos tempo.
 cisco. — Eleonora foi até a porta, pôs a mão
 na maçaneta, e parou. Sem virar: — Você
 escolheu bem, Aurora. Eu demorei pra dizer
-isso em voz alta. Estou dizendo agora.
+isso. Estou dizendo agora.
 
 Saiu antes que a filha respondesse.
 

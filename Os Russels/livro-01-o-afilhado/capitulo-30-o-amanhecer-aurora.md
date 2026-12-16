@@ -240,7 +240,7 @@ Vibeke ficou quieta.
 — Falei.
 
 — Aurora, tem mulher casada há vinte anos que
-nunca disse uma frase dessas em voz alta.
+nunca teve coragem de dizer uma frase dessas.
 
 Aurora cobriu a boca com a mão pra rir baixo.
 Vibeke pegou o pulso dela e ficou assim, com a
@@ -387,7 +387,7 @@ foi sobre ele.
 você.
 
 — Vibeke — disse Aurora baixo, ainda no susto
-de ouvir em voz alta.
+de ouvir aquilo da boca de outra pessoa.
 
 — Eu tô boquiaberta. Eu tô surtando. Eu vou
 precisar ficar deitada o dia inteiro pra

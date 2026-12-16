@@ -83,8 +83,8 @@ saísse. O importante era começar.
 Começou.
 
 Aurora abriu a boca e sentiu a palavra "amo"
-raspar na garganta seca. Nunca tinha dito aquilo em
-voz alta pra ninguém. Disse antes que o medo a
+raspar na garganta seca. Nunca tinha dito aquilo
+pra ninguém. Disse antes que o medo a
 puxasse de volta pra dentro.
 
 — Mamãe. Eu amo o Josh.

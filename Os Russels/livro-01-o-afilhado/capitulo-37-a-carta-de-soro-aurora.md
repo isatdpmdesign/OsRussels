@@ -294,7 +294,7 @@ famílias com três décadas de negócios. No
 terceiro jantar, quando a notícia da aprovação
 do Josh na prova da universidade circulou
 junto com a sobremesa, uma senhora que Aurora
-mal conhecia declarou, em voz alta, que sempre
+mal conhecia declarou, para a mesa inteira ouvir, que sempre
 tinha achado o jovem Russel um rapaz de
 futuro.
 

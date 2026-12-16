@@ -306,7 +306,7 @@ Aurora olhou para o salão. Ingrid tinha razão. Desde a dança com Raj, nenhum 
 
 — São. Olhe para você. Você é a garota mais bonita deste salão e eles sabem disso. Mas nenhum tem a coragem de atravessar a sala e convidá-la para dançar porque teriam que explicar aos pais, e os pais teriam que explicar aos amigos, e os amigos teriam que explicar a si mesmos por que acham estranho que um filho deles dance com a filha de Raj Svensson.
 
-Aurora não respondeu. Não porque discordasse. Porque concordar em voz alta tornaria a coisa real de um modo que ela preferia evitar.
+Aurora não respondeu. Não porque discordasse. Porque dizer que concordava tornaria a coisa real de um modo que ela preferia evitar.
 
 — Eu danço com você — disse Ingrid. — Será escandaloso e delicioso.
 

@@ -46,7 +46,7 @@ Aurora inclinou a cabeça. Processou.
 
 — Não. Você não o conhece.
 
-A frase teve um peso que Josh mereceu. Aurora estava dizendo, com aquela precisão cirúrgica que era marca registrada dela: *você não tem o direito de julgar alguém que eu conheço e você não.* E ela estava certa. Completamente certa. Josh não conhecia Erik. Nunca conversara com Erik. Tudo o que sabia sobre Erik vinha do sarau — duas horas de observação à distância, filtradas por um ciúme que Josh se recusava a nomear em voz alta mas que pulsava dentro dele com a regularidade de um segundo coração.
+A frase teve um peso que Josh mereceu. Aurora estava dizendo, com aquela precisão cirúrgica que era marca registrada dela: *você não tem o direito de julgar alguém que eu conheço e você não.* E ela estava certa. Completamente certa. Josh não conhecia Erik. Nunca conversara com Erik. Tudo o que sabia sobre Erik vinha do sarau — duas horas de observação à distância, filtradas por um ciúme que Josh se recusava a admitir mas que pulsava dentro dele com a regularidade de um segundo coração.
 
 — Tem razão — disse Josh. — Desculpe. Não é da minha conta.
 

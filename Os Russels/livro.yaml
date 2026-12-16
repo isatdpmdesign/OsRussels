@@ -100,7 +100,7 @@ revisao:
     - termo: '(como quem arquiva|arquiv\w+ (a|aquela|essa|esta) (informação|frase|imagem|cena)|pra usar depois|para usar depois)'
       motivo: "Jargão de IA da mesma família do 'viu e guardou': personagem que arquiva a informação pra usar depois. A autora reclamou de novo no cap 23 ('todo capítulo alguém faz isso'). Mostrar o gesto concreto."
       desde: "2026-12"
-    - termo: '(?<!lia )(?<!ler )(?<!leu )(?<!lendo )(?<!lê )em voz alta'
+    - termo: '(?<!lia )(?<!ler )(?<!leu )(?<!Leu )(?<!Leia )(?<!leia )(?<!lendo )(?<!lê )(?<!declamava )em voz alta(?! o suficiente)'
       motivo: "Tique de IA ('dita em voz alta', 'feita em voz alta', 'admitida em voz alta'). Era cota 1; a autora pediu duas vezes pra sair (cap 23, dez/2026). Dizer o que é: contou, admitiu, confessou, disse."
       excecao: "Leitura em voz alta literal (lia em voz alta) passa."
       desde: "2026-12"

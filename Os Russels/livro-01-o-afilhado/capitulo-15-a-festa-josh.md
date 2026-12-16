@@ -60,7 +60,7 @@ Ingrid passou direto pelo abraço, com aquela eficiência de quem está cumprind
 
 — Existe outra? — disse Aurora.
 
-— Não que eu saiba. Bem-vindos. Ponche é horrível. Cerveja é decente. Comida é melhor do que se imagina porque Lykke fez parte. Lykke está lá dentro, vai dizer alô. Russel — Hjalmar olhou para Josh de cima a baixo, devagar, sem pressa e sem nenhuma vergonha, com um interesse que não tinha nada de avaliação de rival. Josh percebeu. E percebeu também, com uma surpresa que guardou para si, que não se incomodou: no campo aquilo não se dizia, mas existia, e Hjalmar Eriksen parecia ter decidido, ao menos ali, nos fundos do próprio quintal, não esconder. — Russel, prazer. Muito prazer. Tem alguém no quintal jogando algo que parece dardos mas é, na verdade, um crime. Se quiser participar.
+— Não que eu saiba. Bem-vindos. Ponche é horrível. Cerveja é decente. Comida é melhor do que se imagina porque Lykke fez parte. Lykke está lá dentro, vai dizer alô. Russel — Hjalmar olhou para Josh de cima a baixo, devagar, sem pressa e sem nenhuma vergonha, com um interesse que não tinha nada de avaliação de rival. Josh percebeu. E percebeu também, surpreso, que não se incomodou: no campo aquilo não se dizia, mas existia, e Hjalmar Eriksen parecia ter decidido, ao menos ali, nos fundos do próprio quintal, não esconder. — Russel, prazer. Muito prazer. Tem alguém no quintal jogando algo que parece dardos mas é, na verdade, um crime. Se quiser participar.
 
 — Talvez mais tarde — disse Josh.
 

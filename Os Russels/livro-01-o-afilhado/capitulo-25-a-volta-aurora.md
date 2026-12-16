@@ -286,7 +286,7 @@ trata direito, ela aceita morar onde for.
 
 — Eu sei — disse Meridiana. — Eu já tinha imaginado lá.
 
-Meridiana abraçou Aurora. Não foi um abraço grande. Foi do tamanho de
+Meridiana abraçou Aurora. Um abraço do tamanho de
 duas amigas que tinham se encontrado tarde demais na vida pra fingir
 que era a primeira vez que se viam.
 
@@ -316,7 +316,7 @@ Joseph foi o seguinte. Não trouxe presente. Estendeu a mão pra
 Aurora com a cortesia exata de quem se despede de uma dama, e Aurora
 estendeu a dela de volta. Joseph apertou. Apertou meio segundo a mais
 do que tinha apertado na chegada, e foi exatamente esse meio segundo
-que disse tudo o que Joseph não ia dizer em voz alta.
+que disse tudo o que Joseph não ia dizer com palavras.
 
 — Senhorita Svensson.
 
@@ -553,7 +553,7 @@ Aurora fechou os olhos de novo.
 
 Não dormiu mais. Ficou ali, ouvindo o cascalho, sentindo o ombro do
 Josh subir e descer, sabendo que Vibeke (fingindo dormir do outro
-lado do banco) acabara de garantir, sem precisar dizer em voz alta,
+lado do banco) acabara de garantir, sem dizer uma palavra,
 que aquele momento ia ficar como tinha sido. Sem testemunha que
 contasse. Sem ninguém que dissesse à Eleonora ou ao Raj que a filha
 deles tinha entrado em Copenhague de mão dada com o afilhado do pai.

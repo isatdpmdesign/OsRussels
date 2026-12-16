@@ -200,7 +200,7 @@ Ela riu de novo. Depois parou, e perguntou com um cuidado que Josh reconheceu an
 
 Josh entendeu de onde vinha a pergunta. Da cabeceira da mesa de jantar da Bredgade. Da cadeira do Aarav.
 
-— Não. Ninguém senta. Ninguém combinou, ninguém mandou, a cadeira simplesmente ficou ali, vazia. A minha mãe passa a mão no encosto antes de sentar na dela, todo jantar, todo santo dia. Não é um gesto grande. Mas é a coisa mais constante daquela casa. O Joseph assumiu tudo. As contas, a lida, as decisões. Tudo, menos aquela cadeira.
+— Não. Ninguém senta. Ninguém combinou, ninguém mandou, a cadeira simplesmente ficou ali, vazia. A minha mãe passa a mão no encosto antes de sentar na dela, todo jantar, todo santo dia. Ninguém comenta. Mas é a coisa mais constante daquela casa. O Joseph assumiu tudo. As contas, a lida, as decisões. Tudo, menos aquela cadeira.
 
 — A gente também tem uma — disse Aurora, baixo. — A do Aarav. O papai passa o jantar inteiro sem olhar pra ela, e o esforço de não olhar faz mais barulho do que se ele olhasse.
 

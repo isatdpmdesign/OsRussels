@@ -406,7 +406,7 @@ Josh olhou pra Aurora de baixo pra cima. A respiração dele tinha mudado por in
 
 — Então. — Aurora abaixou o tronco até a boca dela ficar perto da boca dele. — Antes de parar.
 
-Beijou de novo. Mais fundo dessa vez. Aurora sentiu a mão de Josh subir pelas costas dela por baixo da camisola, lenta, parando em cada vértebra que encontrava, como se ele estivesse decorando o caminho pra usar depois quando ela não estivesse mais ali. A outra mão dele ficou na nuca dela.
+Beijou de novo. Mais fundo dessa vez. Aurora sentiu a mão de Josh subir pelas costas dela por baixo da camisola, lenta, parando em cada vértebra que encontrava, como se ele estivesse decorando o caminho pra quando ela não estivesse mais ali. A outra mão dele ficou na nuca dela.
 
 E foi nesse momento que Aurora descobriu, pelo corpo, uma coisa que ela ainda não sabia pelo nome.
 
@@ -484,7 +484,7 @@ Aurora pegou a xícara. As mãos dela tremiam. Não de frio.
 
 — Eu vou casar com você.
 
-Aurora não tinha planejado dizer isso em voz alta. A frase saiu sozinha, com a clareza com que sai uma coisa que a pessoa já tinha decidido em algum lugar de dentro sem ter avisado a cabeça.
+Aurora não tinha planejado dizer isso. A frase saiu sozinha, com a clareza com que sai uma coisa que a pessoa já tinha decidido em algum lugar de dentro sem ter avisado a cabeça.
 
 Josh ficou imóvel. Olhou pra ela.
 

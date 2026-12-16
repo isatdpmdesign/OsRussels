@@ -212,7 +212,7 @@ dezoito anos, prometida a um homem
 respeitável, e de repente a dívida se paga
 sozinha e o afilhado do pai sai da casa no
 meio da noite. Eu não precisaria inventar
-nada. Eu precisaria só perguntar em voz alta.
+nada. Eu precisaria só perguntar na frente das pessoas certas.
 
 Aurora apertou o corrimão.
 
@@ -257,8 +257,8 @@ voz da Eleonora não mudou uma vírgula. — Mas
 eu posso conversar sobre Helsingør em muitos
 lugares, Herr Lindberg. Eu recebo três salas
 por semana. A escolha do assunto é sempre da
-anfitriã. — Pausa. — O senhor pergunta em voz
-alta sobre a minha filha, e eu escolho o meu
+anfitriã. — Pausa. — O senhor pergunta na frente
+de todos sobre a minha filha, e eu escolho o meu
 assunto. Está claro o suficiente, ou o senhor
 precisa que eu desenhe o resto?
 

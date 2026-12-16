@@ -667,8 +667,8 @@ do jeito Ingrid de se deixar abraçar: as duas mãos
 firmes nas costas da Aurora, a postura ereta, o
 queixo no ombro da amiga. Não falou.
 
-Aurora chorou pela primeira vez naquele dia. Não
-foi um choro grande. Foi baixo, silencioso, no
+Aurora chorou pela primeira vez naquele dia.
+Baixo, silencioso, no
 ombro do casaco azul-marinho da Ingrid.
 
 Ingrid esperou.

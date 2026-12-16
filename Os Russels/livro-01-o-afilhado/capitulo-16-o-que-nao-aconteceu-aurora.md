@@ -244,7 +244,7 @@ Aurora entrou. Helle a recebeu na porta com a bochecha de maçã levemente verme
 
 Desceu para o almoço.
 
-Raj estava no escritório, com a porta fechada. Aurora ouviu desde a escada uma conversa em voz baixa que parou imediatamente quando os passos dela passaram pela porta. Conversa de negócios, presumivelmente, embora houvesse uma intensidade no silêncio forçado quando ela passou, que Aurora registrou e arquivou sem pensar.
+Raj estava no escritório, com a porta fechada. Aurora ouviu desde a escada uma conversa em voz baixa que parou imediatamente quando os passos dela passaram pela porta. Conversa de negócios, presumivelmente, embora houvesse uma intensidade no silêncio forçado quando ela passou, e Aurora apressou o passo na escada sem saber direito por quê.
 
 Eleonora estava na sala de estar com o bordado.
 

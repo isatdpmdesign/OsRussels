@@ -192,7 +192,7 @@ Aurora pestanejou.
 
 — Você quer me ensinar a flertar.
 
-A frase, dita em voz alta, soou — Josh admitiu internamente — absurda. Grotesca, talvez. Presunçosa, certamente. Quem era ele, Josh Russel, rapaz do campo, afilhado de passagem, hóspede na casa dela, para se oferecer como professor de algo que ele mesmo, se fosse completamente honesto, mal dominava?
+A frase, dita assim, com todas as letras, soou — Josh admitiu internamente — absurda. Grotesca, talvez. Presunçosa, certamente. Quem era ele, Josh Russel, rapaz do campo, afilhado de passagem, hóspede na casa dela, para se oferecer como professor de algo que ele mesmo, se fosse completamente honesto, mal dominava?
 
 Mas Josh crescera numa fazenda. E numa fazenda, quando se vê um problema, não se fica parado analisando se se é a pessoa mais qualificada para resolver. Resolve-se. Com as mãos. Com o que se tem. Com o que se é.
 
@@ -220,7 +220,7 @@ Aurora tirou a mão da boca. O fragmento de riso tinha ido embora, mas algo fica
 
 Josh pensou. Era uma pergunta justa. O que ele ganhava? A gratidão de Aurora? A melhoria da relação entre eles? O cumprimento de algum senso de justiça que o corroía desde o baile?
 
-Ou algo menos nobre. Algo que ele não podia dizer em voz alta e que talvez não pudesse dizer nem para si mesmo. A possibilidade de estar perto dela. De ser necessário para ela. De ocupar um espaço na vida dela que não fosse o de intruso ou hóspede ou quase-irmão, mas algo diferente. Algo que ele não sabia nomear.
+Ou algo menos nobre. Algo que ele não podia confessar a ninguém e que talvez não pudesse dizer nem para si mesmo. A possibilidade de estar perto dela. De ser necessário para ela. De ocupar um espaço na vida dela que não fosse o de intruso ou hóspede ou quase-irmão, mas algo diferente. Algo que ele não sabia nomear.
 
 — Ganho parar de ver a garota mais interessante de Copenhague encostada na parede enquanto as mais sem graça dançam a noite inteira — disse ele, e soube, ao dizer, que era verdade e que era mentira e que a proporção entre as duas era perigosa.
 

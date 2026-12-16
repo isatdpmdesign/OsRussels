@@ -10,7 +10,7 @@
 
 A casa dos Svensson tinha regras.
 
-Não regras escritas. Ninguém as pendurara na parede nem as ditara em voz alta. Eram regras tecidas no ar, costuradas nos hábitos, entranhadas nos gestos de cada pessoa que habitava aquele casarão como raízes que sustentam uma árvore por baixo da terra: invisíveis, mas absolutamente essenciais.
+Não regras escritas. Ninguém as pendurara na parede nem as ditara a ninguém. Eram regras tecidas no ar, costuradas nos hábitos, entranhadas nos gestos de cada pessoa que habitava aquele casarão como raízes que sustentam uma árvore por baixo da terra: invisíveis, mas absolutamente essenciais.
 
 Josh aprendeu a primeira regra no café da manhã seguinte à sua chegada.
 
