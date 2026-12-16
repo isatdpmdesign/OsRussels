@@ -12,7 +12,7 @@ Aurora acordou no segundo dia antes do sol, do jeito que sempre acordava, e por 
 
 Aurora ficou deitada um tempo, ouvindo a casa do Josh acordar.
 
-Depois levantou. Vestiu o vestido mais simples que tinha trazido (e que ainda era simples demais pra fazenda; Aurora ia descobrir isso ao longo da semana). Desceu a escada com cuidado, decorando de novo os degraus que rangiam, e chegou na cozinha esperando encontrá-la vazia.
+Depois levantou. Vestiu o vestido mais simples que tinha trazido (e que ainda era chique demais pra fazenda; Aurora ia descobrir isso ao longo da semana). Desceu a escada com cuidado, decorando de novo os degraus que rangiam, e chegou na cozinha esperando encontrá-la vazia.
 
 Casandra já estava lá.
 
@@ -24,37 +24,39 @@ Estava de costas, com as mãos na massa, num movimento que Aurora reconheceu sem
 
 — Igual ao meu filho. — Casandra continuou na massa. — Ele acorda antes do sol desde criança. Eu dizia que ele tinha medo de perder alguma coisa se dormisse demais. Senta aí, menina. Tem café no fogão.
 
-Aurora pôs o café numa caneca de barro com uma lasca na borda (não a do Josh; aqui todas as canecas tinham lasca, e Aurora entendeu, com uma ternura que a pegou desprevenida, que numa casa daquele tamanho não se troca uma caneca por causa de uma lasca, se usa até o fim). Sentou. Bebeu. Olhou Casandra trabalhar a massa.
+Aurora pôs o café numa caneca de barro com uma lasca na borda (aqui todas as canecas tinham lasca, e Aurora entendeu, com uma ternura que a pegou desprevenida, por que Josh, na Bredgade, pegava sempre a caneca de borda lascada: era a que mais parecia com a casa dele). Sentou. Bebeu. Olhou Casandra trabalhar a massa.
 
 — A senhora me ensina?
 
-Casandra parou. Virou meio rosto. Olhou pra Aurora com aquela atenção que Josh tinha herdado dela inteira, a de quem mede uma pessoa sem hostilidade, só pra saber o tamanho do que tem na frente.
+Casandra parou. Virou meio rosto. Olhou pra Aurora com aquela atenção que Josh tinha herdado dela inteira, a de quem mede uma pessoa sem hostilidade, só pra decidir o que fazer em seguida.
 
-— Você quer aprender a fazer pão.
+— Você quer aprender a fazer pão?
 
 — Quero.
 
 — Lava a mão, então. E tira esse anel, que massa entra embaixo e fica.
 
-Aurora tirou o anel. Lavou a mão na bacia. E pela primeira vez na vida enfiou os dez dedos numa massa de pão, e a massa era quente, e grudava, e tinha vida própria, e resistia, e Casandra ficou do lado dela dizendo *mais firme, sem medo, a massa não quebra, você é que está com dó* — e Aurora, que tinha passado dezoito anos aprendendo a tocar as coisas com a ponta dos dedos pra não estragar, aprendeu naquela cozinha que tinha coisa no mundo que pedia a mão inteira.
+Aurora tirou o anel. Lavou a mão na bacia. E pela primeira vez na vida enfiou os dez dedos numa massa de pão, e a massa era quente, e grudava, e tinha vida própria, e resistia. Casandra ficou do lado dela:
 
-Quando o pão entrou no forno, Aurora tinha farinha até o cotovelo e uma satisfação no peito que ela não soube nomear.
+— Mais firme. Sem medo. A massa não quebra, menina. Tá com dó dela, é?
+
+E Aurora, que tinha passado a vida inteira aprendendo a tocar as coisas com a ponta dos dedos pra não estragar, aprendeu naquela cozinha que tinha coisa no mundo que pedia a mão inteira.
+
+Quando o pão entrou no forno, Aurora tinha farinha até o cotovelo e uma satisfação no peito que ela não sabia explicar.
 
 — Você tem mão boa — disse Casandra, avaliando o trabalho. — Não tem medo de sujar. A maioria das moças que eu já vi tem.
 
 — Eu cuido de roseiras. Em casa. — Aurora limpou a mão no avental que Casandra tinha emprestado. — Eram do meu irmão. Eu boto a mão na terra desde os doze anos.
 
-Casandra não perguntou do irmão. Só assentiu, devagar, como quem arquiva a informação num lugar fundo pra usar depois. E Aurora reconheceu o gesto, porque Josh tinha descrito a mãe dele exatamente assim, naquela madrugada de cinco e quarenta e cinco em Copenhague: *ela leva tudo pra dentro pra não pôr nos outros.*
+Casandra não perguntou do irmão. Só assentiu, devagar, e voltou a enfarinhar a mesa. E Aurora reconheceu aquele jeito, porque Josh tinha descrito a mãe dele exatamente assim, naquela madrugada de cinco e quarenta e cinco em Copenhague: *ela leva tudo pra dentro pra não pôr nos outros.*
 
 *
 
 O pomar de manhã era da Meridiana.
 
-Aurora descobriu isso no terceiro dia, quando seguiu Meridiana entre as fileiras com uma cesta no braço e aprendeu a diferença entre a maçã que se colhe e a maçã que se deixa mais uma semana. Meridiana ensinava com o corpo, como a mãe: pegava a maçã na palma, levantava de leve, e se a maçã soltava do galho com o peso do próprio gesto, estava pronta; se resistia, ficava.
+Aurora descobriu isso no terceiro dia, quando seguiu Meridiana entre as fileiras com uma cesta no braço e aprendeu a diferença entre a maçã que se colhe e a maçã que se deixa mais uma semana. Meridiana ensinava com o corpo, como a mãe: pegava a maçã na palma, levantava de leve, e se a maçã soltava do galho só com aquele gesto, estava pronta; se resistia, ficava.
 
-— Ela te diz — falou Meridiana. — A árvore. Você só tem que parar de querer que ela diga o que você quer ouvir.
-
-Aurora podia ter rido. Não riu. Porque Meridiana não falava como quem faz graça; falava como quem reza, e Aurora, que rezava pras roseiras de um irmão morto desde os quinze anos, não era a pessoa indicada pra achar graça.
+— A árvore te avisa — falou Meridiana. — É só não ter pressa.
 
 No fundo do pomar, perto de um tanque de água parada, tinha uma macieira mais velha que as outras. O tronco era torto, rachado de um lado, escorado num galho que ela mesma tinha deixado crescer até o chão como quem apoia o cotovelo na mesa. Meridiana parou diante dela.
 
@@ -64,7 +66,7 @@ Aurora olhou pra árvore.
 
 — Você fala com ela.
 
-— Falo. — Meridiana não tinha vergonha nenhuma. — Desde os sete anos. Josh deve ter te contado. Ele acha que eu não percebo que ele acha estranho, mas eu percebo. Ele me deixa falar mesmo assim, porque ele me ama mais do que ele acha estranho. — Meridiana pôs a mão no tronco rachado, do jeito que se põe a mão no ombro de um velho conhecido. — A Berta guarda as coisas. Tudo que aconteceu debaixo dela ficou de algum jeito dentro dela. Eu acredito nisso. Você não precisa acreditar.
+— Falo. — Meridiana não tinha vergonha nenhuma. — Desde os sete anos. O Josh acha que eu sou meio doida, mas nunca me mandou parar. — Meridiana pôs a mão no tronco rachado, do jeito que se põe a mão no ombro de um velho conhecido. — A Berta guarda as coisas. Tudo que aconteceu debaixo dela ficou de algum jeito dentro dela. Eu acredito nisso. Você não precisa acreditar.
 
 Aurora pensou no banco da pérgola da Bredgade. No verniz que Josh tinha passado. Nas roseiras que Aarav tinha plantado e que ela podava e que sobreviveram ao homem que as plantou. Pensou que talvez ela acreditasse na Berta mais do que tinha coragem de dizer.
 
@@ -96,7 +98,7 @@ Aurora parou de mexer a geleia.
 
 — Por quê?
 
-— Porque você está. Eu te conheço desde criança e eu nunca te vi assim. Você está com sol no nariz. Você está com a unha quebrada. Você riu três vezes ontem. — Vibeke deu de ombros, do jeito dela, sem entender que tinha dito uma coisa grande. — Eu acho bom. Só isso. Eu acho bom.
+— Porque você está. Na Bredgade você não ficava assim. Aqui você está com o nariz queimado de sol, com a unha quebrada, e mesmo assim sorri o dia inteiro. — Vibeke deu de ombros, do jeito dela, sem perceber que tinha acertado em cheio. — Eu acho bom. Só isso. Eu acho bom.
 
 Aurora voltou pra geleia pra não ter que responder com o rosto.
 
@@ -108,29 +110,29 @@ Não Josh do pomar à noite, contido, segurando uma frase. Josh comum. Josh da c
 
 Viu Josh com Matias num fim de tarde, sentados no degrau do celeiro, com um arreio velho no colo dos dois. Josh ensinava o irmão a passar a tira de couro por uma fivela emperrada, e Matias, treze anos, loiríssimo, com aqueles olhos azuis quase cinza que pareciam grandes demais pra cara dele, fazia pergunta atrás de pergunta — sobre o couro, sobre Copenhague, sobre se Aurora sabia mesmo ler em francês, sobre o que acontece com a alma da gente quando a gente morre. Josh respondia todas. Não pulava nenhuma. Não fazia voz de adulto explicando coisa pra criança. Respondia a pergunta da morte com a mesma seriedade com que respondia a pergunta do couro, e Aurora, passando pelo terreiro com a cesta, ouviu só um pedaço:
 
-— ...eu não sei, Matias. Ninguém sabe. Mas eu acho que se a gente cuidou bem das pessoas enquanto elas estavam aqui, a parte que fica é boa. E se a gente cuidou mal, a parte que fica é a conta.
+— ...eu não sei, Matias. Ninguém sabe. Mas eu acho que se a gente cuidou bem das pessoas enquanto elas estavam aqui, a parte que fica é boa. E se a gente cuidou mal, fica o arrependimento de não ter feito mais.
 
-Matias ficou quieto, pensando. Aurora seguiu andando pra não ser vista, e levou a frase com ela o dia inteiro.
+Matias ficou quieto, pensando. Aurora seguiu andando pra não ser vista, e passou o resto do dia pensando no irmão que Josh era: atento, presente, sem pressa pra pergunta nenhuma.
 
-Viu Josh com Dylan, e foi outra coisa completamente. No celeiro, os dois, e Aurora nem soube como começou, mas quando ela chegou pra pendurar um pano de prato na corda do quintal já estava em pé de guerra: Dylan tinha dito alguma coisa, Josh tinha devolvido, e Dylan tinha jogado uma maçã podre que acertou Josh no ombro, e Josh — Josh educado da Bredgade, Josh do casaco preto e da gola alta, Josh que pedia licença pra pegar o sal — pegou um punhado de palha e enfiou na gola da camisa do irmão, e os dois rolaram no chão do celeiro rindo feito dois moleques, levantando poeira, xingando baixo pra Casandra não ouvir. Aurora ficou parada com o pano de prato na mão. Nunca tinha visto Josh rir alto. Não sabia que ele ria assim, com o corpo todo, com os dentes à mostra, com a guarda no chão.
+Viu Josh com Dylan, e foi completamente diferente. No celeiro, os dois, e Aurora nem soube como começou, mas quando ela chegou pra pendurar um pano de prato na corda do quintal já estava em pé de guerra: Dylan tinha dito alguma coisa, Josh tinha devolvido, e Dylan tinha jogado uma maçã podre que acertou Josh no ombro, e Josh — Josh educado da Bredgade, Josh do casaco preto e da gola alta, Josh que pedia licença pra pegar o sal — pegou um punhado de palha e enfiou na gola da camisa do irmão, e os dois rolaram no chão do celeiro rindo feito dois moleques, levantando poeira, xingando baixo pra Casandra não ouvir. Aurora ficou parada com o pano de prato na mão. Nunca tinha visto Josh rir alto. Não sabia que ele ria assim, com o corpo todo, com os dentes à mostra, com a guarda no chão.
 
-Dylan ganhou (era maior). Josh aceitou a derrota com um palavrão e uma gargalhada. E quando os dois passaram por Aurora pra ir lavar a poeira na bacia, Dylan, sem parar de andar, disse:
+Dylan ganhou (era mais magro e escapava de qualquer agarrão). Josh aceitou a derrota com um palavrão e uma gargalhada. E quando os dois passaram por Aurora pra ir lavar a poeira na bacia, Dylan, sem parar de andar, disse:
 
 — Tá olhando o quê, pequena. Nunca viu homem perder?
 
-— Nunca vi Josh perder — disse Aurora.
+— Nunca vi o Josh rolando no chão — disse Aurora.
 
 Dylan parou. Olhou pra ela. Olhou pro Josh. Abriu um sorriso seco, o do Henrik.
 
-— Então você ainda vai ver bastante coisa nova por aqui — disse, e seguiu, e Aurora não soube se ele estava falando do jogo de luta ou de outra coisa, e desconfiou, pelo jeito que Josh ficou sem graça do lado dela, que era da outra coisa.
+— Então você ainda vai ver bastante coisa nova por aqui — disse, e seguiu, e Aurora entendeu, pelo jeito que Josh ficou vermelho do lado dela, que Dylan não estava falando de luta nenhuma. Estava falando dela e do Josh.
 
 E viu Josh com Joseph, e essa foi a que mais ficou nela.
 
 Foi no quinto dia, no fim da tarde, da janela do quarto da Meridiana, enquanto Aurora guardava um vestido. Lá embaixo, na cerca do pasto norte, Josh e Joseph conversavam. Aurora não ouvia nada. Mas via. Joseph, ruivo, mais alto, mais quadrado, falava devagar, com gestos curtos e econômicos, apoiado na cerca. Josh ouvia. E o que Aurora viu, e que ficou nela, foi o ombro do Josh.
 
-O ombro do Josh estava do jeito de quem é o irmão mais novo. Não o ombro reto do hóspede da Bredgade, não o ombro alto de cinco meses se contendo numa casa que não era a dele. Era um ombro que recebia. Um ombro de filho do meio que, ao lado do mais velho, podia voltar a ser o do meio e descansar de ser sozinho. Joseph falou um tempo. Depois pôs a mão no ombro do Josh, uma vez, e apertou, e largou. Não foi um gesto grande. Foi quase nada. Mas Aurora teve que sentar na cama do quarto da Meridiana porque alguma coisa no peito dela apertou junto.
+O ombro do Josh estava do jeito de quem é o irmão mais novo. Não o ombro reto do hóspede da Bredgade, não o ombro alto de cinco meses se contendo numa casa que não era a dele. Era um ombro que recebia. Um ombro de filho do meio que, ao lado do mais velho, podia voltar a ser o do meio e descansar de ser sozinho. Joseph falou um tempo. Depois pôs a mão no ombro do Josh, uma vez, e apertou, e largou. E Aurora teve que sentar na cama do quarto da Meridiana porque alguma coisa no peito dela apertou junto.
 
-Ela ainda não sabia que Joseph estava dizendo ao Josh, naquele exato momento, que tinha ouvido a conversa da cozinha. E que estava do lado dele.
+Aurora não sabia o que Joseph tinha dito. Mas, pelo ombro do Josh, soube que o irmão estava do lado dele.
 
 *
 
@@ -144,7 +146,7 @@ Aurora ergueu os olhos.
 
 — Por quê?
 
-— Porque ele era pobre e teimoso e tinha as mãos rachadas e não sabia uma palavra de francês, e o meu pai queria me casar com um homem de Sorø que tinha sobrenome e uma casa de dois andares. — Casandra dobrou a massa. — E porque eu tinha medo. Eu tinha dezessete anos, menos do que você tem agora, e eu sabia, do jeito que a gente sabe as coisas aos dezessete sem ter palavra pra elas, que se eu dissesse sim pro Henrik a minha vida ia ser difícil. Trabalho. Terra. Filho atrás de filho. Pouco dinheiro. E eu estava certa. Foi tudo isso.
+— Porque ele era pobre e teimoso e tinha as mãos rachadas e não sabia uma palavra de francês, e o meu pai queria me casar com um homem de Sorø que tinha sobrenome e uma casa de dois andares. — Casandra dobrou a massa. — E porque eu tinha medo. Eu era nova, mais nova do que você é hoje, e eu sabia, do jeito que a gente sabe as coisas nessa idade sem ter palavra pra elas, que se eu dissesse sim pro Henrik a minha vida ia ser difícil. Trabalho. Terra. Filho atrás de filho. Pouco dinheiro. E eu estava certa. Foi tudo isso.
 
 — Mas a senhora disse sim.
 
@@ -152,13 +154,13 @@ Aurora ergueu os olhos.
 
 Aurora não respirava.
 
-— Eu corri atrás dele descalça — disse Casandra, e abriu um sorriso pequeno, pra dentro, um sorriso de quem já passou dos quarenta lembrando dos dezessete. — A minha mãe gritou. Eu não liguei. Aquele foi o único dia da minha vida em que eu não liguei pro que os outros achavam. E eu não me arrependo nem de um segundo. Vinte e seis anos de casamento, cinco filhos, a febre que levou ele cedo demais. Difícil, foi. Mas, menina, eu vivi. Eu vivi de verdade. A maioria das pessoas não vive. A maioria só se comporta.
+— Eu corri atrás dele descalça — disse Casandra, e abriu um sorriso pequeno, pra dentro, um sorriso de quem já passou dos quarenta lembrando da mocidade. — A minha mãe gritou. Eu não liguei. Aquele foi o único dia da minha vida em que eu não liguei pro que os outros achavam. E eu não me arrependo nem de um segundo. Vinte e seis anos de casamento, cinco filhos, a febre que levou ele cedo demais. Difícil, foi. Mas, menina, eu vivi. Eu vivi de verdade. A maioria das pessoas não vive. A maioria só se comporta.
 
 Casandra voltou pra massa.
 
 E depois, sem mudar o tom, como se fosse a coisa mais natural do mundo, disse:
 
-— Você cabe aqui se quiser, menina. Eu só estou dizendo. Não tem pergunta nisso. É só uma coisa que eu vi e que eu acho que devia ser dita em voz alta.
+— Você parece feliz aqui, menina. E aqui você é bem-vinda. Não estou insinuando nada. Só estou dizendo o que eu vi.
 
 Aurora abriu a boca. Não saiu nada. Casandra não esperava resposta. Já estava pondo o segundo pão no forno.
 
@@ -166,7 +168,7 @@ Aurora abriu a boca. Não saiu nada. Casandra não esperava resposta. Já estava
 
 Aurora não devia ter ouvido a conversa.
 
-Foi sem querer. Era o sétimo dia, fim de tarde, e Aurora tinha descido pra devolver uma tesoura de poda à cozinha. A janela da cozinha dava pro quintal, e estava aberta, e Aurora ia entrar quando ouviu a voz da Casandra lá dentro, baixa, e a voz do Josh, mais baixa ainda, e alguma coisa no tom dos dois fez Aurora parar antes da porta.
+Foi sem querer. Foi naquele mesmo sexto dia, no fim da tarde, e Aurora tinha descido pra devolver uma tesoura de poda à cozinha. A janela da cozinha dava pro quintal, e estava aberta, e Aurora ia entrar quando ouviu a voz da Casandra lá dentro, baixa, e a voz do Josh, mais baixa ainda, e alguma coisa no tom dos dois fez Aurora parar antes da porta.
 
 Ela devia ter ido embora. Sabia que devia. Ficou.
 
@@ -174,13 +176,13 @@ Ela devia ter ido embora. Sabia que devia. Ficou.
 
 Silêncio.
 
-— Diferente como — disse Josh, e a voz dele estava rouca.
+— Diferente como? — perguntou Josh, e a voz dele estava rouca.
 
-— Sem risco. — Casandra. — Você risca, Josh. Você sempre riscou. Desde menino, quando você escreve uma coisa que é verdade demais, você risca e escreve por cima uma coisa mais segura. As suas cartas vêm cheias de frase riscada que eu seguro contra a luz pra ler o que você riscou, porque o que você risca é sempre o que importa. E teve uma carta, em agosto, que veio sem um risco. A letra inteira limpa. Pela primeira vez em três semanas você escreveu uma coisa e não teve coragem nem necessidade de riscar, e essa coisa tinha o nome dela.
+— Sem risco. — Casandra. — Você risca, Josh. Você sempre riscou. Desde menino, quando você escreve uma coisa que é verdade demais, você risca e escreve por cima uma coisa mais segura. As suas cartas vêm cheias de frase riscada que eu seguro contra a luz pra ler o que você riscou, porque o que você risca é sempre o que importa. E teve uma carta, em agosto, que veio sem um risco. A letra inteira limpa. Pela primeira vez você escreveu uma coisa que era verdade demais e teve coragem de deixar sem risco, e essa coisa tinha o nome dela.
 
 Aurora pôs a mão na parede.
 
-— Me conta — disse Casandra, e agora a voz dela estava mais doce do que Aurora tinha ouvido em sete dias. — Eu sou sua mãe. Me conta.
+— Me conta — disse Casandra, e agora a voz dela estava mais doce do que Aurora tinha ouvido em seis dias. — Eu sou sua mãe. Me conta.
 
 E Josh contou.
 
@@ -192,7 +194,7 @@ E ouviu outra voz.
 
 Joseph. Aurora não tinha ouvido Joseph chegar. Ele devia ter vindo pegar água e ficado. A voz dele era baixa, grave, econômica, e dizia cada palavra como quem assina embaixo.
 
-— Isso eu te garanto — disse Joseph. — Eu te conheço a vida inteira. Você não tem um osso desonesto no corpo. Se essa moça é pra ser sua, vai ser do jeito limpo. E se não for, você vai sofrer feito um cão, mas vai sair de cabeça erguida. Não tem outro jeito em você. Eu invejo isso, irmão. Eu nunca consegui.
+— Isso eu te garanto — disse Joseph. — Eu te conheço a vida inteira. Você não tem um osso desonesto no corpo. Se essa moça é pra ser sua, vai ser do jeito limpo. E se não for, você vai sofrer feito um cão, mas vai sair de cabeça erguida. Não tem outro jeito em você. Eu invejo isso, irmão. Eu nunca consegui ser assim.
 
 Silêncio de novo.
 
@@ -202,7 +204,7 @@ E então Casandra falou, e Aurora ia carregar o que Casandra falou pelo resto da
 
 — E a desigualdade, mãe? E Raj? E o dinheiro?
 
-— Isso a gente resolve. — Casandra disse com uma certeza tão lisa que Aurora acreditou nela de fora da parede. — Tem mais coisa em jogo do que você sabe, filho. Quando você chegar em Copenhague, antes de entregar aquela carta ao Raj, você lê. Você me ouviu? Você abre e lê. Eu não vou te contar agora o que tem nela, porque se eu contar você vai passar a viagem inteira fazendo conta na cabeça e não vai viver esses dias que você tem aqui com ela. Mas você lê antes de entregar. Promete pra sua mãe.
+— Isso a gente resolve. — Casandra disse com uma certeza tão lisa que Aurora acreditou nela de fora da parede. — Tem mais coisa em jogo do que você sabe, filho. Quando você chegar em Copenhague, antes de entregar aquela carta ao Raj, você lê. Tá me ouvindo? Você abre e lê. Eu não vou te contar agora o que tem nela, porque se eu contar você vai passar a viagem inteira fazendo conta na cabeça e não vai viver esses dias que você tem aqui com ela. Mas você lê antes de entregar. Promete pra sua mãe.
 
 — Eu prometo.
 
@@ -222,25 +224,25 @@ Foi no sétimo dia, uma tarde de domingo, com o trabalho parado e o calor frouxo
 
 O jogo já vinha rolando havia um tempo quando a coisa aconteceu.
 
-Foi gostoso, antes. Matias foi o primeiro vendado, e errou todo mundo de um jeito tão espetacular que dava pra desconfiar que ele errava de propósito pra prolongar a própria vez. Agarrou um poste de cerca e perguntou solenemente se era Dylan. Agarrou Vibeke e adivinhou na hora, porque Vibeke ria antes de ser tocada. Depois foi Dylan vendado, e Dylan agarrou Vibeke de novo e fingiu que não sabia quem era só pra ela protestar, e Vibeke protestou com gosto, e Casandra riu com a mão na boca, e Joseph — até Joseph, sério, ruivo, homem da casa — deu uma gargalhada curta quando Dylan tropeçou no próprio pé.
+Até ali, tinha sido só farra. Matias foi o primeiro vendado, e errou todo mundo de um jeito tão espetacular que dava pra desconfiar que ele errava de propósito pra prolongar a própria vez. Agarrou um poste de cerca e perguntou solenemente se era Dylan. Agarrou Vibeke e adivinhou na hora, porque Vibeke ria antes de ser tocada. Depois foi Dylan vendado, e Dylan agarrou Vibeke de novo e fingiu que não sabia quem era só pra ela protestar, e Vibeke protestou com gosto, e Casandra riu com a mão na boca, e Joseph — até Joseph, sério, ruivo, homem da casa — deu uma gargalhada curta quando Dylan tropeçou no próprio pé.
 
-Era uma família brincando. Aurora, no meio daquilo, ria sem se vigiar, e nem percebeu o momento em que parou de ser uma visita olhando uma família e virou alguém dentro da brincadeira.
+Era uma casa inteira brincando. Aurora, no meio daquilo, ria sem se vigiar, e nem percebeu o momento em que parou de ser uma visita olhando uma família e virou alguém da família.
 
 Aí chegou a vez dela.
 
-Vibeke amarrou a venda nos olhos de Aurora com um nó exagerado e três avisos pra não espiar. O mundo de Aurora ficou escuro e cheio de som: o riso longe do Matias, o galo que ainda achava que tinha algo a provar, o vento na palha do celeiro, os passos no terreiro batido. As regras eram simples. Alguém ia parar na frente dela em silêncio. Ela tinha que descobrir quem era só pelo toque.
+Vibeke amarrou a venda nos olhos de Aurora com um nó exagerado e três avisos pra não espiar. O mundo de Aurora ficou escuro e cheio de som: o riso longe do Matias, o galo, que insistia em cantar mesmo longe da madrugada, o vento na palha do celeiro, os passos no terreiro batido. As regras eram simples. Alguém ia parar na frente dela em silêncio. Ela tinha que descobrir quem era só pelo toque.
 
 Aurora ouviu o cochicho. Ouviu Casandra dizer alguma coisa baixa que ela não pegou. Ouviu um riso abafado da Meridiana. Ouviu passos se aproximando, parando na frente dela, e o silêncio de alguém grande ficando parado.
 
 Aurora estendeu a mão.
 
-Tocou um peito. Camisa de linho, morna de sol. O peito subia e descia mais rápido do que devia, pra quem estava só parado num jogo. Aurora subiu a mão. Ombro. Um ombro largo, firme, que ela já tinha olhado de relance mil vezes em cinco meses sem nunca ter posto a mão. O ombro estava rígido. A pessoa estava rígida inteira, parada, sem ajudar e sem fugir.
+Tocou um peito. Camisa de linho, morna de sol. O peito subia e descia mais rápido do que devia, pra quem estava só parado num jogo. Aurora subiu a mão. Ombro. Um ombro largo, firme, que ela já tinha olhado de relance mil vezes em cinco meses. O ombro estava rígido. A pessoa estava rígida inteira, parada, sem ajudar e sem fugir.
 
 Aurora soube no segundo em que tocou o ombro.
 
 Não disse.
 
-Subiu a mão pelo pescoço. Sentiu o calor da pele, a pulsação rápida na lateral da garganta. Chegou no maxilar, e ali Aurora parou, porque o maxilar ela conhecia: tinha catalogado o ângulo daquele queixo no baile dos Lundgren, da janela leste, sem nunca ter encostado. Agora encostava. Era o queixo do Josh, com a barba de um dia raspando de leve a ponta dos dedos dela, e Aurora sentiu o maxilar se mover meio milímetro quando ele apertou os dentes.
+Subiu a mão pelo pescoço. Sentiu o calor da pele, a pulsação rápida na lateral da garganta. Chegou no maxilar, e ali Aurora parou, porque aquele ela conhecia: tinha decorado o ângulo daquele queixo no baile dos Lundgren, da janela leste. Mas nunca tinha podido tocar com calma, à luz do dia. Agora tocava. Era o queixo do Josh, com a barba de um dia raspando de leve a ponta dos dedos dela, e Aurora sentiu o osso se mover meio milímetro quando ele apertou os dentes.
 
 Devia falar. Sabia que devia. O jogo terminava no instante em que ela falasse.
 
@@ -250,7 +252,7 @@ Subiu a mão pela bochecha. Pela têmpora. O cabelo desgrenhado, loiro quase rui
 
 E Aurora lembrou.
 
-Lembrou da madrugada da sala de estar. Da boca dele descendo pela clavícula dela. Do calor que tinha passado pela cintura e voltado. Lembrou do polegar dele no canto da boca dela, no pomar, três noites atrás. E ali, de olhos vendados, no meio do terreiro, com a família inteira em volta fingindo que aquilo era um jogo, Aurora passou o dedo de leve pelo lábio inferior do Josh e **reconheceu** — reconheceu os lábios que tinham encostado nos dela naquela madrugada, a forma exata deles, o calor exato.
+Lembrou da madrugada da sala de estar. Da boca dele descendo pela clavícula dela. Do calor que tinha passado pela cintura e voltado. Lembrou do polegar dele encostado na boca dela, no pomar, na primeira noite. E ali, de olhos vendados, no meio do terreiro, com a família inteira em volta fingindo que aquilo era um jogo, Aurora passou o dedo de leve pelo lábio inferior do Josh e **reconheceu** — reconheceu os lábios que tinham encostado nos dela naquela madrugada, a forma exata deles, o calor exato.
 
 O arrepio subiu pelo braço dela inteiro.
 
@@ -272,7 +274,7 @@ Vibeke riu. Matias bateu palma. Meridiana riu pelo nariz, com os olhos espertos 
 
 Mas todo mundo tinha visto.
 
-Por meio minuto o terreiro inteiro ficou com aquele clima pesado, denso, de quando uma coisa verdadeira escapa no meio de uma coisa de brincadeira e não dá mais pra fingir que não escapou. Joseph foi o único que não falou nada. Só virou o rosto pra olhar o pasto, com as mãos no bolso, dando aos dois o presente de não olhar.
+Por meio minuto o terreiro inteiro ficou com aquele clima denso de quando uma coisa verdadeira escapa no meio de uma coisa de brincadeira e não dá mais pra fingir que não escapou. Joseph foi o único que não falou nada. Só virou o rosto pra olhar o pasto, com as mãos no bolso, dando aos dois o presente de não olhar.
 
 Depois Vibeke gritou que era a vez dela de ser vendada, e o jogo recomeçou, e o clima se desfez como se desfaz neblina.
 
@@ -298,9 +300,9 @@ Aurora não disse nada. Não tinha o que dizer. Tinha treze anos de cortesia tre
 
 Foi Josh quem andou o metro.
 
-A mão dele subiu pra nuca dela, por baixo do cabelo, do jeito que tinha subido na madrugada da sala de estar. A outra mão encontrou a cintura. As costas de Aurora encostaram no tronco do carvalho. E Josh a beijou — não o quase do celeiro lá atrás em agosto, não a contenção da sala de estar, não o cuidado do polegar no pomar. Beijou de boca inteira, de língua, de peso, de um homem que tinha passado cinco meses e uma vida segurando e que tinha acabado de receber licença pra parar de segurar.
+A mão dele subiu pra nuca dela, por baixo do cabelo, do jeito que tinha subido na madrugada da sala de estar. A outra mão encontrou a cintura. As costas de Aurora encostaram no tronco do carvalho. E Josh a beijou — não o quase do celeiro de Christianshavn, não a contenção da sala de estar, não o cuidado do polegar no pomar. Beijou de boca inteira, de língua, com a fome de um homem que tinha passado cinco meses e uma vida segurando e que tinha acabado de receber licença pra parar de segurar.
 
-Aurora quis ver. Manteve os olhos abertos no primeiro segundo, gravando o rosto dele tão perto, os cílios baixos, a sobrancelha franzida como quem sente uma coisa funda demais. Depois não conseguiu mais. Fechou os olhos. Fechou a mão na camisa dele, no linho morno de sol, e puxou, e o beijo virou outra coisa, uma coisa que decidia, uma coisa que respondia de uma vez por todas a todas as quatro perguntas que ele tinha enfileirado na grama do pomar.
+Aurora quis ver. Manteve os olhos abertos no primeiro segundo, gravando o rosto dele tão perto, os cílios baixos, a sobrancelha franzida como quem sente uma coisa funda demais. Depois não conseguiu mais. Deixou as pálpebras caírem. Fechou a mão na camisa dele, no linho morno de sol, e puxou, e o beijo virou outra coisa, uma coisa que decidia, uma coisa que respondia, de uma vez por todas, as perguntas que ele não tinha tido coragem de fazer no pomar.
 
 A resposta era sim. A resposta sempre tinha sido sim.
 
@@ -314,13 +316,13 @@ A voz do Matias, longe, lá do terreiro, com a paciência zero de um menino de t
 
 Josh fechou os olhos. Soltou um riso curto pelo nariz, derrotado, com a testa ainda na dela.
 
-— A gente perdeu o jogo — disse ele.
+— A gente fugiu da brincadeira — disse ele.
 
-— A gente ganhou outro — disse Aurora.
+— E achou uma melhor — disse Aurora.
 
 Voltaram pra casa separados, com um tempo entre os dois, Aurora primeiro e Josh depois, do jeito que os dois já tinham aprendido a se mover por um mundo que ainda não podia vê-los juntos. Mas faltava menos de uma semana pra esse mundo cobrar deles tudo de uma vez. Aurora ainda não sabia disso. Naquela noite ela só sabia do gosto da boca do Josh e da licença que Casandra tinha dado a ele sem saber que Aurora estava ouvindo.
 
-Casandra recebeu Aurora na porta da cozinha com uma travessa nas mãos e olhou pra ela um segundo a mais do que precisava. Não comentou. Casandra nunca comentava. Mas tinha, no canto da boca dela, o mesmo sorriso pequeno de quem viu o telhado ser consertado e sabe exatamente o que vem depois.
+Casandra recebeu Aurora na porta da cozinha com uma travessa nas mãos e olhou pra ela um segundo a mais do que precisava, e entregou a travessa pra ela levar à mesa. Tinha no rosto o mesmo sorriso pequeno de quem viu o telhado ser consertado e sabe exatamente o que vem depois.
 
 ---
 

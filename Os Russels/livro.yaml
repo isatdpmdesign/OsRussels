@@ -97,6 +97,16 @@ revisao:
     - termo: '(viu e guardou|e guardou para si|guardou para si|entendido tudo e (que )?ia guardar|registr(ou|ar|ava) e (arquivou|não comentou)|[Ss]entiu [A-ZÀ-Ú][a-zà-ú]+ não comentar)'
       motivo: "Jargão de IA: personagem que percebe e cala. Mostrar o gesto concreto, não nomear o silêncio (autora, dez/2026)."
       desde: "2026-12"
+    - termo: '(como quem arquiva|arquiv\w+ (a|aquela|essa|esta) (informação|frase|imagem|cena)|pra usar depois|para usar depois)'
+      motivo: "Jargão de IA da mesma família do 'viu e guardou': personagem que arquiva a informação pra usar depois. A autora reclamou de novo no cap 23 ('todo capítulo alguém faz isso'). Mostrar o gesto concreto."
+      desde: "2026-12"
+    - termo: '(?<!lia )(?<!ler )(?<!leu )(?<!lendo )(?<!lê )em voz alta'
+      motivo: "Tique de IA ('dita em voz alta', 'feita em voz alta', 'admitida em voz alta'). Era cota 1; a autora pediu duas vezes pra sair (cap 23, dez/2026). Dizer o que é: contou, admitiu, confessou, disse."
+      excecao: "Leitura em voz alta literal (lia em voz alta) passa."
+      desde: "2026-12"
+    - termo: '(n[ãa]o (foi|era) (um|uma|nada|algo) ?[a-zà-ú]* grande|\b(gesto|sentimento|momento) grande\b|uma coisa grande)'
+      motivo: "Tique de IA: 'não foi um gesto grande', 'foi quase nada', 'tinha dito uma coisa grande'. Mostrar o gesto e cortar a avaliação (autora, cap 23, dez/2026)."
+      desde: "2026-12"
     - termo: 'calo da pena'
       motivo: "Canon antigo. Em capítulos novos Josh tem mãos brutas de campo."
       excecao: "Permitido no capítulo 19."
@@ -115,10 +125,6 @@ revisao:
       termo: 'meio[ -]segundo'
       cota: 1
       trocar_por: ["um instante", "um piscar", "por um momento", "mostrar o gesto e cortar"]
-    - nome: "em voz alta"
-      termo: 'em voz alta'
-      cota: 1
-      trocar_por: ["dizer o que de fato é: combinou, admitiu, contou, confessou"]
     - nome: "fechou os olhos"
       termo: 'fech(ou|ava|aram) os olhos'
       cota: 1
