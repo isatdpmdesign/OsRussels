@@ -288,3 +288,12 @@ if __name__ == "__main__":
         f"{SCR}/cap24-completo.mp3","-loglevel","error"],check=True)
     print("TOTAL", f"{len(mix)/SR:.1f}s")
 
+
+# Cap 24, 1ª geração (20/12). Recortes feitos à mão nos blocos (custo zero):
+#   Q6.1: o alinhamento falhou no "Diz" (whisper ouviu "Disso"); cortado pelas marcações:
+#         h159 0–3.3 · h160 3.3–4.2 · h161 4.2–17.6 · h162 17.6–18.7 · h163 18.7–23.9 · h164 23.9–25.5 · h165 25.5–fim
+#   Q3.1: o modelo inventou duas falas no fim; h119 ("Tudo bem") = 12.66–13.5 s
+#   Q1.2: "Tenho." saiu repetido; h097 = 1.2–2.4 s
+#   Q2: a 1ª geração parou no meio ("Brédigueide"); regerado inteiro.
+# A conferir na escuta (cota acabou antes de refazer): h036/h040 (Aurora "Tô" no lago, saiu grave,
+#   pode ter trocado de voz), h112 (Josh agudo), h163 e h171 ("Copenhague, Aurora" / "Eu sei, Aurora").
