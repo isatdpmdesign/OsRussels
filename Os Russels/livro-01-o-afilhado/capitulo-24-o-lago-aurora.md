@@ -70,7 +70,7 @@ Aurora riu.
 
 Aurora entendeu na hora. Tinha gente que adorava entrar e gente que adorava olhar. Aurora era das que adoravam olhar, como Meridiana. Em Copenhague o canal passava perto da Bredgade e Aurora nunca tinha sequer pensado em entrar nele, mesmo no auge de junho. Olhar bastava.
 
-Meridiana se sentou numa pedra grande na borda, descalçou os pés, e os afundou na água até o tornozelo. Aurora se aproximou da margem. O chão era de pedras lisas e barro escuro. A água, vista de perto, era mais clara do que parecia do alto. Aurora viu o próprio reflexo, escuro contra o céu pálido, com os cabelos soltos pra trás dos ombros (em Copenhague nunca, em Sorø sempre; em algum momento dos onze dias ela tinha parado de prender e não tinha avisado a si mesma), e por trás do reflexo viu o fundo do lago naquela parte: arenoso, com folhas marrons depositadas, com algumas pedrinhas. Não devia ter um palmo de profundidade. Mas era só ali, na beirada. Um pouco adiante, do lado da pedra grande, o fundo sumia de repente, e a água passava de clara a preta, como se alguém tivesse cortado o lago com uma faca.
+Meridiana se sentou numa pedra chata na borda, descalçou os pés, e os afundou na água até o tornozelo. Aurora se aproximou da margem. O chão era de pedras lisas e barro escuro. A água, vista de perto, era mais clara do que parecia do alto. Aurora viu o próprio reflexo, escuro contra o céu pálido, com os cabelos soltos pra trás dos ombros (em Copenhague nunca, em Sorø sempre; em algum momento dos onze dias ela tinha parado de prender e não tinha avisado a si mesma), e por trás do reflexo viu o fundo do lago naquela parte: arenoso, com folhas marrons depositadas, com algumas pedrinhas. Não devia ter um palmo de profundidade. Mas era só ali, na beirada. Um pouco adiante, do lado da pedra grande, o fundo sumia de repente, e a água passava de clara a preta, como se alguém tivesse cortado o lago com uma faca.
 
 Aurora se agachou. Pôs a mão na água. Estava fria, mais fria do que ela esperava num dia de agosto.
 
@@ -294,7 +294,7 @@ Aurora sentiu o calor da palma dele cobrir as costas da mão dela. Os dedos dele
 
 Aurora pôs a mão livre no próprio peito, em cima da camisola, entre os seios. Josh ficou parado.
 
-— Aurora... a gente é amigo. Lembra? A gente combinou, na cozinha da Bredgade, antes do café.
+— Aurora... a gente é amigo. Lembra? A gente combinou, na cozinha da Bredgade, antes do café da manhã.
 
 — Encosta o ouvido. Amigos cuidam uns dos outros. Eu quero que você ouça que o coração tá funcionando.
 
@@ -456,7 +456,7 @@ Aurora saiu de cima dele. Sentou no colchão ao lado. Puxou a camisola até o jo
 
 — Diz.
 
-— Aqui não é só pela minha mãe. Aqui não é só porque Raj te confiou a mim. Aqui não, porque o seu pai está lá em Copenhague, confiando em mim. Eu não vou atravessar essa linha com você antes de conversar com ele. Você entende isso.
+— Aqui não é só pela minha mãe. Aqui não é só porque Raj te confiou a mim. É porque eu devo uma conversa a ele. Eu não vou atravessar essa linha com você antes de falar com o seu pai. Você entende isso.
 
 — Eu entendo.
 
