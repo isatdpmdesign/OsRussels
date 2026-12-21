@@ -47,12 +47,12 @@ FAIXAS = {
         "contida, à beira de se declarar, e interrompe a frase no meio. Ela hesita antes de perguntar 'Por quê?'. O 'Tudo bem' dela "
         "sai com uma pontinha de tristeza. Depois, ele confessa o medo de ter perdido ela; ela pede o beijo, curta e firme."),
  "Q4": ("h128", "h148", "Fim de tarde, no quarto, os dois se beijando. " + AU + "Ele tenta lembrar que a mãe está lá embaixo, dividido "
-        "entre desejo e juízo, a voz grave e carregada. Ela responde curto, decidida, sem medo. Tensão crescente, contida, "
+        "entre desejo e juízo, a voz grave e carregada; o 'Aurora... a gente não pode' sai manso, contido, quase um pedido. Ela responde curto, decidida, sem medo. Tensão crescente, contida, "
         "respirações entre as falas."),
  "Q5": ("h150", "h156", "Fim de tarde, no quarto; tensão máxima entre os dois. " + AU + "Ele pede pra ela parar, rouco, quase implorando, "
         "sem fôlego. Ela, ofegante, não quer parar. No fim, ela cede, baixinho, em protesto, a contragosto."),
- "Q6": ("h159", "h181", "Fim de tarde, no quarto, depois de pararem. " + AU + "Ele fala sério e sincero sobre esperar e conversar com o "
-        "pai dela; os dois ainda ofegantes, emocionados. Quando ela diz que vai casar com ele, sai com uma clareza calma e firme. "
+ "Q6": ("h159", "h181", "Fim de tarde, no quarto, depois de pararem. " + AU + "Ele começa com desejo contido ('Deus do céu'), e fala sério e sincero sobre esperar e conversar com o "
+        "pai dela; os dois ainda ofegantes, emocionados. Quando ela fala em casar, ele pergunta se ela sabe o que está dizendo: com amor e espanto, não como recusa. Quando ela diz que vai casar com ele, sai com uma clareza calma e firme. "
         "Ele responde emocionado, segurando o choro."),
 }
 

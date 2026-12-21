@@ -12,7 +12,7 @@ A primeira semana já tinha ido embora quando Aurora deu por isso.
 
 Foi numa manhã de quarta. Aurora estava na cozinha com Casandra, terminando uma fornada de pão de leite, e ouviu, de algum cômodo lá em cima, Meridiana rir alto. Aurora parou com a mão na massa e percebeu que tinha levado um segundo pra reconhecer o som: durante uma fração de tempo o riso da Meridiana entrou nela como se fosse de alguém da casa. Não de visita. De casa. Foi quando Aurora soube que a primeira semana já tinha passado.
 
-Sete dias em Sorø, e ela já media as horas pelos sons da Meridiana, pelas idas da Casandra ao forno, pelo som do Joseph batendo a bota no batente da porta da cozinha antes de entrar, pelo cheiro de cebola refogada que anunciava o almoço uma hora antes. Sete dias e ela já sabia que Dylan reclamava da Liv todo dia depois do desjejum, que Matias lia em voz alta quando achava que ninguém o escutava, que Josh entrava no curral às seis da manhã e não saía até as oito.
+Sete dias em Sorø, e ela já media as horas pelos sons da Meridiana, pelas idas da Casandra ao forno, pelo som do Joseph, o irmão mais velho, batendo a bota no batente da porta da cozinha antes de entrar, pelo cheiro de cebola refogada que anunciava o almoço uma hora antes. Sete dias e ela já sabia que Dylan reclamava da Liv todo dia depois do desjejum, que Matias lia em voz alta quando achava que ninguém o escutava, que Josh entrava no curral às seis da manhã e não saía até as oito.
 
 E agora havia também o beijo. O beijo debaixo do carvalho velho, atrás do celeiro, no fim da tarde da cabra-cega. Aurora não falava dele com ninguém. Mas ele ia com ela pra todo canto: pra cozinha, pro pomar, pra cama, à noite.
 
@@ -50,7 +50,7 @@ Vibeke abriu o rosto inteiro de uma vez.
 
 — Combinado.
 
-Aurora também tinha ouvido. *Prima.* Meridiana não era prima da Vibeke. Não era parente de nenhuma das duas: Josh era afilhado do pai de Aurora, e era só isso que ligava as famílias. Mas Meridiana tinha dito *prima* do jeito mais natural do mundo, como se em onze dias as duas moças de Copenhague tivessem entrado pra família dela sem pedir licença. E Aurora sentiu que, de algum jeito, tinham entrado mesmo.
+Mas Aurora percebeu: Meridiana tinha chamado Vibeke de *prima*, sem ser parente dela. Não era parente de nenhuma das duas: Josh era afilhado do pai de Aurora, e era só isso que ligava as famílias. Mas Meridiana tinha dito *prima* do jeito mais natural do mundo, como se em onze dias as duas moças de Copenhague tivessem entrado pra família dela sem pedir licença. E Aurora sentiu que, de algum jeito, tinham entrado mesmo.
 
 Saíram depois das duas da tarde, quando o calor de fim de agosto começava a afrouxar. Meridiana ia na frente. Aurora atrás. O caminho descia pelo lado norte da propriedade, atrás do pomar, passava por um trecho de mato alto com flor branca pequena (que Meridiana chamou de Cardo-de-Maria sem virar a cabeça pra explicar), e depois entrava numa parte mais arborizada, com sombra fechada, onde o chão era de musgo úmido e o ar ficou subitamente cinco graus mais fresco.
 
@@ -66,11 +66,11 @@ Aurora riu.
 
 — E você?
 
-— Eu fico na borda. Eu nunca gostei do lago de dentro. Eu gosto do lago de fora.
+— Eu fico na borda. Eu gosto do lago visto de fora. Entrar nele, nunca gostei.
 
 Aurora entendeu na hora. Tinha gente que adorava entrar e gente que adorava olhar. Aurora era das que adoravam olhar, como Meridiana. Em Copenhague o canal passava perto da Bredgade e Aurora nunca tinha sequer pensado em entrar nele, mesmo no auge de junho. Olhar bastava.
 
-Meridiana se sentou numa pedra chata na borda, descalçou os pés, e os afundou na água até o tornozelo. Aurora se aproximou da margem. O chão era de pedras lisas e barro escuro. A água, vista de perto, era mais clara do que parecia do alto. Aurora viu o próprio reflexo, escuro contra o céu pálido, com os cabelos soltos pra trás dos ombros (em Copenhague nunca, em Sorø sempre; em algum momento dos onze dias ela tinha parado de prender e não tinha avisado a si mesma), e por trás do reflexo viu o fundo do lago naquela parte: arenoso, com folhas marrons depositadas, com algumas pedrinhas. Não devia ter um palmo de profundidade. Mas era só ali, na beirada. Um pouco adiante, do lado da pedra grande, o fundo sumia de repente, e a água passava de clara a preta, como se alguém tivesse cortado o lago com uma faca.
+Meridiana se sentou numa pedra chata na borda, descalçou os pés, e os afundou na água até o tornozelo. Aurora se aproximou da margem. O chão era de pedras lisas e barro escuro. A água, vista de perto, era mais clara do que parecia do alto. Aurora viu o próprio reflexo, escuro contra o céu pálido, com os cabelos soltos pra trás dos ombros. Na Bredgade, Aurora nunca andava de cabelo solto: pra Eleonora, cabelo solto durante o dia era falta de modos. Mas ali, na fazenda do Josh, em algum momento daqueles onze dias, ela tinha deixado de prender, e descoberto como era leve andar sem fita e sem grampo. E por trás do reflexo viu o fundo do lago naquela parte: arenoso, com folhas marrons depositadas, com algumas pedrinhas. Não devia ter um palmo de profundidade. Mas era só ali, na beirada. Um pouco adiante, do lado da pedra grande, o fundo sumia de repente, e a água passava de clara a preta, como se alguém tivesse cortado o lago com uma faca.
 
 Aurora se agachou. Pôs a mão na água. Estava fria, mais fria do que ela esperava num dia de agosto.
 
@@ -104,7 +104,7 @@ No fundo do lago, com a perna lenta e o pulmão queimando, Aurora pensou duas co
 
 E então a água em cima dela se rasgou.
 
-Aurora sentiu antes de ver. Sentiu uma corrente que veio de cima, deslocou a água em volta dela, e sentiu duas mãos enormes encontrarem a cintura dela por baixo do vestido encharcado e puxarem pra cima com uma força bruta que Aurora nunca tinha sentido sair de um corpo humano. Subiu. Subiu de uma vez. A cabeça quebrou a superfície, e Aurora tossiu água com tanta força que o peito dela inteiro se contraiu, e ouviu a voz do Josh perto da orelha dela, e a voz dizia o nome dela, *Aurora, Aurora, Aurora*, como se o nome fosse uma corda que ele estava jogando pra puxar ela do outro lado.
+Aurora sentiu antes de ver. Sentiu uma corrente que veio de cima, deslocou a água em volta dela, e sentiu duas mãos enormes encontrarem a cintura dela por baixo do vestido encharcado e puxarem pra cima com uma força bruta que Aurora nunca tinha sentido sair de um corpo humano. Subiu. Subiu de uma vez. A cabeça saiu da água, e Aurora tossiu água com tanta força que o peito dela inteiro se contraiu, e ouviu a voz do Josh perto da orelha dela, e a voz dizia o nome dela, *Aurora, Aurora, Aurora*, como se o nome fosse uma corda que ele estava jogando pra puxar ela do outro lado.
 
 — Aurora.
 
@@ -154,7 +154,7 @@ Josh estava com a roupa colada no corpo inteiro, tremendo (não de frio; Aurora 
 
 Aurora fechou os olhos pra não pensar nisso. Não era a hora.
 
-— Eu carrego — repetiu Josh.
+— Eu carrego — repetiu Josh, decidido. — Deixa que eu levo.
 
 Meridiana cedeu. Josh pegou Aurora no colo (a roupa de Aurora encharcada, o tecido puxando pra baixo) e subiu o caminho de volta. Meridiana foi na frente abrindo passagem entre o mato.
 
@@ -272,7 +272,7 @@ Josh se aproximou da cama. Pôs a xícara na mesa lateral, do lado da vela. Não
 
 — Aurora — disse Josh, sério, quase uma bronca. Não era hora de brincadeira.
 
-— Tô bem, Josh. Sério. A febre desceu. Casandra disse que amanhã eu acordo nova.
+— Tô bem, Josh. Sério. A febre já passou. Casandra disse que amanhã eu acordo nova.
 
 — Tem certeza?
 
@@ -292,7 +292,7 @@ Aurora sentiu o calor da palma dele cobrir as costas da mão dela. Os dedos dele
 
 — Encosta o ouvido aqui.
 
-Aurora pôs a mão livre no próprio peito, em cima da camisola, entre os seios. Josh ficou parado.
+Aurora pôs a mão livre no próprio peito, em cima da camisola, entre os seios. Josh ficou parado. Aurora soube no que ele estava pensando: na manhã na cozinha da Bredgade, depois do primeiro beijo, quando os dois tinham combinado ser só amigos.
 
 — Aurora... a gente é amigo. Lembra? A gente combinou, na cozinha da Bredgade, antes do café da manhã.
 
@@ -342,7 +342,7 @@ Aurora ficou olhando os fios loiros no alto da cabeça dele, sem saber o que diz
 
 — Tudo bem — disse ela, baixo, e a voz saiu mais triste do que ela queria.
 
-Josh levantou. Não foi tanto. Levantou só o suficiente pro rosto dele ficar a vinte centímetros do dela, ainda inclinado sobre a cama. Aurora viu de perto, mais uma vez, o que já tinha visto nas outras vezes em que tinham ficado assim, boca perto de boca: o cílio loiro-ruivo, o lado direito da boca subindo primeiro, a marca pequena no lobo da orelha que ela tinha descoberto na noite do pomar. Mas agora, com vinte centímetros entre os dois, viu também duas coisas novas. A marca avermelhada no canto do queixo dele, do próprio cabelo dela esfregando ali enquanto ele a carregava. E um resto do medo que ela tinha visto no rosto dele, na borda do lago: a sobrancelha ainda meio franzida, os olhos ainda não inteiramente recuperados, como se uma parte do Josh continuasse na água puxando ela pra fora.
+Josh levantou. Não foi tanto. Levantou só o suficiente pro rosto dele ficar a vinte centímetros do dela, ainda inclinado sobre a cama. Aurora viu de perto, mais uma vez, o que já tinha visto nas outras vezes em que tinham ficado assim, boca perto de boca: o cílio loiro-ruivo, o lado direito da boca subindo primeiro, a marca pequena no lóbulo da orelha que ela tinha descoberto na noite do pomar. Mas agora, com vinte centímetros entre os dois, viu também duas coisas novas. A marca avermelhada no canto do queixo dele, do próprio cabelo dela esfregando ali enquanto ele a carregava. E um resto do medo que ela tinha visto no rosto dele, na borda do lago: a sobrancelha ainda meio franzida, os olhos ainda não inteiramente recuperados, como se uma parte do Josh continuasse na água puxando ela pra fora.
 
 — Você ainda está com a cara de susto do lago — disse Aurora.
 
@@ -388,7 +388,7 @@ Josh ergueu meio rosto. Olhou pra Aurora.
 
 Josh entendeu sem precisar de mais palavra.
 
-— Aurora, Aurora, Aurora.
+— Aurora... a gente não pode.
 
 Josh abaixou de novo. O cobertor estava pro lado agora, e o que tinha entre os dois era só a camisola fina de algodão branco da Meridiana. Josh apoiou o joelho no colchão. Aurora não tinha planejado o que ia fazer, mas o corpo dela decidiu sem consultar a cabeça: pôs a mão no peito de Josh e empurrou.
 
@@ -452,15 +452,7 @@ Josh abriu os olhos. Aurora viu duas coisas neles ao mesmo tempo, e foi a primei
 
 Aurora saiu de cima dele. Sentou no colchão ao lado. Puxou a camisola até o joelho, ajeitou. Josh continuou deitado mais um instante, apoiado nos cotovelos, olhando o teto, com o peito subindo e descendo fora do ritmo.
 
-— Aqui não, Aurora — disse ele, baixo. — Eu preciso te dizer.
-
-— Diz.
-
-— Aqui não é só pela minha mãe. Aqui não é só porque Raj te confiou a mim. É porque eu devo uma conversa a ele. Eu não vou atravessar essa linha com você antes de falar com o seu pai. Você entende isso.
-
-— Eu entendo.
-
-— Eu preciso voltar pra Copenhague, Aurora. Eu preciso falar com Raj. Antes.
+— Deus do céu, Aurora — disse ele, baixo. — Você não sabe o que faz comigo. Mas eu não posso ir adiante. E não é porque a gente está na casa da minha mãe. É porque eu preciso falar com o seu pai antes. Você entende?
 
 — Eu entendo, Josh.
 
@@ -478,7 +470,7 @@ Josh soltou o ar devagar.
 
 — Três dias.
 
-— Eu sei, Aurora.
+— Sim, eu sei.
 
 Josh levantou da cama. Pegou a xícara do chá na mesa lateral (a xícara estava agora morna, quase fria) e estendeu pra ela.
 
@@ -496,7 +488,7 @@ Aurora não tinha planejado dizer isso. A frase saiu sozinha, com a clareza com 
 
 Josh ficou imóvel. Olhou pra ela.
 
-— Aurora.
+— Aurora... você sabe o que está dizendo? Sabe o quanto isso vai custar?
 
 — Eu não sei como, e eu não sei quando, e eu não sei o que a gente vai ter que enfrentar. Mas eu vou casar com você, Josh. Isso é a única coisa que eu sei agora.
 

@@ -407,3 +407,10 @@ com o texto; razão abaixo de 0,85 = ouvir e refazer. Tom do Josh acima de
 - `dialogo-continuo.py` — o gerador de diálogo contínuo.
 - `producao-audiolivro.md` — histórico completo de decisões de voz.
 - `audio-ref/` — takes aprovados de referência.
+
+### Takes de "Aurora" na boca do Josh (autora, 21/12, cap 24)
+
+- `ref-josh-aurora-afobado.wav` (o "Aurora!" do resgate no lago): usar nas cenas do quarto em que a Aurora vai pra cima dele.
+- `ref-josh-aurora-manso.wav`: o chamado manso e contido, quando ele a chama baixo.
+- Entram no roteiro como `CLIP:ref-josh-aurora-afobado` / `CLIP:ref-josh-aurora-manso`.
+- Vozes parecidas na mesma conversa (Vibêke e Aurora): a narração atribui cada fala ("disse Vibêke", "Aurora concordou").
