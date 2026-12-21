@@ -32,8 +32,7 @@ AU = "Aurora tem dezoito anos: voz suave, sem nenhuma infantilidade. "
 
 # bloco: (primeira fala, última fala, direção de cena daquele momento)
 FAIXAS = {
- "L1": ("h035", "h040", "Dentro de um lago, logo depois de um quase afogamento. " + AU + "Ele acabou de tirá-la da água: está ofegante, "
-        "assustado de verdade, a voz rouca e gasta, chamando por ela. Ela tosse, sem fôlego, responde fraco, quase sem voz."),
+ # L1 (lago) saiu do bloco em 21/12: falas do Josh apavoradas, fala por fala (autora)
  "L2": ("h053", "h062", "Fim de tarde, ele carrega a moça nos braços por um caminho no mato, de volta pra casa. " + AU + "Ela treme de frio "
         "e de susto. Ele fala curto, preocupado, contido. Ela fala devagar, sincera, ainda frágil; na última fala confessa que pensou "
         "no beijo dos dois e que ele seria o último."),
