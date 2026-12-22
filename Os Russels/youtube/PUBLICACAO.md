@@ -22,7 +22,7 @@ Canal: Romance no bolso. Playlist **O Afilhado** (podcast): `PLMzOeRZnDZOg`.
 - Cap 21: QsGjh6LgJ6E (publicado 05/12, na playlist)
 - Cap 22: Sn0bhPuEuTA (publicado 10/12; reencodado CRF 37 p/ caber nos 100 MB)
 - Cap 23 – Os dias: https://www.youtube.com/watch?v=oyVALRruc6Y (16/12, 20h, agendado via Metricool; na playlist)
-- Cap 24 – O lago: agendado no Metricool para 22/12, 20h (post 481091113; CRF 33, 88 MB). Falta pôr na playlist depois de publicar.
+- Cap 24 – O lago: https://www.youtube.com/watch?v=6VqnOq0GB_o (publicado 22/12, 20h, via Metricool; na playlist; CRF 33)
 - Caps 17, 18, 19: FALHARAM no Metricool ("You have reached your Metricool account limit"). Vídeos prontos em videos/; republicar quando o limite renovar ou subir à mão no Studio.
 - A partir do cap 8: gancho final (narradora + tela "A seguir", 20 s). Tela final clicável do YouTube: a autora configura no Studio (importar de vídeo).
 - Próximo: cap 12. Ritmo de publicação: a definir.
