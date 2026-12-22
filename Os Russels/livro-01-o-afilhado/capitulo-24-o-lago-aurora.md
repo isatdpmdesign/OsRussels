@@ -104,13 +104,11 @@ No fundo do lago, com a perna lenta e o pulmão queimando, Aurora pensou duas co
 
 E então a água em cima dela se rasgou.
 
-Aurora sentiu antes de ver. Sentiu uma corrente que veio de cima, deslocou a água em volta dela, e sentiu duas mãos enormes encontrarem a cintura dela por baixo do vestido encharcado e puxarem pra cima com uma força bruta que Aurora nunca tinha sentido sair de um corpo humano. Subiu. Subiu de uma vez. A cabeça saiu da água, e Aurora tossiu água com tanta força que o peito dela inteiro se contraiu, e ouviu a voz do Josh perto da orelha dela, e a voz dizia o nome dela, *Aurora, Aurora, Aurora*, como se o nome fosse uma corda que ele estava jogando pra puxar ela do outro lado.
+Aurora sentiu antes de ver. Sentiu uma corrente que veio de cima, deslocou a água em volta dela, e sentiu duas mãos enormes encontrarem a cintura dela por baixo do vestido encharcado e puxarem pra cima com uma força bruta que Aurora nunca tinha sentido sair de um corpo humano. Subiu. Subiu de uma vez. A cabeça saiu da água, e Aurora tossiu água com tanta força que o peito dela inteiro se contraiu, e ouviu Josh perto da orelha dela, puxando o ar com desespero, a respiração dele mais alta que a água.
 
-— Aurora.
+— Olha pra mim. Olha pra mim, Aurora. Olha aqui.
 
 — Tô — disse Aurora. Tossindo. — Tô.
-
-— Olha pra mim. Olha aqui. Aurora.
 
 Aurora olhou.
 
@@ -126,9 +124,7 @@ Não era novidade. Aurora já sabia. Mas uma coisa era saber. Outra era ver, ali
 
 — Aurora — disse Josh, e a voz dele saiu rouca, gasta. — Eu te tirei daqui. Tá tudo bem.
 
-— Tô.
-
-— Tá.
+Aurora balançou a cabeça, que sim.
 
 Josh foi até a borda com Aurora no colo, sem soltar. A água desceu da cintura dele pro quadril, depois pro joelho. Quando o fundo ficou raso demais, Josh subiu na grama e deitou Aurora devagar. A botinha direita tinha ficado em algum lugar do fundo. Mais tarde, à noite, Aurora ia sentir pena dela por uns dois segundos. A esquerda tinha saído com o impacto.
 
@@ -144,7 +140,7 @@ Meridiana estava ajoelhada ali, descalça, com as duas mãos na boca. As duas m�
 
 — Você nada. Já fez o suficiente.
 
-— Eu carrego, Meridiana.
+— Eu carrego, Meridiana!
 
 — Josh, você está pior do que ela. Olha pra você.
 
@@ -354,7 +350,7 @@ Josh levantou. Não foi tanto. Levantou só o suficiente pro rosto dele ficar a 
 
 Aurora puxou a mão livre do peito, levou ao rosto dele, encostou a palma na bochecha quente dele, e disse:
 
-— Beija.
+— Me beija.
 
 Josh hesitou um instante. Não mais.
 

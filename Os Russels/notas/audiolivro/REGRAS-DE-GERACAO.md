@@ -414,3 +414,11 @@ com o texto; razão abaixo de 0,85 = ouvir e refazer. Tom do Josh acima de
 - `ref-josh-aurora-manso.wav`: o chamado manso e contido, quando ele a chama baixo.
 - Entram no roteiro como `CLIP:ref-josh-aurora-afobado` / `CLIP:ref-josh-aurora-manso`.
 - Vozes parecidas na mesma conversa (Vibêke e Aurora): a narração atribui cada fala ("disse Vibêke", "Aurora concordou").
+
+### Josh em fala longa ou íntima: solo, não bloco (autora, 22/12, cap 24)
+
+- No bloco multi-falante, o Josh deriva pra voz feminina/fanha nas falas longas e emocionadas ("Deus do céu, Aurora…", "a gente não pode"). A autora quer o tom de "Aurora... você sabe o que está dizendo? Sabe o quanto isso vai custar?" (yin ~92 Hz).
+- Regra: fala longa ou íntima do Josh vai **solo** (`JOSHS`) com o prefixo `JG` ("homem adulto, grave e baixa, voz de peito, devagar, sério e emocionado, terno, com o desejo contido"). Saiu 86–99 Hz nas 8 tomadas, sem "Oraurora".
+- Ordem imperativa do Josh ("Eu carrego, Meridiana!") usa `JD`, igual a "Eu carrego. Deixa que eu levo"; nunca `JR` (rouco/cansado deixa a fala lenta).
+- Pedido íntimo da Aurora ("Me beija") usa `AUB` (baixinho, quase sussurro, contido, tímido e decidido), no tom do "Eu sei" que vem logo depois. No bloco saiu banal, "como bom dia".
+- O lago: primeiro a respiração desesperada do Josh na narração, depois "Olha pra mim, Aurora", só então o "Tô… tô" da Aurora. Resposta de cabeça vai narrada ("Aurora balançou a cabeça, que sim"), não falada.
