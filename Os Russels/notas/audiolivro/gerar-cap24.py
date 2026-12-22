@@ -241,6 +241,8 @@ SEG = [
 ]
 
 
+ACEL = {'h159': 1.22, 'h165': 1.22}
+
 def _falas_de_bloco():
     import importlib.util
     sp = importlib.util.spec_from_file_location("b24", os.path.join(os.path.dirname(os.path.abspath(__file__)), "blocos24.py"))
@@ -265,6 +267,8 @@ if __name__ == "__main__":
             print('FALTA TAKE', slug); break
         if os.path.exists(seg_f):
             a = load(seg_f); src="cache"
+            if slug in ACEL:  # tom certo mas lento demais (autora, 22/12): acelera sem mudar o tom
+                a = apply_af(a, slug + "_acel", f"silenceremove=stop_periods=-1:stop_duration=0.35:stop_threshold=-40dB:stop_silence=0.3,atempo={ACEL[slug]}")
             if slug in _P:  # fala de bloco: o diálogo contínuo sai depressa demais (autora, 19/11)
                 a = apply_af(a, slug + "_lento", "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.4,atempo=0.92")
         elif vk == "N" and os.path.exists(pf):

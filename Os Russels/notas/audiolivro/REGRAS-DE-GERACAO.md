@@ -422,3 +422,4 @@ com o texto; razão abaixo de 0,85 = ouvir e refazer. Tom do Josh acima de
 - Ordem imperativa do Josh ("Eu carrego, Meridiana!") usa `JD`, igual a "Eu carrego. Deixa que eu levo"; nunca `JR` (rouco/cansado deixa a fala lenta).
 - Pedido íntimo da Aurora ("Me beija") usa `AUB` (baixinho, quase sussurro, contido, tímido e decidido), no tom do "Eu sei" que vem logo depois. No bloco saiu banal, "como bom dia".
 - O lago: primeiro a respiração desesperada do Josh na narração, depois "Olha pra mim, Aurora", só então o "Tô… tô" da Aurora. Resposta de cabeça vai narrada ("Aurora balançou a cabeça, que sim"), não falada.
+- O `JG` sai com o tom certo, mas **lento demais**. Em `gerar-capNN.py`, o dict `ACEL` corta as pausas longas e aplica `atempo` (1.22 no cap 24), o que acelera sem mudar o tom. Aprovado: o "Me beija" do cap 24 = take h126_c2.
