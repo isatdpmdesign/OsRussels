@@ -84,6 +84,7 @@
 | **Nada de declaração de intenção no lugar de emoção** | Fala do tipo "eu vou fazer isso, eu não posso fazer aquilo, eu sei, eu vi" não mostra nada e deixa o personagem robótico. A necessidade aparece no meio da frase, com hesitação, interrupção e reação de corpo. | 18/11/2026 |
 | **Sem pingue-pongue nem monólogo explicativo** | Evitar os dois extremos: sequência de "Eu sei / Sim / Tem" e falas longas que dão voltas. Resposta curta vira reação de corpo (queixo, respiração, mão); monólogo encolhe ao essencial. | 18/11/2026 |
 | **Detalhe pequeno não vira tratado** | Um detalhe (o calo do Josh) pode lembrar algo grande (que ele existia ao lado dela há meses) em **uma linha**. Transformar o detalhe em reflexão longa e profunda é excesso. | 18/11/2026 |
+| **Tiques do audiolivro: "não era nada grande" e "disse em voz alta"** | Flagrados pela autora ouvindo o áudio. Cota zero no lint (`livro.yaml`). "Ler em voz alta" um livro continua valendo. Todo capítulo novo ou reescrito passa pela skill `humanizador`, depois da `revisao-voz`. | 23/12/2026 |
 
 ## Cuidados de revisão (o que já foi flagrado)
 
