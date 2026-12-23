@@ -10,16 +10,20 @@
 
 Faltavam treze horas pra carruagem partir quando Vibeke começou a falar.
 
-Aurora estava deitada do lado da janela do quarto da Meridiana, com o
-cobertor de retalhos puxado até o queixo, com o cabelo trançado por
-cima de um ombro e a respiração ajustada havia uns vinte minutos no
-escuro azul-marinho que o céu da Sorø deixava entrar pela cortina. Não
-estava dormindo. Não tinha como dormir. Tinha catorze dias dentro dela
-pra acomodar (treze já tinham acontecido, o último ia ser amanhã ao
-amanhecer), e o corpo dela, que descobrira um país novo na noite do
-lago anteontem e que tinha sido carregado por Josh debaixo d'água
-naquela tarde que ela não ia esquecer enquanto respirasse, não
-estava disposto a passar nenhuma das horas que restavam em Sorø
+Aurora estava deitada do lado da janela do quarto
+da Meridiana, com o cobertor de retalhos puxado
+até o queixo, com o cabelo trançado por cima de um
+ombro e a respiração ajustada havia uns vinte
+minutos no escuro azul-marinho que o céu da Sorø
+deixava entrar pela cortina. Não estava dormindo.
+Não tinha como dormir. Tinha catorze dias dentro
+dela pra acomodar (treze já tinham acontecido, o
+último ia ser amanhã ao amanhecer), e o corpo
+dela, que tinha descoberto uma coisa nova na noite
+do lago anteontem e que tinha sido carregado por
+Josh debaixo d'água naquela tarde que ela não ia
+esquecer enquanto respirasse, não estava disposto
+a passar nenhuma das horas que restavam em Sorø
 inconsciente.
 
 Vibeke estava do lado de fora da cama, deitada de barriga pra cima,
