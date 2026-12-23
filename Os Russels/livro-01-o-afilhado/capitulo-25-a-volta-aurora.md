@@ -28,15 +28,15 @@ inconsciente.
 
 Vibeke estava do lado de fora da cama, deitada de barriga pra cima,
 com a boca meio aberta do jeito que ela dormia. Tinha estado deitada
-assim havia vinte minutos. Aurora tinha catalogado a respiração da
+assim havia vinte minutos. Aurora tinha decorado a respiração da
 prima sem querer e tinha concluído, com aquela honestidade interna que
 ela só tinha consigo mesma, que Vibeke estava acordada também. A
 Vibeke dormia profundo. Quando estava deitada e respirando manso, mas
 sem o ronco leve do início do sono, era porque estava pensando.
 
-— Aurora.
+— Aurora?
 
-— Vibeke.
+— Vibeke?
 
 — Eu sei.
 
