@@ -127,6 +127,18 @@ Uma fala interrompida. Leia o trecho em voz baixa: onde o narrador do
 **Antídoto:** o detalhe que só este lugar tem (o degrau que range, a
 caneca com lasca), tirado da bíblia ou do próprio capítulo.
 
+### 13. Encher linguiça
+Parágrafo que diz a mesma coisa duas ou três vezes com palavras
+diferentes; parêntese que explica o que a cena já mostrou; personagem
+que fala sobre o que sente em vez de dizer o que precisa; fala que
+anuncia um assunto e não chega nele ("eu prefiro fazer, fazer é mais
+fácil": fazer o quê?); despedida em que cada personagem ganha um
+parágrafo de análise.
+**Antídoto:** cada parágrafo precisa mover a cena ou dizer algo novo.
+Diga uma vez, com clareza, e siga. Não é resumir nem ficar seco: é
+diálogo e explicação sem voltas. Contagem de palavras nunca é meta.
+Se um bloco some e a cena não perde nada, ele sai.
+
 ---
 
 ## PARTE 3 — Como aplicar
