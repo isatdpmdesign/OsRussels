@@ -161,6 +161,18 @@ revisao:
       termo: 'cinco e quarenta e cinco|5h45'
       cota: 1
       trocar_por: ["a hora dos dois", "antes de a casa acordar"]
+    - nome: "não era nada/coisa grande"
+      termo: '\bn[ãa]o (era|foi) (nada |coisa )?grande\b|\b(nada|coisa) grande\b'
+      cota: 0
+      trocar_por: ["mostrar a coisa pequena direto, sem a negação"]
+    - nome: "disse em voz alta"
+      termo: '(diss|diz|fal|perguntou|pergunt|repet|respond|murmur|pens)\w*[^.!?\n]{0,25}em voz alta'
+      cota: 0
+      trocar_por: ["cortar (o travessão já é voz)", "dizer a quem ou como: 'pra porta fechada'"]
+    - nome: "pela primeira vez"
+      termo: 'pela primeira vez'
+      cota: 1
+      trocar_por: ["mostrar a novidade sem anunciar", "cortar"]
     - nome: "vela trocada"
       termo: 'vela trocada'
       cota: 0

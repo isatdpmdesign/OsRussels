@@ -21,7 +21,7 @@ livro** mora no projeto. Entre os dois há um contrato.
 
 ```
 .claude/
-  skills/        19 skills de motor — não sabem quem é Josh ou Aurora
+  skills/        20 skills de motor — não sabem quem é Josh ou Aurora
   agents/         6 subagentes (todos somente leitura)
   tools/          lint.py · estado.py  — determinístico, custo zero
 
@@ -92,7 +92,7 @@ Skill **`rodada`** orquestra. Resumo:
 ```
 biblioteca → capitulo → [confirmar com a autora] → prosa
   → revisao-voz → revisao-sentimental → revisao-de-pov
-  → revisao-de-linha → revisao-mecanica → auditoria-de-canon
+  → humanizador → revisao-de-linha → revisao-mecanica → auditoria-de-canon
   → escriba-de-canon → registrar rodada → commit + push
 ```
 

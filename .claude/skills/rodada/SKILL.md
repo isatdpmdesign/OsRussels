@@ -22,14 +22,15 @@ registra o que aconteceu.** É o maestro.
 6. revisao-de-fala       alguém falaria assim?
 7. revisao-de-logica     a cena se sustenta?
 8. revisao-de-pov        o que essa cabeça pode saber
-9. revisao-de-linha      a frase
+9. humanizador          cara de IA que a revisao-voz não pega
+10. revisao-de-linha     a frase
 
    ── os passes que só CONFEREM ──
-10. revisao-mecanica     lint.py + triagem
-11. auditoria-de-canon   cada afirmação contra a obra
+11. revisao-mecanica     lint.py + triagem
+12. auditoria-de-canon   cada afirmação contra a obra
 
-12. escriba-de-canon     absorve nos guias (sinopse, ficha, bíblia)
-13. registrar a rodada + commit + push
+13. escriba-de-canon     absorve nos guias (sinopse, ficha, bíblia)
+14. registrar a rodada + commit + push
 ```
 
 **`consultora-de-genero` não entra no ciclo padrão.** Ela olha o capítulo
