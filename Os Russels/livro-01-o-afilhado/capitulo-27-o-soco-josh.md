@@ -12,1058 +12,374 @@ A manhã encontrou Josh sentado no chão do quarto
 leste, com as costas na cama e a mala ainda
 debaixo dela.
 
-Tinha cochilado sentado, uma hora no máximo, e
-acordado com o pescoço duro e a frase do padrinho
-no ouvido. *É não.* Ficou um tempo abrindo e
-fechando a mão direita no joelho, como fazia na
-fazenda quando um bicho morria e não tinha mais
-nada pra fazer com as mãos.
+Tinha cochilado uma hora, no máximo, e acordado
+com o pescoço duro e a frase do padrinho no
+ouvido. *É não.* Lavou o rosto, vestiu a camisa de
+gola alta e desceu.
 
-Lavou o rosto. Vestiu a camisa de gola alta com o
-broche bordado pela mãe preso na lapela, porque
-era a camisa que ele vestia quando não tinha
-forças pra escolher camisa, e desceu pro café.
+Só Vibeke estava à mesa do café, com o cabelo meio
+caído e as duas mãos na xícara.
 
-A mesa estava posta com a precisão da Eleonora.
-Pão, manteiga, geleia de morango do verão, café
-fumegando. Mas só Vibeke estava sentada. Vibeke
-estava com cara de sono de quem tinha acompanhado
-as movimentações na madrugada, com o cabelo preso
-meio caído, e a mão segurando a xícara como se a
-xícara fosse mais quente do que era.
+— O tio Raj pediu pra esperar — disse ela. — Vai
+falar com todo mundo junto depois do café.
 
-— Tio Raj pediu pra esperar — disse Vibeke quando
-viu Josh entrar. — Ele vai falar com a gente todos
-juntos depois do café. Sentou.
+Josh sentou. Pegou o pão e não conseguiu morder.
 
-Josh sentou. Pegou o pão. Não conseguiu morder.
+— E a Aurora?
 
-— Aurora? — disse Josh.
+— No quarto. Eu bati duas vezes. — Vibeke olhou
+pra ele por cima da xícara. Tinha ouvido a prima
+chorar à noite e tinha visto a cara dele saindo do
+escritório. — É grave, Josh?
 
-— Ainda no quarto. Eu bati duas vezes. Ela disse
-que descia já.
+— É. Mas quem vai contar é o tio Raj. — Ele
+empurrou o prato. — Vibeke, seja o que for, você
+fica do lado dela. Não importa o que a sua tia
+disser. Você é a única amiga de verdade que ela
+tem nessa casa.
 
-Vibeke olhou pro Josh por cima da xícara. Vibeke
-não era boba. Vibeke tinha ouvido Aurora chorar
-baixo do quarto à noite, e tinha visto Josh sair
-do escritório na noite anterior com cara de
-enterro, e estava com a metade do quebra-cabeça já
-montado por baixo do cabelo despenteado.
+Vibeke assentiu uma vez, séria, como gente grande.
 
-— Josh — disse Vibeke, baixo. — É grave?
-
-Josh não respondeu de imediato. Pôs o pão de volta
-no prato.
-
-— Eu não posso te dizer nada, Vibeke. O tio Raj
-que vai falar.
-
-— É grave.
-
-— É.
-
-Vibeke baixou a cabeça um segundo. Quando abriu,
-tinha os olhos úmidos.
-
-— Ela tá bem?
-
-— Tá na medida do possível — disse Josh. — Vibeke.
-Olha pra mim. Seja o que for que o tio Raj falar
-daqui a pouco, você fica do lado da Aurora. Não
-importa o que a sua tia disser, não importa o que
-o tio Raj disser. Você fica do lado dela. Você é a
-prima dela e é a única amiga de verdade que ela
-tem nessa casa. Tá bom?
-
-Vibeke sustentou o olhar. E fez uma coisa que Josh
-não tinha visto ela fazer em cinco meses, que foi
-assentir uma vez, lenta e séria, como adulto.
-
-— Tá bom.
+— Fico.
 
 *
 
-Raj chamou todos à sala depois do café. Aurora
-desceu por último, com o cabelo preso na trança
-lateral que ela usava em Sorø e que ainda não
-tinha trocado, com o vestido cor de pêssego que
-era o vestido de casa que ela vestia quando não
-tinha visita prevista. Estava pálida, mas estava
-de porcelana. Josh viu o ombro dela endireitar
-antes de entrar na sala, exatamente como tinha
-endireitado no segundo em que os pés tocaram a
-pedra da Bredgade na chegada.
+Raj reuniu todos na sala depois do café. Aurora
+desceu por último, pálida, de vestido de casa, com
+a trança de Sorø ainda no ombro. Josh viu o ombro
+dela endireitar antes de entrar.
 
-A sala foi se compondo. Eleonora sentou no banco
-do cravo, mas não abriu o teclado. Vibeke ficou em
-pé perto da Aurora, com a mão na costas da
-poltrona da Aurora, do jeito que cumpre quem
-prometeu meia hora antes que ia ficar do lado.
-Josh ficou em pé perto da porta, onde um afilhado
-fica. Raj atravessou a sala devagar e parou de
-costas pra lareira apagada.
+Eleonora sentou no banco do cravo sem abrir o
+teclado. Vibeke ficou em pé atrás da poltrona da
+prima. Josh ficou perto da porta, onde um afilhado
+fica. Raj parou de costas pra lareira apagada.
 
-— Eu tenho uma notícia para a família — disse o
-Raj.
+— A Aurora vai se casar — disse ele. — Em outubro.
+Com o Herr Henning Lindberg. É um homem
+estabelecido, viúvo, sem filhos. Ele vem fazer a
+primeira visita formal hoje, às quatro. Eu peço a
+colaboração de todos.
 
-A voz dele saiu medida. Mas Josh, que tinha
-aprendido a ler aquele homem em cinco meses, ouviu
-a fissura por baixo da medida. Raj estava com a
-alma na boca.
+Vibeke fez um som de quem leva um soco no
+estômago.
 
-— Aurora — disse Raj — vai se casar.
+— Não. Tio Raj, ela não pode. Esse homem é mais
+velho que o senhor. A Aurora tem dezoito anos.
+Ela... — A frase escapou antes que ela segurasse.
+— Ela tem o coração em outro...
 
-Raj parou. Engoliu. Continuou.
+Parou. Tarde.
 
-— Em outubro. Com o Herr Henning Lindberg. Ele é
-um homem de bem, estabelecido na cidade, viúvo,
-sem filhos. Ele vai cuidar da minha filha, e da
-casa, e da família. — Pausa. — Ele vem fazer a
-primeira visita formal hoje à tarde, às quatro
-horas. Eu peço a colaboração de todos vocês na
-recepção.
+Josh não respirou. Viu Eleonora erguer os olhos
+pra Vibeke, depois pra Aurora, depois pra ele. Os
+olhos dela pararam nele um instante. Josh não
+desviou e não confirmou.
 
-Silêncio.
+— Em outro o quê, Vibeke? — perguntou Raj.
 
-Foi o silêncio mais comprido que aquela sala tinha
-registrado em cinco meses. Vibeke tinha aberto a
-boca antes do Raj terminar a primeira frase, e
-tinha ficado de boca aberta até ele dizer
-Lindberg, e quando ele disse Lindberg ela fez um
-som que não era palavra. Foi um som abafado, de
-garganta, de quem leva soco no estômago.
+— Em outra coisa, tio. Ela é nova demais. Ela
+merece escolher.
 
-— Não.
+— Ninguém aqui está feliz, Vibeke. Eu menos que
+todos. — A voz do Raj saiu cansada. — Mas tem
+coisa que precisa ser feita pra família ficar de
+pé.
 
-Vibeke deu um passo à frente. Josh viu, pela
-lateral do olhar, Eleonora endireitar a coluna no
-banco do cravo.
+— A senhora aceita isso, tia? — Vibeke chorava sem
+disfarçar.
 
-— Não, tio Raj. — A voz da Vibeke estava tremendo.
-— Aurora não pode casar com esse homem. Aurora não
-pode. Aurora não...
+— Eu aceito porque tenho que aceitar, querida.
 
-— Vibeke. — Eleonora, baixo. Foi um aviso firme.
+Aurora não disse uma palavra. Ficou de pé ao lado
+da poltrona, com as mãos uma sobre a outra na
+cintura e o queixo no ângulo de sempre.
 
-— Por quê, tia? — Vibeke virou pra Eleonora com
-uma desfaçatez que Josh nunca tinha visto nela. —
-Por que eu não posso dizer? Aurora tem dezoito
-anos. Esse homem tem cinquenta e quantos? Esse
-homem é mais velho que o senhor, tio Raj. Aurora é
-uma criança. Aurora não sabe o que é casar com
-homem dessa idade. Aurora...
-
-Vibeke parou. Engoliu. E continuou, e a frase
-começou a se desorganizar nas bordas, e Josh
-entendeu, com um aperto, que ela ia deixar escapar
-a coisa.
-
-— ...a Aurora sente outra coisa, ela tem o coração
-em outro...
-
-Vibeke parou. Tarde. A frase já tinha saído
-metade.
-
-O silêncio na sala mudou de qualidade.
-
-Josh não respirou. Viu, sem virar a cabeça, a
-Eleonora erguer os olhos do colo devagar e
-pousá-los na Vibeke. Depois viu os olhos da
-Eleonora deslizarem da Vibeke pra Aurora. Depois
-(e foi aqui que o sangue dele gelou) viu os olhos
-da Eleonora deslizarem da Aurora pra ele, e
-pararem nele meio segundo, e Josh fez a única
-coisa que podia fazer, que foi não desviar e não
-confirmar, ficar de pedra olhando o nada com a
-cara de afilhado que não tem nada com o assunto.
-
-Eleonora não disse nada. Mas guardou. Josh viu ela
-guardar.
-
-— Aurora sente o quê, Vibeke? — perguntou Raj. Não
-era um homem desatento; tinha ouvido a metade da
-frase como todo mundo.
-
-Vibeke engoliu. Buscou Eleonora com o olhar, achou
-só endurecimento. Buscou Aurora, achou porcelana.
-Voltou pro Raj.
-
-— Que ela é nova demais — disse Vibeke, e foi uma
-recuperação decente pra alguém apavorada. — Que
-ela tem dezoito anos e o coração dela ainda é de
-menina e que esse homem é velho e ela merece...
-ela merece escolher.
-
-— Ninguém aqui está feliz com isso, Vibeke — disse
-o Raj, e a voz dele saiu com um cansaço que Josh
-nunca tinha ouvido nele. — Eu menos do que todos.
-Mas tem coisa que não é sobre ser feliz. É sobre o
-que precisa ser feito pra família ficar de pé. Um
-dia você entende.
-
-— Eu não vou entender nunca, tio.
-
-— Vibeke — disse Eleonora.
-
-— Não, tia. Eu não vou entender. — Vibeke estava
-chorando agora, sem disfarce, com lágrima caindo
-no peito do vestido. — A senhora entende? A
-senhora aceita isso?
-
-Eleonora demorou a responder. Josh viu, na lateral
-do rosto dela, alguma coisa passar e ser engolida.
-
-— Eu aceito porque eu tenho que aceitar, querida —
-disse Eleonora.
-
-Aurora, em pé do lado da poltrona, não tinha dito
-uma palavra. Só sustentava. O queixo dela estava
-no ângulo de sempre. As mãos descansavam uma sobre
-a outra na altura da cintura.
-
-Raj saiu da sala. Eleonora levantou do banco do
-cravo, passou pela Vibeke, e antes de sair olhou
-mais uma vez. Não pra Vibeke. Pra Josh.
-
-Josh sustentou. Mas soube, quando ela saiu, que a
-Eleonora ia voltar àquele olhar.
-
-Aurora ficou um segundo a mais. Olhou pro Josh.
-Não disse nada. Saiu atrás da mãe.
+Raj saiu. Eleonora saiu atrás e, na porta, olhou
+mais uma vez. Não pra Vibeke. Pro Josh.
 
 *
 
-Faltavam seis horas pra visita do Lindberg.
+Josh passou a manhã no quarto olhando a parede.
+Pensou em pegar Aurora e fugir pra Sorø, e soube
+que não ia. Ela não tinha pra onde ir. Levar a
+moça embora era tirar dela a família e o nome, e
+deixar ela sem proteção nenhuma contra o homem do
+conhaque.
 
-Josh subiu pro quarto leste, fechou a porta,
-sentou na beira da cama, e ficou olhando a parede
-por um tempo. Não tinha plano. Tinha pedido a moça
-e ouvido não, e essa manhã ele tinha ouvido o nome
-do homem que vinha tomar Aurora dele sair pela
-boca do padrinho como notícia de família, e a
-tarde que faltava ele ia ter que passar de pé na
-sala vendo esse mesmo homem pegar a mão da Aurora
-como noivo.
-
-Ficou pensando se tinha como fugir do que vinha.
-
-Não tinha.
-
-Ficou pensando se tinha como descer no jardim
-antes da hora, pegar um cavalo no estábulo do
-vizinho, atravessar a Bredgade e somar Aurora
-atrás de si e cavalgar pra Sorø como nas baladas
-que Meridiana lia escondida da Casandra.
-
-Não tinha. Aurora não tinha onde ir. A casa dela
-era essa. O pai dela era esse. Levar Aurora dali
-era condená-la a viver fora da família dela.
-
-A única coisa que ele podia fazer naquela tarde
-era estar perto.
-
-Decidiu que ia ficar no jardim na hora da visita.
-Não pra fugir do Lindberg. Pra vigiar. Aquele
-homem não ia ficar a sós com Aurora nem por um
-minuto sem Josh ter os olhos colados na sebe que
-separava o jardim em duas partes.
-
-Era pouco. Era o que tinha.
+A única coisa que ele podia fazer era estar perto.
+Na hora da visita, ia ficar de olho no jardim.
 
 *
 
-O Herr Henning Lindberg chegou às quatro horas em
-ponto.
+O Herr Henning Lindberg chegou às quatro em ponto.
 
-Josh o viu da janela do quarto leste e desceu pra
-sala porque não conseguiu não descer. Ficou no
-canto, perto da porta, onde um afilhado podia
-ficar.
+De longe, era um homem comum. Casaco bom, de corte
+recente. Cinquenta e poucos anos, cabelo grisalho
+penteado com cuidado. Fazia reverência na medida,
+falava na medida, sorria na medida, com as
+maneiras perfeitas de quem tinha aprendido tarde.
 
-À primeira vista, Lindberg era um homem comum.
-Bem-vestido. Casaco bom, de corte recente, botões
-de bom metal. Cinquenta e poucos anos. Cabelo
-grisalho penteado com cuidado. Fazia reverência na
-medida, falava na medida, sorria na medida. Um
-homem de negócios que tinha aprendido as maneiras
-tarde na vida e que as executava com a perfeição
-artificial de quem decorou cada uma.
+De perto, Josh viu o dente faltando num lado do
+sorriso. Viu a mão dele, grande e úmida, segurar a
+de Aurora um segundo a mais, e o polegar passar
+pelas costas da mão dela. Aurora não mexeu um
+músculo do rosto.
 
-Foi de perto que a coisa apareceu.
+Eleonora tocou Bach, baixo, vigiando por cima do
+teclado. Vibeke não saiu de trás da poltrona da
+prima. Lindberg falou das coisas que tinha: uma
+casa nova perto do canal, móveis encomendados de
+Hamburgo. Falava pra Aurora como quem mostra um
+estábulo a uma égua recém-comprada. No canto, Josh
+abriu e fechou a mão três vezes.
 
-Josh viu quando Lindberg pegou a mão de Aurora pra
-cumprimentar. Viu o dente faltando num lado do
-sorriso, que só aparecia quando o sorriso abria
-demais. Viu a mão de Lindberg, grande e úmida,
-segurar a de Aurora um segundo mais do que a
-cortesia pedia, e viu o polegar de Lindberg passar
-pelas costas da mão dela num afago que não tinha
-nada de formal. Viu Aurora não mexer um músculo do
-rosto, de porcelana, e viu o esforço que a
-porcelana custou.
+Então Lindberg pediu um passeio a sós pelo jardim.
+Os noivos precisavam se conhecer.
 
-Eleonora sentou ao cravo e tocou Bach, baixo, e
-ficou vigiando entre uma peça e outra com os olhos
-por cima do teclado, e Josh nunca tinha gostado
-tanto da Eleonora quanto naquela tarde, porque os
-olhos dela em cima do Lindberg eram a única
-proteção que Aurora tinha naquela sala. Vibeke
-ficou em pé atrás da poltrona da Aurora, com a mão
-na poltrona, e não tirou os olhos do Lindberg em
-nenhum momento. Eram os olhos de quem prometeu de
-manhã que ia ficar do lado, e estava ficando.
+Eleonora hesitou. Medir a indecência de um passeio
+a sós contra a de ofender o homem de quem a
+família dependia passou inteiro pelo rosto dela.
+Cedeu.
 
-Lindberg conversou. Falou de coisas que possuía.
-Uma casa nova na Bredgade, mais perto do canal.
-Móveis encomendados de Hamburgo. Falou disso pra
-Aurora como quem mostra um estábulo a uma égua que
-acabou de comprar, e Josh, no canto, fechou e
-abriu a mão três vezes pra não fazer nada com ela.
+— O jardim fica à vista da janela — disse ela,
+olhando pro Lindberg. — Não demorem.
 
-E então Lindberg pediu.
-
-— Eu gostaria de um momento a sós com a senhorita
-Aurora — disse ele à Eleonora, com o sorriso na
-medida. — Um passeio pelo jardim, talvez. Os
-noivos precisam se conhecer.
-
-Josh viu Eleonora hesitar. Viu o desgosto passar
-pelo rosto dela, um desgosto que ela não escondeu
-inteiro, e viu Eleonora medir a indecência de um
-passeio a sós contra a indecência maior de ofender
-o homem de quem dependia a família. Eleonora
-cedeu. Foi a coisa mais contra a vontade que Josh
-já a viu fazer.
-
-— Os portões do jardim ficam à vista da janela —
-disse Eleonora, e a frase era pro Lindberg, e era
-um aviso. — Não demorem.
-
-Aurora levantou da poltrona. Aceitou a mão do
-Lindberg. Saiu pela porta do jardim com ele. A
-Vibeke deu três passos pra acompanhar e parou na
-soleira do jardim, e ficou ali, em pé, com as duas
-mãos seguradas uma na outra, olhando.
-
-Josh saiu pela porta dos fundos, deu a volta pela
-cozinha sem ser visto, e entrou no jardim pela
-lateral, atrás da pérgola.
+Aurora saiu de braço dado com ele. Josh saiu pela
+porta dos fundos, deu a volta pela cozinha e
+entrou no jardim pela lateral, atrás da pérgola.
 
 *
 
-Esperou um minuto. Ouviu o passo de cascalho dos
-dois descendo o caminho principal. Ouviu as vozes
-deles na medida ainda. Ouviu Lindberg dizer alguma
-coisa sobre as roseiras (as roseiras do Aarav, o
-homem nem sabia o que estava elogiando), e Aurora
-respondeu com uma educação morta.
+Ouviu o cascalho dos dois descendo o caminho.
+Ouviu Lindberg elogiar as roseiras (as roseiras do
+Aarav; o homem nem sabia o que estava elogiando) e
+Aurora responder com uma educação morta.
 
-Depois ouviu o cascalho parar.
+Depois o cascalho parou atrás da sebe de hera,
+onde a janela não alcançava.
 
-Os dois tinham parado atrás da sebe de hera que
-separava o caminho principal do canto da pérgola.
-À vista da janela, como Eleonora tinha exigido,
-não estavam mais.
+Por baixo das folhas, Josh viu os pés do Lindberg
+darem um passo à frente e os da Aurora recuarem. A
+voz dele baixou.
 
-Josh prendeu a respiração e ficou imóvel. A
-pérgola dava num ângulo que ele via, por baixo das
-folhas da hera, os pés dos dois no caminho. Viu os
-pés do Lindberg darem um passo à frente. Viu os
-pés da Aurora recuarem.
+— Não — disse Aurora.
 
-Ouviu a voz do Lindberg baixar pra um registro que
-não era o da sala.
-
-— Não — disse Aurora, baixo. Foi a primeira vez na
-tarde que ela falou a palavra dela. Porcelana
-rachando na palavra.
-
-A voz do Lindberg de novo. Mais baixa. Falava de
-pele, falava de cor de pele, falava de uma coisa
-que Josh não pegou inteira mas que pegou o
-suficiente, e viu, por baixo da hera, a mão do
-Lindberg subir pra cintura da Aurora, e viu Aurora
-recuar mais um passo, e viu a sebe atrás dela
-impedir o recuo.
+A voz do Lindberg de novo, mais baixa. Falava da
+pele dela, da cor da pele dela. Josh viu a mão
+dele subir pra cintura da Aurora, viu Aurora
+recuar mais um passo e a sebe impedir.
 
 Josh não pensou.
 
-Atravessou os passos que faltavam, contornou a
-hera, e bateu. Não foi um tapa de cavalheiro. Foi
-um soco fechado, de quem rachou lenha a vida
-inteira, de quem ergueu viga e carregou tora, e
-acertou Lindberg no canto da boca, exatamente onde
-faltava o dente, e o homem girou meio corpo e caiu
-de joelhos no cascalho com a mão na cara.
+Contornou a hera e bateu. Não foi tapa de
+cavalheiro. Foi um soco fechado de quem rachou
+lenha a vida inteira, e pegou Lindberg no canto da
+boca, bem onde faltava o dente. O homem girou e
+caiu de joelhos no cascalho, com a mão na cara.
 
-Aurora soltou um som. Josh a puxou pra trás de si,
-pôs o corpo dele entre ela e o homem no chão, e
-ficou ali, com a respiração alta e a mão direita
-latejando e o sangue do Lindberg nos nós dos
-dedos.
+Josh puxou Aurora pra trás de si e ficou entre os
+dois, com a mão direita latejando e o sangue do
+Lindberg nos nós dos dedos.
 
-— Levanta e sai. — A voz de Josh saiu rouca,
-baixa, e brava. Foi pior do que se tivesse saído
-alta. — Antes que eu me esqueça de quem eu sou.
+— Levanta e sai. — A voz saiu baixa, e foi pior do
+que se tivesse saído alta. — Antes que eu esqueça
+quem eu sou.
 
-Lindberg levantou devagar, com a mão na boca, e
-olhou pra Josh com um olho que não tinha mais nada
-de polido. Era o olho de um homem que arquivava
-ofensas pra cobrar com juros. Não disse nada.
-Cuspiu sangue no cascalho branco do jardim do
-Aarav, ajeitou o casaco, e saiu pela lateral sem
-olhar pra trás.
+Lindberg levantou devagar. Olhou pro Josh com um
+olho que não tinha mais nada de polido. Não disse
+nada. Cuspiu sangue no cascalho do jardim do
+Aarav, ajeitou o casaco e saiu pela lateral.
 
-Aurora, atrás de Josh, tinha a mão na boca e os
-olhos cheios.
+— Ele te machucou? — Josh pegou o rosto dela.
 
-— A sua mão — disse ela.
+Aurora fez que não.
 
-— Não é nada.
-
-— Josh. A sua mão.
-
-— Aurora. — Ele virou. Pegou o rosto dela. — Você
-está bem? Ele te machucou?
-
-Ela balançou a cabeça que não. E o ar voltou pro
-peito de Josh de uma vez.
-
-— Vem comigo — disse Aurora.
+— A sua mão, Josh. Vem comigo.
 
 *
 
-Aurora pegou a mão sã do Josh (a esquerda, a outra
-estava sangrando) e o puxou pelo corredor de
-serviço da casa, o que dava direto na cozinha sem
-passar pela sala onde Eleonora ainda devia estar
-ao cravo. Atravessaram dois corredores. Aurora
-abriu a porta da cozinha, empurrou Josh pra
-dentro, fechou.
+Ela o levou pelo corredor de serviço até a cozinha
+vazia. A Fru Larsen estava no mercado, e Helle, na
+costura com a Eleonora. Aurora sentou Josh na
+cadeira perto da pia e foi buscar Vibeke.
 
-A cozinha estava vazia. Fru Larsen tinha ido ao
-mercado da Højbro fazia uma hora pra comprar peixe
-pro jantar. Helle estava na sala de costura com a
-Eleonora separando linha. Fru Dahl não vinha às
-quartas. Era a única hora do dia em que a cozinha
-podia ficar sem ninguém.
+— Vigia a porta. Quinze minutos.
 
-Aurora pôs Josh sentado na cadeira da Fru Larsen
-perto da pia. Mediu o sangue na mão dele com o
-olhar.
+Vibeke não perguntou nada. Encostou no batente de
+braços cruzados.
 
-— Espera — disse. E saiu pelo corredor pra escada
-de serviço.
+Aurora pôs a mão dele numa bacia de água, e a água
+ficou rosa. Limpou os nós dos dedos com um pano,
+depois com vinagre. Ardeu. Ela não parou. Tirou da
+pele dele, com a unha, um caco do dente do
+Lindberg. Cortou um pano de linho em tiras com a
+faca de pão e enrolou cada dedo, do jeito que
+tinha visto a Casandra fazer em Sorø.
 
-Josh sentou. Ficou olhando a própria mão. Os nós
-dos dedos estavam abertos. Tinha sangue dele e
-sangue do Lindberg, secos juntos, sem diferença de
-cor agora. A mão latejava no ritmo do coração.
-Josh fechou e abriu os dedos uma vez. Doeu. Bom.
-
-Ouviu passos no corredor. Aurora voltou, com a
-Vibeke atrás.
-
-— Vibeke — disse Aurora, baixo, na soleira da
-cozinha. — Vigia a porta pra mim. Quinze minutos.
-Por favor.
-
-Vibeke não perguntou nada. Olhou pro Josh sentado,
-olhou pra mão dele, levantou o queixo, e assumiu a
-posição na porta da cozinha, encostada no batente,
-de braços cruzados.
-
-— Tia Eleonora separando linha com Helle até o
-jantar — disse Vibeke, baixo, pelo ombro. — Fru
-Larsen no mercado. Vai.
-
-Aurora foi até a pia. Pegou uma bacia de barro.
-Pôs água. Pegou um pano limpo do gancho. Pegou uma
-garrafa de vinagre da prateleira baixa. Pôs tudo
-no banco ao lado da cadeira do Josh. Puxou um
-banco mais baixo, sentou na frente dele, pegou a
-mão direita dele com as duas mãos dela.
-
-Não disse nada de imediato.
-
-Pousou a mão dele na bacia. A água ficou rosa em
-um segundo. Aurora limpou com o pano, devagar,
-primeiro o nó do dedo médio que era o pior, depois
-o do indicador, depois o do mindinho que tinha um
-corte fino de canto de osso. As mãos dela tinham
-ainda terra debaixo das unhas do canteiro da
-Casandra que a Bredgade não tinha tirado. Os dedos
-dela eram pequenos e ágeis e seguros, do jeito dos
-dedos de quem aprendeu cedo a fazer trabalho fino.
-
-Josh ficou olhando o topo da cabeça dela.
+Josh olhava o topo da cabeça dela.
 
 — Aurora.
 
 — Quieto.
 
-Aurora terminou a água. Pegou o pano com vinagre.
-Limpou os nós dos dedos com o vinagre, e ardeu, e
-Josh respirou fundo, e Aurora não parou. Limpou
-todos os três. Depois levou os dedos dele pra
-perto do rosto dela pra ver se tinha caco de dente
-do Lindberg na pele.
+Quando terminou, continuou segurando a mão dele no
+colo.
 
-Tinha um.
+— Eu vi a cara dele quando ele te olhou — disse
+ela. — Ele não vai esquecer.
 
-Aurora pegou com a unha. Tirou. Pôs no canto do
-banco.
+— Eu também não. — Ele respirou. — Eu pedi você
+pro seu pai ontem.
 
-Pegou um pano de linho fino do gancho. Cortou em
-três tiras com a faca de pão. Enrolou cada nó dos
-dedos numa tira, devagar, com a precisão de quem
-viu Casandra enrolar bandagem em Sorø e tinha
-aprendido com os olhos sem precisar de aula.
+Os dedos dela apertaram a mão dele.
 
-Quando ela terminou a terceira tira, parou.
-Continuou segurando a mão dele com as duas dela.
-Levantou os olhos.
-
-— Obrigada — disse Aurora.
-
-— Não tem o que agradecer.
-
-— Tem. Eu vi a cara dele quando ele te olhou,
-Josh. Ele não vai esquecer.
-
-— Eu também não.
-
-Aurora ficou em silêncio um momento. Os dedos dela
-tinham parado de trabalhar mas continuavam
-segurando a mão dele, levemente, no colo dela.
-
-— Você não precisa me explicar nada — disse
-Aurora, depois de um tempo. — Eu te conheço.
-
-Josh respirou. Quis perguntar o que ela queria
-dizer. Não perguntou, porque o tom dela tinha dito
-mais coisa do que a frase, e ele não queria pisar
-em cima do que ela tinha querido dizer com
-pergunta.
-
-— Aurora.
-
-— Diz.
-
-— Eu pedi você pro seu pai ontem.
-
-Aurora não se mexeu. Só os dedos dela apertaram um
-pouco a mão dele.
-
-— Eu sei. Ele me contou. — A voz dela ficou
-pequena. — Disse que você foi o homem mais honesto
-que já sentou naquele sofá. E depois disse que eu
+— Eu sei. Ele me contou. — A voz ficou pequena. —
+Disse que você era o homem mais honesto que já
+tinha sentado naquele sofá. E depois disse que eu
 ia casar com o Lindberg. Na mesma conversa, Josh.
 Uma frase depois da outra.
 
-Aurora levantou a mão dele do colo dela. Levou aos
-lábios. Beijou o nó do dedo médio onde a bandagem
-estava mais apertada, onde o sangue do Lindberg
-tinha secado. Devagar. Sem desviar o olho do dele.
-
-Subiu o queixo. Beijou ele na boca.
-
-Foi um beijo curto. Não foi um beijo de amante.
-Foi um beijo de quem sela. As mãos da Aurora
-tinham subido pra parar nos lados do rosto dele,
-leves, quase sem tocar, e quando ela soltou a boca
-dele os olhos dela estavam fechados, e abriram
-devagar.
+Ela levou a mão dele aos lábios e beijou o nó do
+dedo, em cima da bandagem. Depois ergueu o queixo
+e o beijou na boca. Foi curto. Um beijo de quem
+sela uma coisa.
 
 — Eu também te amo, Josh.
 
-Josh ficou um segundo sem palavra.
-
-Da porta, Vibeke virou meio rosto sem olhar pra
-eles, baixo:
+Da porta, Vibeke falou sem virar o rosto:
 
 — Cinco minutos. Helle no corredor.
 
-Aurora soltou a mão do Josh. Levou a bacia rosa
-pra pia. Despejou. Pôs o pano sujo num saco que
-ela ia levar embora. Limpou o banco com um pano
-seco. Em meio minuto a cozinha estava como tinha
-estado antes dela e do Josh entrarem, e Josh ficou
-olhando ela trabalhar e pensou que ela tinha jeito
-de gente da casa, jeito de mulher que sabia
-desfazer rastro, e que ele nunca tinha visto isso
-nela em cinco meses de Bredgade, e que era Aurora
-de Sorø que tinha aprendido isso em catorze dias e
-que tinha trazido pra cá.
+Em meio minuto Aurora tinha despejado a água,
+escondido os panos e deixado a cozinha como antes.
+Apertou a mão boa dele uma vez.
 
-Aurora foi até ele. Pegou a mão sã. Apertou uma
-vez.
+— Sobe pelo corredor de serviço. Eu vou pelo hall.
 
-— Vai por trás — disse. — Sobe pelo corredor de
-serviço. Eu vou pelo hall.
+Na porta, Josh parou do lado da Vibeke.
 
-— Vibeke — disse Josh, baixo, na porta.
+— Obrigado.
 
-Vibeke virou.
-
-— Obrigado — disse Josh.
-
-Vibeke balançou a cabeça meio milímetro. Não
-sorriu. Estava séria do jeito que ela tinha estado
-sério de manhã na mesa do café.
-
-— Vai.
+— Vai — disse ela, sem sorrir.
 
 *
 
 Raj chamou Josh ao escritório antes do jantar.
-
-Josh entrou sabendo o que vinha. Lindberg tinha
-ido embora sem o acordo selado em papel, com o
-lábio partido, e devia ter mandado recado pelo
-caminho, porque Raj estava de pé atrás da
-escrivaninha com o rosto fechado.
-
-— Senta.
-
-Josh sentou.
-
-Raj não sentou. Atravessou a escrivaninha. Foi até
-a janela. Voltou. Encostou as duas mãos na borda
-da escrivaninha, ficou olhando o tampo. Ficou um
-tempo assim, sem falar.
+Estava de pé atrás da escrivaninha com o rosto
+fechado. Lindberg tinha mandado recado.
 
 — Você bateu no homem com quem a minha filha vai
 casar.
 
 — Bati, padrinho.
 
-— Você tem ideia do que você fez, Josh? Você tem
-ideia da posição em que você me pôs?
-
-— Eu tenho.
-
-— Você não tem. — Raj ergueu o rosto. — Você não
-tem ideia, Josh. Esse homem tem amigos em todo
-lugar dessa cidade. Esse homem pode mandar um
-capanga te esperar na esquina e te quebrar duas
-costelas amanhã, e ninguém vai ouvir nada porque
-ele paga as autoridades certas pra não ouvir. Esse
-homem pode quebrar a minha família de oito jeitos
-diferentes, e ele vai pensar em todos os oito
-agora que ele saiu da minha casa cuspindo sangue.
-Você tem ideia disso?
+— Você tem ideia do que fez? Esse homem pode
+mandar te esperar numa esquina e te quebrar duas
+costelas, e ninguém vai ouvir nada. Pode quebrar a
+minha família de oito jeitos diferentes, e agora
+ele vai pensar em todos os oito.
 
 — Eu faria de novo.
 
-— Eu sei que você faria. — Raj passou a mão no
-rosto. Sentou na cadeira. Pareceu, por um segundo,
-vinte anos mais velho. — Eu sei que você faria,
-meu rapaz. Casandra criou bem. Eu te conheço desde
-que você tinha as pernas finas demais pro corpo e
-Meridiana te usava de cavalo de brincadeira. Eu
-sei como você foi criado. E eu vou te dizer uma
-coisa, porque eu te devo essa.
+— Eu sei. — Raj sentou e passou a mão no rosto. —
+E vou te dizer uma coisa, porque eu te devo isso.
+Eu queria ter sido eu a bater. Eu vi como ele
+segurou a mão dela hoje na sala e quis tirar ele
+da minha casa a pontapé. E não pude, porque ele
+tem a minha conta na mão. — Ergueu os olhos. —
+Você ouviu ontem o que ele disse com o meu
+conhaque na mão. Agora ele tem um motivo. Não
+chega perto dele de novo. Promete.
 
-Raj olhou pra Josh.
+— Prometo.
 
-— Eu queria ter sido eu a bater.
+— Olha pra mim.
 
-Josh segurou o ar.
+— Eu prometo, padrinho. — Josh respirou. — E é por
+isso que eu vou sair da sua casa.
 
-— Eu queria ter sido eu, Josh. Eu olho pra esse
-homem e eu sei o que ele é. Eu vi o jeito que ele
-olhou pra Aurora hoje na sala, e eu vi o jeito que
-ele segurou a mão dela, e eu queria ter tirado ela
-da poltrona ali mesmo e tirado o cinto e batido
-naquele homem até ele sair carregado da minha
-casa. Eu queria. — Raj parou. Respirou. — E não
-pude. Porque ele tem a minha conta na mão, e a sua
-palavra de afilhado é minha de outra forma, e a
-única coisa que sobra entre eu ter a família na
-rua em outubro e eu ter a minha filha casada com
-aquele homem é eu segurar, eu engolir, e eu rezar
-pra ele cumprir o mínimo de homem decente quando
-ela for dele. Eu rezo, Josh. Eu rezo todas as
-noites. Não sei se Ele me ouve.
+Raj ficou parado.
 
-Foi a primeira vez que Josh ouviu o padrinho falar
-de rezar. Raj não era homem de igreja.
+— A prova é em outubro. Tem grupo de estudo no
+Regensen e a biblioteca da universidade fica ali
+do lado. Eu vou amanhã cedo. — Josh não desviou o
+olho. — Mas não é pela prova, padrinho. Se eu
+ficar e ele voltar pra outra visita, eu não cumpro
+a promessa. E tem o resto. O senhor me disse não,
+e eu entendi o não. Mas eu não sou forte o
+bastante pra morar no mesmo corredor que ela e ser
+só o afilhado de novo. Não vendo ela casar com
+ele.
 
-— Padrinho.
+Raj apertou a ponte do nariz.
 
-— Deixa eu terminar. — Raj ergueu a mão. — Você
-ouviu ontem o que esse homem disse na minha sala,
-com o meu conhaque na mão. Agora ele tem um
-motivo. Eu te peço, do tamanho de tudo que eu te
-devo desde que você chegou nessa casa, que você
-não chegue perto dele de novo. Por você. Pela
-Aurora. Por mim. Promete.
+— Eu entendo. — Demorou um pouco. — Você me disse
+ontem o que sente pela minha filha. Eu não posso
+desfazer o que prometi ao Lindberg. Mas eu te
+respeito mais hoje, por ter batido nele, do que em
+todos esses meses. Você é sempre bem-vindo nesta
+casa, Josh. Sempre.
 
-— Eu prometo.
-
-— Olha pra mim quando você promete.
-
-— Eu prometo, padrinho.
-
-Raj olhou pra Josh um tempo. Depois assentiu uma
-vez, devagar, e o ar entre os dois ficou
-diferente.
-
-— Bom — disse Raj. — Pode ir.
-
-Josh ficou em pé. Foi até a porta. Pôs a mão na
-maçaneta.
-
-E parou.
-
-A mão dele com a bandagem tremeu meio milímetro
-contra o metal. Não podia sair daquele escritório
-sem dizer o resto. Mas também não podia dizer o
-resto agora, com o padrinho daquele jeito, com a
-confissão de querer ter batido também flutuando na
-sala. Não era a hora.
-
-— Padrinho.
-
-— Diz.
-
-— Eu posso voltar daqui a uma hora? Eu tenho uma
-coisa pra te dizer também. Eu não consigo dizer
-agora. Eu preciso de uma hora pra pôr na cabeça.
-
-Raj olhou pro Josh. Não perguntou o que era.
-Talvez já tivesse desconfiado. Talvez não.
-
-— Pode. Eu vou ficar aqui.
-
-— Obrigado.
-
-Josh saiu.
+Josh saiu do escritório com aquela frase doendo
+mais do que a mão.
 
 *
 
-Não subiu pro quarto leste.
+Não jantou. Subiu e arrumou a mala: os livros que
+tinha trazido de Sorø, as camisas, o lenço com as
+iniciais J.R. que a mãe tinha bordado. A carta
+dela já estava no fundo, embaixo do terno que ela
+tinha passado pra viagem. Ele não mexeu nela.
 
-Atravessou o corredor de baixo, passou pela sala
-de jantar onde Helle estava pondo a mesa pro
-jantar de três (Vibeke devia ter levado um prato
-pra Aurora no quarto), e foi pra sala de estar.
+Esperou a casa ficar em silêncio e abriu a porta.
 
-A sala de estar estava vazia. A vela da mesa
-lateral não estava acesa. A lua de começo de
-setembro entrava pela janela do canal com aquela
-luz azul fria que descia em barra reta no chão de
-madeira clara.
+Aurora estava do outro lado, com a mão erguida pra
+bater. Tinha os olhos inchados e o cabelo solto.
 
-Josh foi até a poltrona. Sentou no chão, encostado
-na lateral dela.
+— Obrigada — disse ela. — Pelo jardim.
 
-Era ali que ele tinha beijado Aurora, a primeira
-vez de todas, havia pouco mais de três semanas,
-com a vela falhando na mesa lateral. Aurora já
-estava ali quando ele desceu, sentada no chão com
-o livro de Oehlenschläger do Aarav aberto no colo,
-xale nos ombros, vela acesa. Ele tinha descido
-descalço com uma vela apagada na mão, procurando
-outra coisa que não era livro. Era ali que ele
-tinha encostado a boca na clavícula dela. Era ali
-que ela tinha dito *você nunca pergunta o que não
-te cabe perguntar, Josh*.
+— Não me agradece. Eu não fiz por gentileza.
 
-Era o lugar certo pra pensar.
+Josh pôs a mão no rosto dela. Ela não sabia que
+era a última vez naquela casa.
 
-Josh pôs as duas mãos sobre os joelhos. A bandagem
-da Aurora no nó dos dedos era a única coisa branca
-na sala.
+— Escuta. Você é a coisa mais importante que já me
+aconteceu. Desde aquela escada, no primeiro dia,
+quando você me odiou com vontade. Não importa o
+que você ouça daqui pra frente, isso não muda. E
+você é mais forte do que essa casa inteira sabe.
 
-Começou a debater.
-
-*Opção um.* Ficar. Continuar na Bredgade. Ver o
-Lindberg voltar (e ele ia voltar) com Aurora numa
-próxima visita. Não ia conseguir não bater de
-novo. Não ia conseguir não fazer pior na próxima.
-Talvez matar. Aurora desonrada no jornal, Aurora
-sem família, Raj na rua, ele mesmo na cadeia, e
-Aurora ainda casada com Lindberg porque a dívida
-não muda só porque Josh espancou o credor. Pior.
-
-*Opção dois.* Ir embora hoje. Voltar pra Sorø.
-Esquecer Copenhague. Aurora ia acordar amanhã
-achando que ele tinha desistido. Ia casar com o
-Lindberg achando que ele nunca tinha pretendido
-cumprir nem a palavra de Sorø nem a palavra dessa
-noite. Ia se casar com aquele homem com o coração
-quebrado por dois homens, o pai e ele. Pior ainda.
-
-*Opção três.* Sair da Bredgade. Não voltar pra
-Sorø. Sair pra dentro de Copenhague. Pôr distância
-de corredor entre ele e Aurora prometida, pra não
-bater no Lindberg de novo e pra não ter que ver,
-todo dia, o padrinho olhar pra ele com pena.
-Estudar pra prova, porque era a única coisa que
-ainda era dele.
-
-Não salvava ninguém. Mas era o único caminho em
-que ele não fazia besteira maior do que já tinha
-feito.
-
-Onde dormir?
-
-A universidade tinha o Regensen, a residência
-estudantil, que ficava no Bairro Latino, perto da
-biblioteca, e que aceitava estudantes que
-prestavam a prova de outubro. Custava pouco, dava
-cama, mesa de estudo, três refeições. Estudantes
-pobres do interior moravam ali. Josh tinha visto o
-prédio quando Raj o levou pra conhecer a
-universidade no segundo mês. Era de pedra escura,
-três andares, com uma porta verde e um pátio
-fechado.
-
-Grupos de estudo. Biblioteca da universidade. Tudo
-verdade.
-
-A razão real, ele não ia dizer. Não ia dizer que
-era pra não bater no Lindberg de novo. Não ia
-dizer que era pra não dormir a doze passos de
-Aurora prometida a outro. Não ia dizer que, se
-ficasse, ia ter que ver os dois de braço dado na
-sala, e que isso ele não aguentava.
-
-Ia dizer só a verdade que abrigava a outra.
-
-Josh ficou em pé. A perna direita tinha dormido. A
-mão direita latejava. A bandagem da Aurora estava
-no lugar.
-
-Atravessou de novo o corredor. Foi até a porta do
-escritório do Raj. Bateu duas vezes.
-
-— Entra.
-
-*
-
-— Padrinho, voltei. Como o senhor disse que eu
-poderia voltar. Eu tenho uma coisa pra te dizer.
-
-— Diz.
-
-— A minha prova de ingresso é em outubro. Faltam
-seis semanas. O senhor tem ensinado a mim com a
-própria mão esses cinco meses, e eu sou grato, mas
-o senhor agora tem a casa pra cuidar, e Aurora, e
-essa situação toda, e não é justo eu tomar o tempo
-do senhor pra estudar Locke quando o senhor tem
-isso tudo na cabeça. Tem uns grupos de estudo no
-Regensen, com outros candidatos. A biblioteca da
-universidade fica logo ali. O senhor sabe o
-prédio. Eu queria me mudar pra lá pra essas
-últimas semanas. Eu acho que é melhor pra prova.
-
-Raj olhou pro Josh por um tempo longo.
-
-— Quando?
-
-— Amanhã na alvorada.
-
-— Por que amanhã?
-
-— Porque se eu ficar mais um dia eu vou bater no
-Lindberg de novo, padrinho. — A verdade saiu antes
-de Josh decidir dizer. — O senhor disse pra eu
-prometer não chegar perto dele de novo. Eu
-prometi. O jeito que eu sei cumprir promessa é
-tirando o corpo de cena. Se eu fico aqui, e ele
-vem fazer outra visita, eu não vou conseguir.
-
-Raj apertou a ponte do nariz por um instante.
-
-— Eu entendo.
-
-— Tem mais.
-
-— Diz tudo. Diz numa vez só, Josh. Eu não tenho
-corpo pra outra rodada de conversa hoje.
-
-— Eu vou porque se eu não posso ficar com ela, eu
-também não consigo ficar aqui vendo ela casar com
-ele. Eu pedi a sua filha ontem, padrinho. O senhor
-disse não, e eu entendi o não. Mas eu não sou
-forte o bastante pra morar no mesmo corredor e ser
-só o afilhado de novo.
-
-Raj ficou olhando pra ele.
-
-— Eu entendo — disse Raj, por fim, e passou a mão
-no rosto. — Vai pro Regensen. Quando você quiser
-falar comigo, você me manda recado ou aparece aqui
-na hora do café. Você é sempre bem-vindo nessa
-casa. Você entendeu?
-
-— Entendi.
-
-— Mais uma coisa.
-
-— Diz.
-
-— Você me disse ontem o que sente pela minha
-filha. Eu já sabia, Josh. Sabia desde antes da
-viagem pra Sorø. Talvez antes do baile dos
-Lundgren.
-
-Josh não respondeu. Não tinha resposta que ele
-pudesse dar naquele escritório sem se afundar mais
-do que estava.
-
-— Eu não vou te acusar de nada — continuou Raj. —
-Eu vou te dizer só uma coisa. Eu não posso
-desfazer o que eu prometi ao Lindberg. Não tem
-como. Mas eu te respeito mais hoje, por você ter
-batido nele, do que eu te respeitei nos cinco
-meses inteiros que você morou aqui. Você é um bom
-rapaz. Eu tenho sorte de ter você em casa.
-
-O ar faltou pro Josh.
-
-— Padrinho.
-
-— Vai. Janta com Vibeke se você quiser. Eu vou
-ficar aqui mais um tempo. Não me espera pro
-jantar.
-
-— Sim, senhor.
-
-Josh saiu do escritório com a frase do Raj abrindo
-um corte por dentro maior do que o do soco na mão.
-*Você é um bom rapaz. Eu tenho sorte de ter você
-em casa.* Era a frase mais cara que ele tinha
-ouvido o padrinho dizer em cinco meses, e tinha
-chegado na hora em que ele estava deixando aquela
-casa.
-
-*
-
-Josh não jantou.
-
-Subiu pro quarto leste. Começou a juntar os
-livros, os cinco que tinha trazido da fazenda em
-março e os que Raj tinha emprestado e que ele ia
-devolver pelo correio interno. A carta da mãe já
-estava no fundo da mala, embaixo das camisas e do
-terno que ela tinha passado pra viagem. Ele não
-mexeu nela. Pôs o lenço com as iniciais J.R. que a
-mãe tinha bordado, o mesmo modelo do que ela tinha
-dado pra Aurora em Sorø.
-
-A casa foi se aquietando lá embaixo. Ouviu Helle
-subir pra recolher a louça do jantar tardio (que
-tinha sido só ela, Vibeke e Aurora; Raj não tinha
-descido). Ouviu o piano da Eleonora começar e
-parar três notas depois. Ouviu o décimo segundo
-degrau ranger em algum momento que ele não
-conseguiu identificar.
-
-Esperou a casa toda em silêncio. Foi até a porta.
-Abriu.
-
-Aurora estava do outro lado.
-
-Não tinha batido. Estava com a mão erguida pra
-bater, e baixou quando ele abriu. Tinha os olhos
-ainda inchados do dia. Estava com o cabelo solto
-da trança de Sorø. Estava com a expressão de quem
-não sabia o tamanho do que ia perder porque
-ninguém tinha contado.
-
-— Obrigada — disse ela. — Pelo jardim. Pelo soco.
-Por hoje de manhã.
-
-— Não diz isso.
-
-— Por quê?
-
-— Porque eu não fiz por gentileza, Aurora. Eu não
-quero que você me agradeça como se eu tivesse
-feito um favor.
-
-Aurora olhou pra ele. Josh viu que ela queria
-dizer mais, e que não tinha palavra pra mais, do
-mesmo jeito que ele não tinha.
-
-Josh pôs a mão na lateral do rosto dela. Uma
-última vez, embora ela não soubesse que era uma
-última vez.
-
-— Aurora. Escuta uma coisa. — A voz dele saiu
-firme, mas Josh teve que forçar a firmeza, e
-esperou que ela não percebesse. — Você é a coisa
-mais importante que já me aconteceu. Foi desde o
-primeiro dia, naquela escada, quando você me odiou
-com vontade. Vai ser sempre. Não importa o que
-aconteça daqui pra frente, não importa o que você
-ouça, não importa quem te diga o quê. Isso não
-muda. Você é forte. Mais forte do que essa casa
-inteira sabe. Não esquece disso quando você mais
-precisar.
-
-Aurora franziu a testa.
+Ela franziu a testa.
 
 — Por que você está falando assim?
 
-— Porque é verdade. — Josh tirou a mão do rosto
-dela. — Vai dormir. Amanhã é um dia melhor que
-hoje. Eu prometo.
+— Porque é verdade. Vai dormir.
 
-Era a única promessa que ele tinha certeza de
-poder cumprir, porque qualquer dia ia ser melhor
-do que aquele, e porque amanhã, quando ela
-acordasse, ele não ia mais estar ali pra tornar
-pior a despedida que ele não teve coragem de dar.
-
-Aurora ficou um segundo a mais. Quase disse alguma
-coisa. Não disse.
-
-Foi pro quarto. Olhou pra ele uma vez antes de
-fechar a porta, e Josh gravou o rosto dela na
-porta entreaberta, e levou pra dentro junto com
-tudo que ele tinha decidido não esquecer, e
-desejou boa noite.
+Aurora ficou mais um instante, quase disse alguma
+coisa e não disse. Olhou pra ele uma vez antes de
+fechar a porta do quarto.
 
 *
 
-Josh partiu antes do sol.
+Josh saiu antes do sol.
 
-Atravessou o corredor de tábuas pela última vez,
-pisando na borda das quatro que rangiam. Desceu a
-escada decorando os degraus. O décimo segundo
-rangeu, baixo, e Josh parou nele um segundo,
-porque tinha sido naquela escada que ele tinha
-visto Aurora no primeiro dia, cinco meses antes,
-furiosa e pequena e com olhos de mel, decidida a
-odiá-lo por ele ter ousado existir na cadeira que
-era do irmão dela.
+Pisou na borda das tábuas que rangiam. Na escada,
+parou um segundo no décimo segundo degrau, onde
+tinha visto Aurora pela primeira vez, furiosa e
+pequena, decidida a odiá-lo por ele ocupar a
+cadeira que era do irmão dela.
 
-Deixou um bilhete pro Raj na mesa do escritório,
-agradecendo a hospedagem e confirmando o Regensen.
-Não deixou bilhete pra Aurora. Não tinha o que
-escrever que coubesse num bilhete, e o que cabia
-ele não podia escrever.
+Deixou um bilhete pro Raj na mesa do escritório.
+Pra Aurora não deixou nada. O que cabia num
+bilhete ele não podia escrever.
 
-Saiu pela porta lateral dos criados, a mesma que a
-Helle deixava destrancada pra ele desde a terceira
-semana, e fechou atrás de si sem fazer barulho.
+Saiu pela porta dos criados, que a Helle deixava
+destrancada pra ele desde a terceira semana. A
+Bredgade estava vazia, o céu cinza indo pra leite.
+Josh virou na direção do Bairro Latino, com a mala
+no ombro e a carta da mãe no fundo dela.
 
-O céu estava cinza, indo pra leite. A Bredgade
-estava vazia àquela hora. Josh atravessou o portão
-e virou na direção do Bairro Latino, com a mala
-num ombro e a carta da mãe lacrada no fundo dela,
-e a única coisa do mundo que ele queria ficando
-pra trás, numa casa que já não era a dele.
-
-Atrás dele, a casa dormia. Aurora dormia.
-
-Quando ela acordasse, ele não ia estar lá.
+Quando Aurora acordasse, ele não ia estar lá.
 
 ---
 
