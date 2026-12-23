@@ -10,25 +10,16 @@
 
 Aurora bateu.
 
-Ouviu passos do outro lado da porta. Devagar; não
-devagar de cansaço, devagar de quem tinha
-levantado da escrivaninha sem saber quem ia estar
-do outro lado àquela hora. Ouviu a chave girar.
-Ouviu a maçaneta. A porta abriu metade do caminho
-e Josh apareceu na fresta com uma vela na mão, de
-camisa branca aberta nos botões de cima, com o
-cabelo despenteado de quem tinha passado a noite
-inteira debruçado sobre alguma coisa.
+Ouviu passos e a chave girar. A porta abriu metade
+do caminho e Josh apareceu na fresta com uma vela
+na mão, de camisa branca aberta nos botões de
+cima, com o cabelo despenteado de quem tinha
+passado a noite inteira debruçado sobre alguma
+coisa.
 
 Josh viu Aurora.
 
-O rosto dele perdeu cor por um segundo. Depois
-ganhou outra cor que não era a de antes. Uma cor
-de homem que tinha aberto a porta de um quarto
-achando que ia ver um colega de estudo com algum
-tratado pra discutir, e tinha visto a única mulher
-do mundo que ele tinha jurado, na noite anterior,
-nunca mais ter num quarto sozinha com ele.
+O rosto dele perdeu a cor.
 
 — Aurora.
 
@@ -36,12 +27,10 @@ A voz dele saiu rasgada.
 
 — O que você está fazendo aqui?
 
-Aurora não respondeu. Olhou pra dentro do quarto,
-viu que estava vazio (só Josh, só uma cama de
-estudante encostada na parede, só uma escrivaninha
-pequena com vela acesa, só um baú aberto no chão
-com as roupas dele dobradas). Passou por baixo do
-braço dele que segurava a porta e entrou.
+Aurora não respondeu. Passou por baixo do braço
+dele e entrou. Era um quarto pequeno: uma cama de
+estudante, uma escrivaninha com vela acesa, a mala
+aberta no chão.
 
 — Aurora, você não pode estar aqui. Você não pode
 estar aqui *agora*, à essa hora. Se alguém te
@@ -49,17 +38,14 @@ viu...
 
 — Foi Aksel Holm que me trouxe. Ninguém me viu.
 
-Josh fechou a porta atrás dela. Encostou as costas
-nela. Pousou a vela na mesa lateral. A mão dele
-tremia um milímetro. Aurora viu.
+Josh fechou a porta e pousou a vela. A mão dele
+tremia.
 
 — Aurora.
 
 — Você foi embora sem se despedir.
 
-Aurora ouviu a frase sair da boca dela mais baixa
-do que tinha ensaiado. Tinha ensaiado com raiva.
-Saiu com outra coisa.
+Tinha ensaiado a frase com raiva. Saiu baixa.
 
 — Você tem que voltar — disse Josh. — Agora. Eu
 chamo o Aksel e ele te leva. Quinze minutos e você
@@ -102,12 +88,6 @@ quebrou. — Eu pedi você do jeito certo, Aurora. Do
 aguentar ficar no mesmo corredor vendo você se
 arrumar pra casar com ele. Eu fui covarde.
 
-A palavra entrou em Aurora num lugar fundo do
-peito. Covarde. O homem que tinha descido a escada
-e pedido a mão dela ao pai sem nada no bolso, o
-homem que tinha derrubado o Lindberg no cascalho
-do jardim. Covarde.
-
 — Você não é covarde, Josh. Você fez do jeito
 errado. Devia ter falado comigo.
 
@@ -128,13 +108,9 @@ molhados.
 
 — Então veio pra quê?
 
-Aurora não respondeu logo. Andou até a janela
-estreita, encostou a testa no vidro frio e ficou
-olhando o pátio escuro, com um lampião aceso na
-esquina. Pensou em tudo o que tinha ensaiado e que
-não ia dizer. Pensou na casa nova do Lindberg
-perto do canal, nos móveis de Hamburgo, na mão
-grande e úmida dele.
+Aurora foi até a janela e encostou a testa no
+vidro frio. Pensou na casa nova do Lindberg perto
+do canal e na mão grande e úmida dele.
 
 Virou.
 
@@ -245,15 +221,8 @@ primeiro e único.
 
 Josh ficou um segundo a mais sem responder.
 
-Aurora viu o momento exato em que a contenção dele
-cedeu. O ombro dele baixou um milímetro. O queixo
-soltou a tensão que ele vinha mantendo desde que
-ela tinha entrado pela porta. Na luz da vela, o
-olho dele molhou de novo, mais fundo dessa vez, e
-Aurora sentiu por dentro alguma coisa que era
-vitória e gratidão e medo, tudo junto, e que era
-principalmente amor por um homem que tinha
-resistido tanto tempo pelo motivo certo.
+Aurora viu a contenção dele ceder. O ombro baixou.
+O olho molhou de novo.
 
 Josh tirou a mão direita da mão dela com cuidado.
 Levou a mão esquerda (a íntegra) até o rosto dela,
@@ -273,10 +242,6 @@ você desceu de luto pelo Aarav e me odiou com
 vontade por achar que eu ocuparia o lugar do seu
 irmão. Eu queimo por você há exatos cinco meses.
 
-Aurora sentiu o ar entrar no peito com falha. A
-mão dela, que estava no joelho dele, pressionou
-sem ela ter mandado pressionar.
-
 — Cada manhã na cozinha, antes de a casa acordar,
 eu descia, apenas para te ver a sós. Eu tinha a
 opção de ficar no quarto e esperar o horário do
@@ -293,24 +258,14 @@ rosas do Aarav no jardim. Eu te admirei todas as
 vezes. Cada vez que você se permitiu ser você sem
 casca, eu me apaixonei mais e mais.
 
-Aurora não estava mais respirando direito. A mão
-dela largou o joelho dele, subiu pro pulso e
-fechou ali com força, porque ela precisava segurar
-em alguma coisa que fosse dele.
-
 — Quando você caiu no lago, eu pensei que você ia
 morrer e o meu coração se despedaçou dentro do
 peito em desespero. Eu te quero há cinco meses
 inteiros, Aurora. Eu nunca te disse porque eu não
 tinha direito. Mas eu te amo.
 
-Aurora não conseguiu responder. Tinha duas
-lágrimas descendo pelo rosto dela sem ela ter
-mandado descer. Sentiu o peito dela inteiro tomado
-por uma coisa que ela não tinha como controlar e
-que ela só tinha lido em livro do Aarav: era amor
-em corpo de menina que acabou de ouvir um homem
-dizer que a ama.
+Aurora não conseguiu responder logo. Tinha duas
+lágrimas descendo pelo rosto.
 
 — Eu também te amo, Josh. E agora você tem
 direito.
@@ -320,19 +275,15 @@ Tenho.
 
 A boca dele encontrou a boca de Aurora.
 
-Foi diferente do beijo da sala de estar.
-
-Foi diferente do beijo do bosque dos Russels.
-
-Foi um beijo de quem tinha aguardado a vida
-inteira pra encostar a boca naquela boca sem ter
-que se policiar no seguinte segundo. Aurora sentiu
-a contenção dele virar entrega em camadas:
-primeiro a boca pousando devagar, depois a língua
-encontrando a língua dela com cuidado, depois a
-mão esquerda dele subindo pra lateral do rosto
-dela, depois o braço direito (com a bandagem
-ainda) puxando ela mais pro corpo dele.
+Foi diferente do beijo da sala de estar e do beijo
+do bosque. Foi um beijo sem ter que se policiar no
+segundo seguinte. Aurora sentiu a contenção dele
+virar entrega em camadas: primeiro a boca pousando
+devagar, depois a língua encontrando a língua dela
+com cuidado, depois a mão esquerda dele subindo
+pra lateral do rosto dela, depois o braço direito
+(com a bandagem ainda) puxando ela mais pro corpo
+dele.
 
 Aurora continuava ajoelhada no chão, na frente
 dele. Josh sentado na cama. As mãos dele seguraram
@@ -527,21 +478,9 @@ Aurora não conseguiu não olhar.
 
 A calça caiu. Josh ficou inteiro na frente dela.
 
-Aurora ficou estarrecida com a visão. Nunca tinha
-visto nada parecido com aquilo, mesmo tendo lido,
-escondido, alguns volumes que estavam na quarta
-prateleira da biblioteca do pai dela atrás dos
-tratados de direito civil (livros que o Aarav
-tinha lido primeiro e marcado as páginas com fita
-fina, e que Aurora tinha descoberto aos catorze
-anos numa tarde de chuva, e que a tinham informado
-sobre certas coisas que meninas de catorze anos
-não deveriam saber). Mas livro não preparava pra
-ver. A imagem não cabia no tipo de coisa que ela
-tinha formado na cabeça lendo. Era maior, era mais
-próximo, era mais real, era mais humano do que
-qualquer linha que um livro poético podia
-descrever.
+Aurora ficou estarrecida. Tinha lido, escondida,
+uns volumes da quarta prateleira da biblioteca do
+pai. Livro não preparava pra ver.
 
 Aurora respirou.
 
@@ -563,11 +502,8 @@ nenhuma. A palma dele encostou abaixo do umbigo
 dela. Parou ali.
 
 Aurora seguiu a mão dele com os olhos. Não
-entendeu o que ele estava prestes a fazer. Sabia
-que tinha mais coisa que ela não conhecia, sabia
-pelo tom da palma dele, mas o que era ela não
-tinha como adivinhar (os livros do Aarav não
-tinham chegado nessa parte).
+entendeu o que ele estava prestes a fazer. Os
+livros não tinham chegado nessa parte.
 
 — Josh. O que você...
 
@@ -604,14 +540,10 @@ a voz dela emitia aquele som. Josh sustentou, não
 parou, e a onda subiu, e subiu, e em algum momento
 parou de subir e quebrou.
 
-Aurora sentiu o corpo dela todo se desmanchar de
-um jeito que ela nunca tinha sentido nada
-parecido. Ouviu a própria voz emitir, mais alta
-dessa vez, o mesmo som de antes. Apertou o ombro
-de Josh com a mão. A onda se desfez devagar, em
-camadas, em ondas menores que iam ficando cada vez
-menos altas, até o corpo dela voltar a saber onde
-os contornos ficavam.
+O corpo dela inteiro se desmanchou. Ela apertou o
+ombro do Josh, e a onda foi se desfazendo em ondas
+menores, até o corpo voltar a saber onde
+terminava.
 
 Aurora abriu os olhos.
 
@@ -703,11 +635,8 @@ com a luz da lua banhando os corpos dos dois.
 
 Ficaram em silêncio um tempo.
 
-Aurora ouviu o coração dele batendo abaixo da
-orelha dela. Sentiu o suor da pele dele esfriando
-junto com o dela. Sentiu, no ponto mais fundo da
-barriga dela, o calor da coisa que tinha
-acontecido.
+Aurora ouviu o coração dele batendo debaixo da
+orelha.
 
 — Josh.
 
@@ -715,10 +644,8 @@ acontecido.
 
 — É assim?
 
-Josh demorou meio segundo pra entender a pergunta.
-Quando entendeu, riu, baixo. Era um riso de homem
-cansado, derrotado de um jeito bom, abrindo a boca
-só agora, desde que tinha começado a coisa toda.
+Josh demorou pra entender a pergunta. Depois riu,
+baixo, cansado.
 
 — É assim.
 
@@ -745,23 +672,13 @@ sua vida.
 
 A janela começou a clarear.
 
-Aurora despertou quando o escuro do céu mudou, do
-azul preto para o cinza fundo, e do cinza fundo
-para o cinza claro. Faltava talvez uma hora pro
-sol. Ela tinha prometido à Helle voltar antes das
-cinco da manhã. Aksel Holm ia estar no pátio
-esperando, ele tinha prometido.
+Faltava talvez uma hora pro sol, e ela tinha
+prometido à Helle voltar antes das cinco.
 
 Levantou.
 
-Josh levantou também, espreguiçou ainda atordoado
-e acendeu a vela nova da escrivaninha. A luz
-amarela voltou ao quarto, e Aurora viu, de pé, com
-a camisola caída no chão, o quarto dele: pequeno,
-com a estante de livros do Raj alinhada no canto,
-com a mala dele aberta no chão e o terno dobrado
-por cima, com a bandagem dela ainda no nó dos
-dedos dele.
+Josh acendeu uma vela nova. A mala dele continuava
+aberta no chão, com o terno dobrado por cima.
 
 Vestiu o vestido. Josh ajudou com os laços por
 trás (dessa vez sem tropeço, com a calma de quem
@@ -802,40 +719,17 @@ noite. Agora era outra coisa: era despedida.
 
 *
 
-Aurora saiu pela porta do quarto sete do Regensen
-e atravessou o corredor com Aksel Holm na frente
-dela, sem fazer barulho. Aksel não comentou nada.
-Não olhou pro rosto dela. Andou na frente, abriu a
-porta lateral, e ficou na frente da Bredgade até
-Aurora ter virado a esquina segura. Depois voltou
-pro Regensen.
+Aksel a acompanhou até a esquina da Bredgade sem
+olhar pro rosto dela nem dizer nada.
 
-Aurora atravessou Copenhague antes do sol.
+Aurora atravessou Copenhague antes do sol, de capa
+marrom, com a nuca ainda quente e as pernas um
+pouco bambas. O coração inteiro e partido ao mesmo
+tempo, coisa que ela não sabia que era possível.
 
-A capa marrom no ombro. O coque baixo desfeito por
-dentro do capuz. A pele da nuca ainda quente de
-onde a boca do Josh tinha encostado uma hora
-atrás. As duas pernas dela um pouco bambas ao
-andar (não muito, ela ia descobrir depois que era
-normal, mas ali, atravessando a ponte, foi
-novidade que ela registrou com curiosidade
-científica). O coração inteiro e partido junto,
-coisa que ela não sabia que era possível.
-
-Chegou na porta lateral da Bredgade às quatro e
-quarenta e dois (Aurora olhou o relógio da torre
-da igreja na esquina antes de entrar; treinada por
-uma vida de horários, ela contou exatamente o
-tempo).
-
-A porta estava destrancada como Helle tinha
-prometido.
-
-Aurora entrou. Atravessou o corredor de serviço.
-Subiu a escada evitando os degraus que rangiam,
-parando no décimo segundo com a mão no corrimão.
-Atravessou o corredor de tábuas. Abriu a porta do
-quarto.
+A porta dos criados estava destrancada, como Helle
+tinha prometido. Aurora subiu evitando os degraus
+que rangiam e abriu a porta do quarto.
 
 Vibeke estava dormindo do lado direito da cama.
 Aurora tirou a capa, pendurou no cabideiro e
