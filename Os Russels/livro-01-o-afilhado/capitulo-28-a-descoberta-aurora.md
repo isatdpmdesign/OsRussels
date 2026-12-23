@@ -8,23 +8,18 @@
 
 ### Capítulo 28 — A descoberta
 
-Aurora acordou antes do sol num quarto que não
-cheirava a nada.
+Aurora acordou antes do sol com a frase dele ainda
+na pele do rosto.
 
-Foi a primeira coisa que ela notou, antes mesmo de
-abrir os olhos. O cheiro do Josh, que tinha ficado
-na fronha duas noites antes, já tinha ido. Helle
-devia ter trocado as roupas de cama na manhã do
-dia anterior, sem dizer nada, do jeito que Helle
-fazia tudo naquela casa, e o pouco que tinha
-sobrado do corpo dele no tecido tinha sido
-arrancado fio por fio.
+*Você é a coisa mais importante que já me
+aconteceu.* Ele tinha dito isso na porta do quarto
+leste, na noite anterior, com a mão do lado do
+rosto dela, e depois tinha mandado ela dormir. Ela
+dormiu mal. Acordou três vezes com a sensação de
+que tinha esquecido de perguntar alguma coisa.
 
-Aurora não soube de imediato o que tinha acordado
-ela. Tinha dormido com a mão no travesseiro,
-esperando reconhecer alguma coisa do cheiro que a
-Helle já tinha tirado. Ficou de olhos fechados
-mais um minuto. Ouviu a casa.
+Ficou de olhos fechados mais um minuto. Ouviu a
+casa.
 
 A casa estava quieta demais.
 
@@ -47,11 +42,11 @@ quarto.
 O corredor estava escuro. A vela da mesa lateral
 perto da escada tinha apagado naquela hora em que
 ninguém troca vela. Aurora atravessou descalço o
-corredor de tábuas, decorando as quatro que
-rangiam, do jeito que tinha aprendido a fazer na
-adolescência quando ainda tinha Aarav esperando
-ela na biblioteca pra ler de madrugada. A
-terceira, a sexta, a nona, a do meio.
+corredor de tábuas, pulando as quatro que rangiam,
+como tinha aprendido a fazer na adolescência
+quando ainda tinha Aarav esperando ela na
+biblioteca pra ler de madrugada. A terceira, a
+sexta, a nona, a do meio.
 
 Chegou na porta do quarto leste.
 
@@ -68,25 +63,24 @@ Aurora abriu mais.
 
 A primeira coisa que ela viu foi a cama feita.
 
-A cama feita do jeito que Helle fazia, com a
-colcha branca esticada sem ruga, com o travesseiro
-reto na altura da cabeceira, com o canto do lençol
-dobrado a quarenta e cinco graus do colchão do
-jeito que os hotéis bons faziam e que Eleonora
-tinha exigido em casa desde a reforma de vinte e
-sete.
+A cama feita no capricho da Helle, com a colcha
+branca esticada sem ruga, com o travesseiro reto
+na altura da cabeceira, com o canto do lençol
+dobrado em ângulo, como nos hotéis bons, e que
+Eleonora tinha exigido em casa desde a reforma de
+vinte e sete.
 
 A segunda coisa foi a escrivaninha vazia.
 
-A escrivaninha estava limpa, com um pedaço pequeno
-de cera vermelha no canto, fragmento de lacre que
-alguém tinha quebrado recente e não tinha
-conseguido tirar do tampo. Foi o único sinal de
-que Josh tinha estado ali há pouco. Os livros
-tinham sumido. O tinteiro tinha sumido. A pena
-tinha sumido. A caneca lascada que ele usava pra
-tomar café às cinco e quarenta e cinco na cozinha
-não estava na cabeceira.
+A escrivaninha estava limpa. Só tinha, no canto
+direito, um retângulo mais claro na madeira, onde
+uma carta tinha ficado parada tanto tempo que o
+sol da janela desbotou o mogno em volta dela. A
+carta também não estava. Os livros tinham sumido.
+O tinteiro tinha sumido. A pena tinha sumido. A
+caneca lascada que ele usava pra tomar café na
+cozinha antes de a casa acordar não estava na
+cabeceira.
 
 A terceira coisa foi a mala que não estava ali.
 
@@ -126,6 +120,63 @@ mexida. A Fru Larsen ainda não tinha chegado.
 
 Aurora ficou um segundo ali. Confirmou.
 
+E lembrou do escritório.
+
+Fazia duas noites. Ela tinha descido depois do
+jantar e cruzado com Josh na escada, e a cara
+dele, saindo do escritório do pai, era a cara de
+alguém que tinha acabado de levar um coice de
+cavalo no peito. Ela não perguntou. Entrou.
+
+O pai estava na poltrona, não atrás da mesa. Pediu
+que ela sentasse no sofá. Tirou os óculos, limpou
+uma lente, limpou a outra, e Aurora soube pelo
+gesto que era coisa séria antes de ele abrir a
+boca.
+
+— O Josh esteve aqui antes de você, filha. — A voz
+dele estava rouca. — Pediu a sua mão.
+
+Por um instante (um instante só, que ela ia
+lembrar pelo resto da vida) o coração dela saiu do
+lugar. Josh tinha descido aquela escada e pedido.
+Sem esperar, sem medo, de cara limpa, pro pai
+dela. O sangue subiu inteiro pro rosto e ela teve
+vontade de rir alto, de levantar, de correr escada
+acima e bater no quarto leste.
+
+Depois viu o rosto do pai. E o riso morreu antes
+de chegar na boca.
+
+— E eu disse não.
+
+Ele contou tudo. O navio do Ceilão, o mesmo do
+Aarav. O dinheiro do Lindberg dentro dele. Os
+dezoito mil e seiscentos rigsdalers. A mão
+apertada em julho. O quarto do lucro da casa pra
+sempre. E por último, olhando pro tapete e não pra
+ela, o que o Lindberg tinha dito tomando conhaque
+naquela mesma poltrona, sobre ruas estreitas e
+acidentes com carruagem.
+
+— Você vai casar com ele em outubro, Aurora.
+
+Ela não chorou ali. Ficou de porcelana, com as
+mãos uma em cima da outra no colo, do jeito que a
+mãe tinha ensinado desde os seis anos. O pai se
+ajoelhou na frente dela, no tapete (o pai,
+ajoelhado), pegou as mãos dela e pediu perdão.
+Duas vezes. Disse que Josh era o homem mais
+honesto que já tinha sentado naquele sofá. Disse
+que, se fosse outro tempo, se fosse outra conta...
+e não terminou.
+
+Uma frase depois da outra, ela pensou depois, no
+quarto, com o rosto enfiado no travesseiro. O
+homem que eu amo me pediu. E eu vou casar com o
+outro. O papai disse as duas coisas na mesma
+conversa, duas linhas do mesmo livro-caixa.
+
 Subiu a escada de volta. Não fechou a porta do
 quarto leste de propósito (deixou entreaberta,
 como tinha encontrado, pra Helle, mais tarde, não
@@ -139,11 +190,10 @@ Silêncio. Aurora bateu de novo.
 — Vibeke. Acorda.
 
 A porta abriu. Vibeke apareceu com o cabelo
-desfeito do jeito de quem tinha dormido pesado,
-com a camisola torcida no ombro, com a cara
-amassada da posição em que tinha dormido. Olhou
-pra Aurora dois segundos antes de processar o que
-estava acontecendo.
+desfeito de sono fundo, com a camisola torcida no
+ombro, com a cara amassada da posição em que tinha
+dormido. Olhou pra Aurora dois segundos antes de
+processar o que estava acontecendo.
 
 — Que horas são?
 
@@ -183,18 +233,15 @@ mão no peito.
 Aurora. Não foi uma pergunta. Foi a primeira
 teoria que entrou na cabeça dela e que se firmou
 na espinha dela sem deixar espaço pra outra. — O
-papai me pediu perdão ontem por me casar com o
-Lindberg, Vibeke. Disse que era a única saída, que
-não conseguia outra. E eu ali, sentada no
-escritório dele, ouvindo aquilo, pensava em uma
-única coisa por dentro: que se a situação
-apertasse de verdade, eu ia atravessar o corredor
-na hora errada da noite, ia bater no quarto leste,
-e Josh ia me ouvir, e a gente ia decidir alguma
-coisa juntos. Eu cheguei a pensar em fugir,
-Vibeke. Não disse a ninguém. Mas pensei. E o papai
-sabe ler a minha cara. O papai mandou Josh embora
-pra eu não ter pra onde ir.
+papai me pediu perdão de joelhos, Vibeke, e eu
+fiquei lá sentada, ouvindo, e pensando numa coisa
+só: que se a situação apertasse de verdade, eu ia
+atravessar o corredor na hora errada da noite, ia
+bater no quarto leste, e Josh ia me ouvir, e a
+gente ia decidir alguma coisa juntos. Eu cheguei a
+pensar em fugir, Vibeke. Não disse a ninguém. Mas
+pensei. E o papai sabe ler a minha cara. O papai
+mandou Josh embora pra eu não ter pra onde ir.
 
 — A gente não sabe ainda.
 
@@ -267,13 +314,13 @@ sua própria mão o que eu vim aprender em
 Copenhague. Não tenho como agradecer no tamanho.*
 
 *Eu decidi me mudar pro Regensen, a residência
-estudantil da universidade, pra essas seis semanas
-que faltam pra prova de outubro. Tem grupos de
-estudo lá com os outros candidatos, e a biblioteca
-da universidade fica logo do lado, e o senhor
-agora tem a casa pra cuidar. Não é justo eu tomar
-o tempo do senhor pra me ajudar com os estudos
-quando o senhor tem a vida toda pra resolver.*
+estudantil da universidade, até a prova de
+outubro. Tem grupos de estudo lá com os outros
+candidatos, e a biblioteca da universidade fica
+logo do lado, e o senhor agora tem a casa pra
+cuidar. Não é justo eu tomar o tempo do senhor pra
+me ajudar com os estudos quando o senhor tem a
+vida toda pra resolver.*
 
 *Eu mando recado pelo correio interno se precisar.
 O senhor pode me visitar quando quiser, e eu venho
@@ -290,8 +337,8 @@ econômicas eram do Josh.
 
 Mas a frase *"cumprimento Aurora"* foi o que
 rasgou ela. Aurora sentiu o ar sair pelo nariz
-dela em jato curto, como quem leva um peso na
-barriga e devolve sem querer. *Cumprimento a
+dela em jato curto, como quem leva um soco na
+barriga e devolve o ar sem querer. *Cumprimento a
 Aurora.* Como quem cumprimenta uma prima distante.
 Como quem cumprimenta a filha do anfitrião que ele
 nem conhecia direito. Como quem escreve carta de
@@ -301,16 +348,15 @@ Pousou a folha. Olhou pro pai.
 
 — O senhor mandou ele embora.
 
-Raj ficou em silêncio meio segundo. Pousou a
-caneca de chá. Olhou pra Aurora.
+Raj demorou a responder. Pousou a caneca de chá.
+Olhou pra Aurora.
 
 — Não, filha. Não mandei.
 
 — Mandou. — Aurora ouviu a voz dela própria
-endurecer. — O senhor pediu perdão a mim ontem.
-Disse que tinha que ser Lindberg, que era a única
-saída, que o senhor não conseguia nada melhor. E
-aí, na mesma noite, Josh sai de casa. Antes de eu
+endurecer. — O senhor me disse não pelo Josh,
+anteontem, e me pediu perdão de joelhos. E aí,
+ontem à noite, Josh sai de casa. Antes de eu
 acordar. Sem despedida. Sem aviso. Por acaso,
 papai?
 
@@ -330,13 +376,13 @@ Aurora respirou. A frase entrou nela como pedra.
 
 — Por quê?
 
-— Porque ele tem prova em seis semanas, Aurora.
-Porque ele tem a vida dele pra construir e essa
-casa não está num momento que ajuda. Porque ele é
-meu afilhado e me respeita o suficiente pra
-entender quando é hora de tirar o corpo de cena.
-Foi o que ele me escreveu na carta e foi o que ele
-me disse aqui no escritório ontem à noite.
+— Porque ele te ama, Aurora. — O pai disse isso
+sem levantar a voz, e foi pior do que se tivesse
+gritado. — E porque um homem que ama uma moça não
+consegue morar no mesmo corredor vendo ela se
+arrumar pra casar com outro. Foi o que ele me
+disse aqui, ontem à noite. O bilhete é pra cidade
+ler. A razão é essa.
 
 — Ontem à noite?
 
@@ -354,51 +400,25 @@ sair.
 
 Sem falar com ela.
 
-— O senhor sabe — disse Aurora, baixo, antes de
-ter pensado em dizer. — O senhor sabe sobre os
-meus sentimentos pelo Josh.
+— Então deixa eu ir atrás dele — disse Aurora,
+baixo, antes de ter pensado em dizer. — Só pra me
+despedir, papai. Ele foi embora sem dizer adeus.
 
-Raj não respondeu logo. Olhou pra Aurora um tempo.
-Aurora viu o pai dela escolher uma frase com
-cuidado entre várias.
+— Não.
 
-— Aurora. Josh é meu afilhado. É filho da
-Casandra, que é amiga da nossa família há mais de
-trinta anos. O pai dele era meu sócio em 1810. É
-irmão de consideração seu, do mesmo jeito que
-Aarav era irmão de criação do Josh, mesmo sem
-nunca terem cruzado de perto. O que você sente
-pelo Josh é o que se sente por um homem que chegou
-nessa casa com o nome da nossa família na boca.
-Não é outra coisa.
+— Papai...
 
-Aurora ouviu a frase pousar.
+— Não, Aurora. — Raj pousou as duas mãos sobre a
+escrivaninha e olhou pro tampo. Não pra ela. —
+Você é noiva de um homem que tem olhos em toda
+esta cidade. Se alguém te vê entrando numa
+residência de estudante, o Lindberg sabe antes do
+almoço. E aí não é mais a sua reputação que está
+em jogo. É a vida do Josh.
 
-Ouviu o pai dela usar *"irmão de consideração"*
-como quem aplica uma bandagem em cima de coisa que
-não era ferida. Ouviu o homem que tinha lido cada
-bilhete de cada pretendente nos cinco meses, o
-homem que tinha avaliado a forma como ela
-respirava num jantar e tirado conclusão sobre o
-Erik Mortensen sem nunca ter visto os dois
-conversarem, o homem que sabia ler Aurora com a
-precisão de quem tinha estudado a filha como se
-estuda uma língua antiga, fingir agora que não
-tinha entendido o que ela tinha acabado de dizer.
+Aurora ficou um segundo sem ar.
 
-A raiva subiu pelo pescoço dela com uma velocidade
-que Aurora nunca tinha sentido em relação ao pai.
-
-— O senhor sabe que não é isso, papai.
-
-Raj não respondeu.
-
-— O senhor sabe.
-
-Raj pousou as duas mãos sobre a escrivaninha.
-Olhou pro tampo. Não pra ela.
-
-— Você pode ir, Aurora.
+— Você pode ir, filha.
 
 — Papai.
 
@@ -406,16 +426,22 @@ Olhou pro tampo. Não pra ela.
 
 Aurora ficou de pé. Ficou um segundo a mais do que
 precisava, esperando o pai erguer o rosto. Raj não
-ergueu. Ficou olhando o tampo da escrivaninha.
+ergueu.
 
 Aurora saiu do escritório.
 
 Fechou a porta atrás de si. Encostou as costas na
-parede do corredor de baixo. Fechou os olhos.
-Respirou três vezes, devagar, pelo nariz, do jeito
-que a Madame Solberg tinha ensinado a respirar pra
-não desmaiar em salão. Quando abriu os olhos,
-sabia exatamente o que ia fazer naquela noite.
+parede do corredor de baixo. Respirou três vezes,
+devagar, pelo nariz, como a Madame Solberg tinha
+ensinado a respirar pra não desmaiar em salão.
+Pensou no Lindberg dali a algumas semanas, tirando
+o vestido dela numa casa nova perto do canal, com
+as mãos grandes e úmidas. Pensou que esse homem ia
+ser o primeiro e o único, pelo resto da vida dela,
+se ela deixasse.
+
+Quando parou de respirar contado, sabia exatamente
+o que ia fazer naquela noite.
 
 *
 
@@ -426,18 +452,18 @@ dela, esperando.
 
 Aurora fechou a porta. Encostou nela.
 
-— Josh decidiu sair sozinho. Não foi o papai.
+— Josh decidiu sair sozinho. Não foi o papai. Foi
+porque não aguenta me ver casar com o Lindberg.
 
-Vibeke ergueu uma sobrancelha. Ficou meio segundo
-sem entender. Depois entendeu, e o rosto dela
-ficou meio confuso, meio aliviado, meio
-preocupado, tudo ao mesmo tempo.
+Vibeke ergueu uma sobrancelha. Demorou um pouco a
+entender. Depois entendeu, e o rosto dela ficou
+meio confuso, meio aliviado, meio preocupado, tudo
+ao mesmo tempo.
 
-— Mas o papai não me olhou nos olhos quando eu
-disse o que sinto pelo Josh — continuou Aurora. —
-Não negou que sabia. Falou alguma coisa de irmão
-de consideração e mandou eu sair. — Pausa. —
-Vibeke, eu preciso da sua ajuda.
+— E o papai me proibiu de ir atrás dele —
+continuou Aurora. — Disse que o Lindberg tem olhos
+na cidade toda. — Pausa. — Vibeke, eu preciso da
+sua ajuda.
 
 — Ajuda com o quê?
 
@@ -445,19 +471,19 @@ Vibeke, eu preciso da sua ajuda.
 papai me mostrou o bilhete dele. Ele foi pro
 Regensen, a residência estudantil da universidade.
 
-Vibeke ficou meio segundo sem responder. Depois
-sustentou o olhar.
+Vibeke não respondeu logo. Depois sustentou o
+olhar.
 
 — Tá. Tá. Vamos pensar.
 
-Vibeke levantou da cama. Andou pelo quarto duas
-voltas, do jeito que estava resolvendo coisa de
-muita seriedade. Aurora percebeu naquele momento
-que Vibeke pensava com o corpo todo (andando,
-virando-se, agarrando o próprio cotovelo). Tinha
-visto ela fazer assim duas ou três vezes em Sorø,
-mas só agora Aurora deu nome ao gesto. Depois de
-duas voltas, Vibeke parou na frente dela.
+Vibeke levantou da cama. Deu duas voltas no
+quarto, resolvendo coisa séria. Aurora percebeu
+naquele momento que Vibeke pensava com o corpo
+todo (andando, virando-se, agarrando o próprio
+cotovelo). Tinha visto ela fazer assim duas ou
+três vezes em Sorø, mas só agora Aurora deu nome
+ao gesto. Depois de duas voltas, Vibeke parou na
+frente dela.
 
 — Helle.
 
@@ -485,7 +511,7 @@ ajudar a sair escondido sem ganhar nada em troca.
 Ela vai me ajudar se a gente oferecer alguma
 coisa.
 
-Vibeke pensou meio segundo. Depois sorriu.
+Vibeke pensou um instante. Depois sorriu.
 
 — Os livros da prova do irmão.
 
@@ -497,7 +523,7 @@ volumes por candidato. Custa a metade do salário
 anual da Helle. — Vibeke abriu mais a frase. — A
 gente oferece pagar os livros do irmão. Pelo
 silêncio dela e pela ajuda de hoje à noite. Helle
-não vai ter coragem de negar ajuda..
+não vai ter coragem de negar ajuda.
 
 — E de onde vou tirar dinheiro?
 
@@ -560,7 +586,7 @@ de cabeça que tinha começado na noite anterior
 óbvio que era a dor de cabeça de uma mãe que
 estava entregando a filha para um homem velho
 aproveitador). Raj não saiu do escritório. Vibeke
-desceu três vezes — uma pra ver Helle, uma pra
+desceu três vezes: uma pra ver Helle, uma pra
 trazer chá pra Aurora, uma pra avisar baixo na
 soleira do quarto que tinha conseguido o endereço
 (*"é em frente à porta verde, no Bairro Latino,
@@ -588,19 +614,16 @@ de nome.
 
 Sabia uma coisa.
 
-Sabia que não acreditava que Josh tinha saído de
-casa só pra estudar pra prova. Não acreditava que
-o homem que tinha posto a mão no rosto dela no
-corredor na noite anterior e tinha dito *você é a
-coisa mais importante que já me aconteceu* ia,
-três horas depois, dobrar a calça na mala e sair
-pela porta lateral com pretexto de estudar melhor
-Locke. Josh tinha tido um motivo. E Aurora ia
-exigir o motivo da boca dele.
+Sabia que o pai tinha dito a verdade: Josh tinha
+ido embora porque não aguentava vê-la casar com
+outro. E sabia que ela também não aguentava uma
+coisa. Não aguentava entrar naquela igreja em
+outubro sem nunca ter tido nada que fosse dela.
+Sem ter escolhido nada, nem uma noite.
 
-Era pra isso que ela ia. Pra ouvir, no rosto dele,
-por que ele tinha saído. Pra ele se explicar. Pra
-ela decidir o que fazer depois disso.
+Era pra isso que ela ia. Pra se despedir dele
+direito. E pro que viesse depois, ela ia decidir
+quando estivesse na frente dele.
 
 Quatro horas se arrastaram. Cinco. Seis. A luz no
 canal foi ficando alaranjada, depois rosada,
@@ -633,13 +656,12 @@ segurou Aurora pelos braços, olhou pra ela.
 Aurora desceu a escada com a capa puxada sobre o
 rosto, evitando os degraus que rangiam. O décimo
 segundo rangeu, baixo, e Aurora parou nele um
-segundo, do jeito que Josh tinha parado nele na
-alvorada (ela ia descobrir isso semanas depois,
-quando soubesse de tudo). Atravessou o corredor de
-baixo. Passou pelo escritório do Raj com a porta
-fechada. Passou pela sala de música, ouvindo o
-cravo da mãe três notas mais perto. Entrou na
-cozinha.
+segundo, como Josh tinha parado nele na alvorada
+(ela ia descobrir isso semanas depois, quando
+soubesse de tudo). Atravessou o corredor de baixo.
+Passou pelo escritório do Raj com a porta fechada.
+Passou pela sala de música, ouvindo o cravo da mãe
+três notas mais perto. Entrou na cozinha.
 
 Helle estava lá, na pia, com as costas pra porta,
 lavando alguma coisa que não precisava ser lavada
@@ -658,7 +680,7 @@ Aurora parou meio passo.
 
 Aurora foi.
 
-Saiu pela porta lateral dos criados, a mesma que o
+Saiu pela porta lateral dos criados, a mesma que
 Josh tinha usado pra sair na alvorada (Aurora não
 sabia disso ainda; ia saber depois). Atravessou o
 corredor de serviço escuro, abriu a porta de fora.
@@ -675,12 +697,11 @@ Andou.
 
 Era a primeira vez que ela andava sozinha nas ruas
 de Copenhague à noite. Tinha dezoito anos e onze
-meses, quase dezenove, e em todos os dezoito
-anos da vida dela nunca tinha posto o pé numa rua
-sem alguém do lado (o pai, a mãe, Vibeke, Ingrid,
-o Josh, uma carruagem, alguém). O coração dela
-batia no alto do peito num ritmo que ela não
-conhecia.
+meses, quase dezenove, e em todos os dezoito anos
+da vida dela nunca tinha posto o pé numa rua sem
+alguém do lado (o pai, a mãe, Vibeke, Ingrid, o
+Josh, uma carruagem, alguém). O coração dela batia
+no alto do peito num ritmo que ela não conhecia.
 
 Mas as pernas iam.
 
@@ -717,9 +738,9 @@ suficiente pra ele ver o rosto dela.
 
 — Aksel Holm?
 
-O rapaz ergueu o rosto. Levou meio segundo pra
-processar uma mulher no pátio do Regensen às nove
-e meia da noite. Levantou.
+O rapaz ergueu o rosto. Levou um instante pra
+entender uma mulher no pátio do Regensen às nove e
+meia da noite. Levantou.
 
 — Sou eu.
 
