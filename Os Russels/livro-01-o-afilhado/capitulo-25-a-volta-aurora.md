@@ -48,13 +48,15 @@ Aurora abriu os olhos pro teto escuro.
 
 — Como?
 
-— Aurora. — Vibeke virou meio rosto no travesseiro pra olhar a
-prima de lado. — Eu sou idiota? Eu sou idiota pra muita coisa, eu sei,
-mas eu não sou idiota pra isso. Eu sei desde o jantar do primeiro dia
-em Sorø. Talvez antes. Talvez desde o primeiro jantar que eu fiz na
-Bredgade depois que cheguei, com vocês quatro à mesa: eu olhei pra
-você naquela mesa e vi a forma como você não olhou pra ele. Aurora,
-ninguém não olha tanto pra uma pessoa sem motivo.
+— Aurora. — Vibeke virou meio rosto no travesseiro pra olhar a prima
+de lado. — Eu sou idiota? Eu sou idiota pra muita coisa, eu sei, mas
+eu não sou idiota pra isso. Eu sei desde o jantar do primeiro dia em
+Sorø. Talvez antes. Talvez desde o primeiro jantar que eu participei
+na casa dos seus pais, na Bredgade, com vocês quatro à mesa: eu olhei
+pra você naquela mesa e vi a forma como você não olhou pra ele. E vi
+os olhares de vocês se trombarem e os dois desviarem rápido, você e
+ele, toda vez. Aurora, ninguém não olha tanto pra uma pessoa sem
+motivo.
 
 Aurora ficou um tempo sem responder. Não tinha esperado essa conversa
 naquela noite, embora tivesse esperado essa conversa um dia, e a
