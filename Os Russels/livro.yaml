@@ -199,29 +199,28 @@ revisao:
      "Você vai", "Você tem", "Você sabe", "Você quer", "Você acha"]
 
 # ── Estrutura ────────────────────────────────────────────────
-# O Livro 1 está com o rascunho COMPLETO: 39 capítulos escritos,
-# terminando na coda. O trabalho agora é revisão e refinamento,
-# não escrita nova.
+# O Livro 1 está com o rascunho COMPLETO: 33 capítulos.
+# Em 23/12/2026 a autora encurtou o final: caps 26-33 reescritos
+# (pedido, Regensen, carta, sacristia, altar, Sorø); caps 34-39
+# antigos apagados. Ver decisoes-editoriais.md.
 estrutura:
-  estado: "rascunho completo — em revisão"
-  total_capitulos: 39
+  estado: "rascunho completo — final reescrito, em revisão"
+  total_capitulos: 33
   atos:
     - nome: "Ato I — Chegada e convivência"
       capitulos: [1, 9]
     - nome: "Ato II — Pretendentes, sabotagem, ruptura"
       capitulos: [10, 14]
-    - nome: "Ato III — Quase, queda e rebelião"
+    - nome: "Ato III — Quase, queda e pedido"
       capitulos: [15, 27]
-    - nome: "Ato IV — Clímax"
-      capitulos: [28, 34]
+    - nome: "Ato IV — Despedida, carta e altar"
+      capitulos: [28, 32]
     - nome: "Desfecho"
-      capitulos: [35, 39]
+      capitulos: [33, 33]
 
-  # Diagnóstico de ritmo (agosto/2026): o desfecho é fino.
-  # Média de palavras por capítulo — o livro DESACELERA exatamente
-  # onde deveria acelerar. Alvo de revisão, não regra de escrita.
+  # Diagnóstico de ritmo de agosto/2026 (antes da reescrita do final).
   ritmo_medido:
     "1-14":  4104
     "15-27": 5813
     "28-34": 4551
-    "35-39": 2775   # ← metade da subida; cinco dos seis caps mais curtos do livro
+    "35-39": 2775   # caps antigos, apagados em 23/12/2026

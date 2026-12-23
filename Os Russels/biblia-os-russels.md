@@ -1,5 +1,7 @@
 # Bíblia — Os Russels: Quinlogia
 
+> ⚠️ **23/12/2026: o final foi reescrito (caps 26-33; o livro agora tem 33 capítulos).** Tudo que esta nota diz sobre os caps 26 em diante é do final antigo e está obsoleto até a próxima consolidação. Fonte de verdade: o texto dos capítulos e `decisoes-editoriais.md`.
+
 > Documento canônico do mundo. Atualizar após cada decisão narrativa que afete o cânone.
 > Última consolidação: agosto de 2026, com o rascunho completo (39 capítulos).
 > Consolidação anterior: maio de 2026, com canon dos Caps 16–19 escritos (Vibeke ingênua + Lauritz Brandt + Karoline Bjerg + família Lundgren + as três paredes do Josh + primeiro beijo adiantado para o Cap 19).

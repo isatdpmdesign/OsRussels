@@ -4,7 +4,7 @@ Dois projetos no mesmo repositório, de propósito:
 
 - **Os Russels** — quinlogia de romance histórico (Dinamarca, 1830, estilo
   Bridgerton). Autora: **Isadora**. Livro 1, *O Afilhado*: **rascunho
-  completo, 39 capítulos, em revisão.**
+  completo, 33 capítulos (final reescrito em dez/2026), em revisão.**
 - **OpenBooks** — o SaaS de escrita de ficção que nasce daqui. Briefing em
   `CONTEXTO-OPENBOOKS.md`.
 

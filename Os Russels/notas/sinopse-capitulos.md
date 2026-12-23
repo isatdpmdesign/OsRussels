@@ -1,5 +1,7 @@
 # Sinopse dos Capítulos — O Afilhado
 
+> ⚠️ **23/12/2026: o final foi reescrito (caps 26-33; o livro agora tem 33 capítulos).** Tudo que esta nota diz sobre os caps 26 em diante é do final antigo e está obsoleto até a próxima consolidação. Fonte de verdade: o texto dos capítulos e `decisoes-editoriais.md`.
+
 Resumo cronológico de cada capítulo com eventos, detalhes canônicos e ganchos. Consultar ANTES de escrever ou editar qualquer cena que faça referência a passado da história.
 
 ---

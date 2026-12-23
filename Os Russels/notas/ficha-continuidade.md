@@ -1,5 +1,7 @@
 # Ficha de Continuidade — Os Russels
 
+> ⚠️ **23/12/2026: o final foi reescrito (caps 26-33; o livro agora tem 33 capítulos).** Tudo que esta nota diz sobre os caps 26 em diante é do final antigo e está obsoleto até a próxima consolidação. Fonte de verdade: o texto dos capítulos e `decisoes-editoriais.md`.
+
 > Índice rápido. **Não substitui o texto.** Para citar um fato, sempre confirmar no capítulo (cita `arquivo:linha`). Atualizar ao fechar cada capítulo.
 
 ## Idades (agosto 1830, presente da história)
