@@ -9,6 +9,16 @@ Canal: Romance no bolso. Playlist **O Afilhado** (podcast): `PLMzOeRZnDZOg`.
 4. Metricool `createScheduledPost` (marca isa.fabricadelps, blogId 7677720, rede youtube; não é para crianças; categoria ENTERTAINMENT; isAiGeneratedContent true, porque a imagem e a voz são geradas por IA).
 5. Depois de publicado: Windsor `add_video_to_playlist` (conector youtube, conta 112008) com a playlist acima.
 
+## Palavras-chave de busca (a partir do cap 25)
+Fonte: Pesquisa do YouTube, 29/11 a 26/12/2026, dados trazidos pela Isadora (876 visualizações vindas da busca).
+Termos (visualizações): novelas turcas 57 · novelas turcas em portugues 51 · audiobook 31 · audiolivro romance 29 · audiobook romance 18 · iracema 17 · romance de época 10 · audiobook romance em portugues 9 · audiolivro romance de epoca 9 · audiolivros completos 9 · filmes de epoca romanticos 9 · audiolivros 8.
+
+- **Título:** `Audiolivro de romance de época | O Afilhado – Capítulo N: Título | Audiobook em português` (máx. 100 caracteres; se passar, cortar "em português"). Manter `Capítulo N: Título |`, que os scripts do Spotify leem.
+- **Descrição:** a sinopse continua abrindo. Trocar a linha "Romance de época com slow burn…" por "Audiobook de romance de época em português, com slow burn e tensão contida, no estilo Bridgerton."
+- **Tags:** acrescentar audiobook, audiobook romance, audiobook romance em português, audiolivro romance de época, audiolivros.
+- **Não usar** "novelas turcas", "iracema" nem "filme": não é o que o vídeo entrega (metadado enganoso) e quem vem por aí quase não assiste.
+- **"Completo"** só num vídeo com o livro inteiro, não em capítulo avulso.
+
 ## Estado
 - Caps 1–3: a autora subiu manualmente.
 - Cap 4: publicado 21/11 — https://www.youtube.com/watch?v=DE9zqrxmdx4 (na playlist)
