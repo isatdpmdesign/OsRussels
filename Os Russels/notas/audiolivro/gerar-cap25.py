@@ -90,7 +90,7 @@ SEG = [
  ('k001', 'N', 'Você está ouvindo O Afilhado. Uma produção Romance no Bolso. Capítulo vinte e cinco: A volta.', 1.2),
  ('k002', 'N', 'Este capítulo continua nos olhos de Aurora, na fazenda da família de Josh, em Sorô. No capítulo anterior, Aurora caiu no lago da fazenda e Josh a tirou da água. À noite, no quarto, os dois quase foram longe demais, e pararam: Josh quer falar com o pai dela antes. Agora falta pouco pra volta a Copenhague.', 1.0),
  ('k003', 'N', 'Faltavam treze horas pra carruagem partir quando Vibêke começou a falar. Aurora estava deitada do lado da janela, no quarto da Meridiana, com o cobertor de retalhos até o queixo. Não estava dormindo. Duas noites antes, tinha caído no lago e tinha sido tirada da água pelo Josh. E à noite, com a febre já baixando, ele tinha entrado naquele mesmo quarto com uma xícara de chá. Desde então, o corpo dela se recusava a gastar em sono qualquer hora que ainda restasse em Sorô. Vibêke estava deitada de barriga pra cima, do outro lado da cama. Respirava manso, sem o ronco leve de quando pegava no sono. Aurora conhecia aquela respiração. Vibêke estava acordada, e pensando.', 0.4),
- ('k004', 'VIB', VBN + 'Aurora?', 0.25),
+ ('k004', 'VIB', VBN + 'Aurôra?', 0.25),
  ('k005', 'AU', AUN + 'Vibêke?', 0.3),
  ('k006', 'VIB', VBN + 'Eu sei.', 0.3),
  ('k007', 'AU', AUN + 'Sabe o quê?', 0.3),
@@ -145,7 +145,7 @@ SEG = [
  ('k056', 'N', 'Matias trouxe um livro pequeno, de couro escurecido, da coleção do pai. Na primeira página, na letra larga do Hênrik, estava escrito: Pra Casandra, no Natal de mil oitocentos e doze. E, assinado, só um H.', 0.2),
  ('k057', 'AU', AI + 'Matias, esse livro é da sua mãe.', 0.2),
  ('k058', 'MAT', MTP + 'Ela disse que eu podia dar.', 0.2),
- ('k059', 'N', 'Ele deu de ombros.', 0.15),
+ ('k059', 'N', 'Ele encolheu os ombros.', 0.15),
  ('k060', 'MAT', MTP + 'Disse que poesia é pra quem lê. E a minha mãe não lê poesia.', 0.3),
  ('k061', 'N', 'Aurora se abaixou e beijou a testa dele. Matias ficou vermelho até a raiz do cabelo. Joseph não trouxe presente. Apertou a mão dela um pouco mais do que tinha apertado na chegada.', 0.2),
  ('k062', 'JOSEPH', JSP + 'Quando você voltar, eu te mostro o pasto norte direito.', 0.2),
@@ -236,3 +236,8 @@ if __name__ == "__main__":
     print("TOTAL", f"{len(mix)/SR:.1f}s")
 
 
+
+
+# Cap 25, 1ª geração (29/12). A cota acabou em k085; o resto saiu com a chave nova.
+# Refeitos: k004 k005 k006 k015 k035 k044 (falas noturnas sussurradas, yin 93–108 Hz → AUN/VBN sem sussurro),
+#   k029 k053 k059 ("deu de ombros" → "encolheu os ombros") k068 k074 k087.
