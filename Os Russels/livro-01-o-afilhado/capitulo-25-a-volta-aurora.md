@@ -56,11 +56,12 @@ motivo.
 — Porque não era assunto meu. — Vibeke pegou a mão
 dela por baixo da manta. A mão da prima estava
 quente. — Mas hoje eu vou te contar uma coisa. Na
-tarde do lago, quando você ficou de cama, a
-Casandra me mandou levar o seu chá. Eu peguei a
-xícara, subi a escada e, no patamar, cruzei com o
-Josh. Entreguei a xícara pra ele e disse: leva
-você, eu esqueci uma coisa lá embaixo.
+tarde em que você caiu no lago, quando ficou de
+cama, a Casandra me mandou levar o seu chá. Eu
+peguei a xícara, subi a escada e, no patamar,
+cruzei com o Josh. Entreguei a xícara pra ele e
+disse: leva você, eu esqueci uma coisa lá
+embaixo.
 
 Aurora virou o rosto pra ela.
 
@@ -121,8 +122,8 @@ com quem tem nome. Quase ninguém casa com quem
 ama. E gostar de alguém que gosta de você de
 volta, do mesmo tamanho, é a coisa mais rara que
 existe. O Erik é apaixonado por você, e você não
-sente nada quando ele diz o seu nome. Você tem
-essa coisa rara na mão. Não solta.
+sente nada quando ele diz o seu nome. Você tem na
+mão essa coisa rara com o Josh. Não solta.
 
 Ficaram um tempo caladas, de mão dada por baixo da
 manta. O cheiro de maçã madura entrava pela
@@ -141,8 +142,15 @@ Aurora riu de novo.
 
 — Dorme — disse Vibeke.
 
-Aurora dormiu. Tarde, mas dormiu, sabendo que
-alguém sabia.
+Aurora demorou a dormir. Vibeke sabia. Casandra
+sabia: tinha dado licença ao Josh debaixo do teto
+dela. E, pelas piadas do Dylan, ele sabia também.
+Estava cada vez mais difícil esconder, porque todo
+mundo em volta estava vendo o que ela e Josh
+tinham.
+
+Dormiu tarde, sabendo que não era mais um segredo
+só dos dois.
 
 *
 
@@ -181,9 +189,10 @@ azul-claro.
 entra nessa casa e fica querido.
 
 Era um lenço branco com **A.S.** bordado no canto,
-em fio azul-escuro. As letras tinham o mesmo
-desenho do **J.R.** que Josh carregava na mala
-desde março. Aurora não conseguiu dizer nada.
+em fio azul-escuro: A de Aurora, S de Svensson. As
+letras tinham o mesmo desenho do **J.R.**, de Josh
+Russel, que Josh carregava na mala desde março.
+Aurora não conseguiu dizer nada.
 Casandra beijou a testa dela e soltou.
 
 Meridiana trouxe um vaso de barro com uma muda de
@@ -205,7 +214,8 @@ de 1812. H.*
 — Matias, esse livro é da sua mãe.
 
 — Ela disse que eu podia dar. — Ele deu de ombros.
-— Disse que poesia é pra quem lê.
+— Disse que poesia é pra quem lê. E a minha mãe
+não lê poesia.
 
 Aurora se abaixou e beijou a testa dele. Matias
 ficou vermelho até a raiz do cabelo.
@@ -268,8 +278,8 @@ Josh não disse nada, mas também não ajudou a
 recusar.
 
 Aurora atravessou e sentou do lado dele. O banco
-não era feito pra um rapaz de quase um metro e
-oitenta com ombro de quem racha lenha e mais uma
+não era feito pra um rapaz de um metro e oitenta e
+cinco, com ombro de quem racha lenha e mais uma
 moça do lado. O ombro dela encostou no dele. A
 coxa dela encostou na dele. Vibeke esticou as
 pernas no banco da frente, sorriu satisfeita e
@@ -312,7 +322,8 @@ Josh.
 
 Pensou em soltar a mão dele antes que ele
 acordasse. Vibeke viu o pensamento passar pelo
-rosto dela e balançou a cabeça: não solta. Depois
+rosto dela e balançou a cabeça, como quem dizia:
+não solta. Depois
 deitou de novo e fingiu que dormia.
 
 Ninguém ia contar à Eleonora nem ao Raj que a
@@ -337,8 +348,11 @@ tinha acontecido enquanto ela estava fora.
 
 O pai estava com as mãos cruzadas nas costas e o
 queixo baixo, como ficava quando tinha uma notícia
-ruim pra dar. A mãe tinha olheiras e não tinha
-escondido com pó. A Eleonora sempre escondia.
+ruim pra dar. A mãe tinha olheiras, e não tinha
+escondido com pó. Isso não era da Eleonora. Ela
+sempre escondia qualquer traço de cansaço: pra
+Eleonora, uma senhora com cara de cansada era
+falta de etiqueta.
 
 Josh desceu e deu a mão pra ela descer. Aurora
 pisou na pedra fria da Bredgade com a muda no

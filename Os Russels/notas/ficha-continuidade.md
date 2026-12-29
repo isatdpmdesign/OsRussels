@@ -26,7 +26,7 @@
 ## Descrições físicas (síntese)
 
 - **Aurora**: mestiça indo-dinamarquesa, ~1,61m, pele âmbar-bronze, cabelos grossos escuros ondulados até meio das costas, olhos castanho-mel/âmbar (dourados ao sol), lábios cheios, cheiro de **jasmim e canela** | `biblia:114-122`
-- **Josh**: dinamarquês, ~1,80m, **loiro quase ruivo**, olhos verdes que ficam alaranjados, barba loira-alaranjada, corpo de trabalho no campo, **mãos brutas** (calo de machado, nó dos dedos com arranhão antigo da pérgola de maio), sorriso torto "cara de idiota satisfeito" | `biblia:67`, `cap05:147,189`, `cap02:165`
+- **Josh**: dinamarquês, **1,85 m** (autora, 28/12, cap 25), **loiro quase ruivo**, olhos verdes que ficam alaranjados, barba loira-alaranjada, corpo de trabalho no campo, **mãos brutas** (calo de machado, nó dos dedos com arranhão antigo da pérgola de maio), sorriso torto "cara de idiota satisfeito" | `biblia:67`, `cap05:147,189`, `cap02:165`
 - **Joseph**: **ruivo de verdade** (mais ruivo que Josh, cabelo e barba puxados pra cobre), **olhos azuis**, mais alto que Josh, mais quadrado nos ombros, sério-respeitoso, "homem da casa" | `cap22:97` (corrigido)
 - **Meridiana**: loira, cabelo preso meio caindo, olhos verdes (mesmo verde de Josh, mais claros), descalça no pomar, **cheiro de maçã e terra molhada** | `cap02:49`, `cap22`
 - **Dylan**: cabelos loiros escuros bagunçados, olhos verdes, **riso seco do pai (Henrik)**, canivete afiadíssimo | `cap20:143`, `cap22`
