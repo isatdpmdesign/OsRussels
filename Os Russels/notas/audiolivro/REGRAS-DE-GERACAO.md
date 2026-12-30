@@ -423,3 +423,9 @@ com o texto; razão abaixo de 0,85 = ouvir e refazer. Tom do Josh acima de
 - Pedido íntimo da Aurora ("Me beija") usa `AUB` (baixinho, quase sussurro, contido, tímido e decidido), no tom do "Eu sei" que vem logo depois. No bloco saiu banal, "como bom dia".
 - O lago: primeiro a respiração desesperada do Josh na narração, depois "Olha pra mim, Aurora", só então o "Tô… tô" da Aurora. Resposta de cabeça vai narrada ("Aurora balançou a cabeça, que sim"), não falada.
 - O `JG` sai com o tom certo, mas **lento demais**. Em `gerar-capNN.py`, o dict `ACEL` corta as pausas longas e aplica `atempo` (1.22 no cap 24), o que acelera sem mudar o tom. Aprovado: o "Me beija" do cap 24 = take h126_c2.
+
+### Cochicho só na abertura de cena noturna (autora, 30/12, cap 25)
+
+- Conversa de cama no escuro: cochicho só nas primeiras falas (cap 25: até "Porque não era assunto meu"). Daí em diante, **voz baixa e falada**, no tom dessa fala. Cochicho o diálogo inteiro cansa.
+- "Baixinho", "de noite", "no escuro" no prefixo puxam sussurro. Para voz baixa sem cochicho: `AUF`/`VBF` ("em tom baixo e íntimo, com a voz falada, nunca sussurrada").
+- Conferir por máquina com o pyin: a fração de quadros com voz tem que ficar acima de 0,6. Cochicho dá perto de 0. `retake25.py` refaz a fala até passar.

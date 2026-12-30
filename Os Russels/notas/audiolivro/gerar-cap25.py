@@ -83,8 +83,10 @@ AUB = "Diga em português do Brasil, com sotaque brasileiro, voz de moça de dez
 AUT = "Diga em português do Brasil, com sotaque brasileiro, voz de moça de dezoito anos, tossindo, sem fôlego, fraca: "
 AUN = "Diga em português do Brasil, com sotaque brasileiro, voz de moça de dezoito anos, de noite, no escuro do quarto, em voz baixa mas falando normal, sem sussurrar: "
 VBN = "Diga em português do Brasil, com sotaque brasileiro, voz de moça, de noite, cúmplice e carinhosa, em voz baixa mas falando normal, sem sussurrar: "
-VBG = "Diga em português do Brasil, com sotaque brasileiro, baixinho, com a voz mais baixa e séria, confessando um segredo: "
+VBG = "Diga em português do Brasil, com sotaque brasileiro, voz de moça, de noite, séria, confessando um segredo, em voz baixa mas falando normal, sem sussurrar: "
 VBR = "Diga em português do Brasil, com sotaque brasileiro, brincalhona, mandona e animada: "
+AUF = "Diga em português do Brasil, com sotaque brasileiro, voz de moça de dezoito anos, em tom baixo e íntimo, com a voz falada, nunca sussurrada: "
+VBF = "Diga em português do Brasil, com sotaque brasileiro, voz de moça, em tom baixo e íntimo, carinhosa, com a voz falada, nunca sussurrada: "
 RAJP = "Diga com voz de homem de cinquenta anos, grave, sério e contido, de quem tem uma notícia difícil pra dar: "
 SEG = [
  ('k001', 'N', 'Você está ouvindo O Afilhado. Uma produção Romance no Bolso. Capítulo vinte e cinco: A volta.', 1.2),
@@ -103,7 +105,7 @@ SEG = [
  ('k014', 'AU', AUN + 'Por que você nunca falou nada?', 0.3),
  ('k015', 'VIB', VBN + 'Porque não era assunto meu.', 0.2),
  ('k016', 'N', 'Vibêke pegou a mão dela por baixo da manta. A mão da prima estava quente.', 0.2),
- ('k017', 'VIB', VBN + 'Mas hoje eu vou te contar uma coisa. Na tarde em que você caiu no lago, quando ficou de cama, a Casandra me mandou levar o seu chá. Eu peguei a xícara, subi a escada e, no patamar, cruzei com o Josh. Entreguei a xícara pra ele e disse: leva você, eu esqueci uma coisa lá embaixo.', 0.3),
+ ('k017', 'VIB', VBF + 'Mas hoje eu vou te contar uma coisa. Na tarde em que você caiu no lago, quando ficou de cama, a Casandra me mandou levar o seu chá. Eu peguei a xícara, subi a escada e, no patamar, cruzei com o Josh. Entreguei a xícara pra ele e disse: leva você, eu esqueci uma coisa lá embaixo.', 0.3),
  ('k018', 'N', 'Aurora virou o rosto pra ela. E Vibêke continuou:', 0.2),
  ('k019', 'VIB', VBN + 'Eu não tinha esquecido nada. Voltei pra cozinha, fiquei conversando com a Casandra sobre pão e queijo de cabra, e só subi quando achei que o Josh já tinha tido tempo.', 0.3),
  ('k020', 'N', 'Aurora disse:', 0.15),
@@ -113,24 +115,24 @@ SEG = [
  ('k024', 'N', 'Aurora riu pelo nariz, o riso curto de quem foi pega.', 0.2),
  ('k025', 'AU', AUN + 'Por que você fez isso?', 0.4),
  ('k026', 'N', 'Vibêke demorou a responder. Quando respondeu, a voz tinha baixado. Aurora ainda não tinha ouvido aquela voz na prima.', 0.2),
- ('k027', 'VIB', VBG + 'Porque eu sei o que é. Eu sei o que é uma vontade que toma conta da cabeça e faz a gente esquecer tudo o que aprendeu de pequena. Eu vivi isso.', 0.3),
+ ('k027', 'VIB', VBF + 'Porque eu sei o que é. Eu sei o que é uma vontade que toma conta da cabeça e faz a gente esquecer tudo o que aprendeu de pequena. Eu vivi isso.', 0.3),
  ('k028', 'N', 'Aurora perguntou baixinho:', 0.15),
  ('k029', 'AU', AUN + 'Com o Láuritz?', 0.3),
  ('k030', 'VIB', VBG + 'Na colheita do outono passado. Ele estava ajudando a família dele com o trigo, perto das terras do meu pai, e eu levei pão e queijo pros homens. Ele me acompanhou na volta, e a gente conversou sozinho pela primeira vez. E eu soube naquele dia, antes de qualquer beijo, que, se eu não ficasse com ele, ia passar a vida procurando um pedaço dele em todo mundo.', 0.3),
  ('k031', 'N', 'Vibêke respirou.', 0.2),
- ('k032', 'VIB', VBG + 'Depois disso, ele foi na minha casa duas vezes por semana, até a primavera. E nem sempre a gente só conversou, Aurora. Eu deixei. Eu quis. Por isso eu tenho certeza. Eu vou casar com o Láuritz, mesmo que ele demore três anos pra pedir, mesmo que a mamãe tente me fazer querer casar com outro rapaz.', 0.3),
+ ('k032', 'VIB', VBF + 'Depois disso, ele foi na minha casa duas vezes por semana, até a primavera. E nem sempre a gente só conversou, Aurora. Eu deixei. Eu quis. Por isso eu tenho certeza. Eu vou casar com o Láuritz, mesmo que ele demore três anos pra pedir, mesmo que a mamãe tente me fazer querer casar com outro rapaz.', 0.3),
  ('k033', 'N', 'Aurora disse:', 0.15),
- ('k034', 'AU', AUN + 'Você nunca me contou.', 0.3),
- ('k035', 'VIB', VBG + 'Não tinha motivo. Hoje eu tive.', 0.2),
+ ('k034', 'AU', AUF + 'Você nunca me contou.', 0.3),
+ ('k035', 'VIB', VBF + 'Não tinha motivo. Hoje eu tive.', 0.2),
  ('k036', 'N', 'Vibêke apertou a mão dela.', 0.2),
- ('k037', 'VIB', VBN + 'Eu te contei pra você saber que eu sei do que estou falando. Vive isso, Aurora. O que aconteceu naquele quarto, e o que vier em Copenhague. Olha em volta: as moças da sua idade casam com quem o pai escolhe, com quem tem terra, com quem tem nome. Quase ninguém casa com quem ama. E gostar de alguém que gosta de você de volta, do mesmo tamanho, é a coisa mais rara que existe. O Érik é apaixonado por você, e você não sente nada quando ele diz o seu nome. Você tem na mão essa coisa rara com o Josh. Não solta.', 0.4),
+ ('k037', 'VIB', VBF + 'Eu te contei pra você saber que eu sei do que estou falando. Vive isso, Aurora. O que aconteceu naquele quarto, e o que vier em Copenhague. Olha em volta: as moças da sua idade casam com quem o pai escolhe, com quem tem terra, com quem tem nome. Quase ninguém casa com quem ama. E gostar de alguém que gosta de você de volta, do mesmo tamanho, é a coisa mais rara que existe. O Érik é apaixonado por você, e você não sente nada quando ele diz o seu nome. Você tem na mão essa coisa rara com o Josh. Não solta.', 0.4),
  ('k038', 'N', 'Ficaram um tempo caladas, de mão dada por baixo da manta. O cheiro de maçã madura entrava pela janela, como tinha entrado todas as noites. Até que Aurora chamou:', 0.2),
  ('k039', 'AU', AUN + 'Vibêke.', 0.2),
  ('k040', 'VIB', VBN + 'Hum.', 0.2),
- ('k041', 'AU', AUN + 'Obrigada.', 0.3),
- ('k042', 'VIB', VBN + 'Por favor. Não diz isso. Eu vou ter que pular fora dessa cama se você for sentimental comigo.', 0.3),
+ ('k041', 'AU', AUF + 'Obrigada.', 0.3),
+ ('k042', 'VIB', VBF + 'Por favor. Não diz isso. Eu vou ter que pular fora dessa cama se você for sentimental comigo.', 0.3),
  ('k043', 'N', 'Aurora riu de novo. E Vibêke disse:', 0.15),
- ('k044', 'VIB', VBN + 'Dorme.', 0.4),
+ ('k044', 'VIB', VBF + 'Dorme.', 0.4),
  ('k045', 'N', 'Aurora demorou a dormir. Vibêke sabia. Casandra sabia: tinha dado licença ao Josh debaixo do teto dela. E, pelas piadas do Dylan, ele sabia também. Estava cada vez mais difícil esconder, porque todo mundo em volta estava vendo o que ela e Josh tinham. Dormiu tarde, sabendo que não era mais um segredo só dos dois.', 1.2),
  ('k046', 'N', 'No café da última manhã, ninguém falou muito. Casandra fez o pão sozinha. Matias mexia a colher no leite, sem beber. Dylan não fez nenhuma piada. Joseph comeu como sempre, calado como os outros. Do outro lado da mesa, Josh olhou pra Aurora com a cara aberta que ele tinha em Sorô. Ela sabia que, em duas horas, ele ia guardar aquela cara de novo, junto com a camisa de gola alta e a cortesia de hóspede da Brédigueide. Casandra se levantou primeiro.', 0.2),
  ('k047', 'CAS', CASP + 'Josh, vem cá um instante. Quero falar com você no quarto.', 0.4),
@@ -241,3 +243,4 @@ if __name__ == "__main__":
 # Cap 25, 1ª geração (29/12). A cota acabou em k085; o resto saiu com a chave nova.
 # Refeitos: k004 k005 k006 k015 k035 k044 (falas noturnas sussurradas, yin 93–108 Hz → AUN/VBN sem sussurro),
 #   k029 k053 k059 ("deu de ombros" → "encolheu os ombros") k068 k074 k087.
+# 30/12 (autora): cochicho só até k015; de k017 a k044 voz baixa falada (AUF/VBF), conferida por pyin (vozeado ≥ 0,6).
