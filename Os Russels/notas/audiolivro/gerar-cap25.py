@@ -141,13 +141,13 @@ SEG = [
  ('k050', 'CAS', CASP + 'Bordei ontem à noite. Eu só faço isso pra quem entra nessa casa e fica querido.', 0.3),
  ('k051', 'N', 'Era um lenço branco, com as iniciais A, S, bordadas no canto, em fio azul-escuro. A de Aurora, S de Svensson. As letras tinham o mesmo desenho do J, R, de Josh Rássel, que Josh carregava na mala desde março. Aurora não conseguiu dizer nada. Casandra beijou a testa dela, e soltou. Meridiana trouxe um vaso de barro com uma muda de macieira de três folhas.', 0.2),
  ('k052', 'MER', MERD + 'É filha da Berta. Pra plantar na Brédigueide. Macieira é igual gente: se a terra trata direito, ela aceita morar onde for.', 0.2),
- ('k053', 'N', 'Aurora respondeu:', 0.15),
+ ('k053', 'N', 'E Aurora disse:', 0.15),
  ('k054', 'AU', AI + 'Vou plantar do lado das roseiras.', 0.2),
  ('k055', 'MER', MERD + 'Eu sei. Já tinha imaginado lá.', 0.4),
  ('k056', 'N', 'Matias trouxe um livro pequeno, de couro escurecido, da coleção do pai. Na primeira página, na letra larga do Hênrik, estava escrito: Pra Casandra, no Natal de mil oitocentos e doze. E, assinado, só um H.', 0.2),
  ('k057', 'AU', AI + 'Matias, esse livro é da sua mãe.', 0.2),
  ('k058', 'MAT', MTP + 'Ela disse que eu podia dar.', 0.2),
- ('k059', 'N', 'Ele encolheu os ombros.', 0.15),
+ ('k059', 'N', 'Ele deu de ombros.', 0.15),
  ('k060', 'MAT', MTP + 'Disse que poesia é pra quem lê. E a minha mãe não lê poesia.', 0.3),
  ('k061', 'N', 'Aurora se abaixou e beijou a testa dele. Matias ficou vermelho até a raiz do cabelo. Joseph não trouxe presente. Apertou a mão dela um pouco mais do que tinha apertado na chegada.', 0.2),
  ('k062', 'JOSEPH', JSP + 'Quando você voltar, eu te mostro o pasto norte direito.', 0.2),
@@ -173,7 +173,9 @@ SEG = [
  ('k082', 'VIB', VBR + 'Pelo amor de Deus, Aurora. Vai pro outro banco.', 0.3),
  ('k083', 'N', 'Josh não disse nada, mas também não ajudou a recusar. Aurora atravessou e sentou do lado dele. O banco não era feito pra um rapaz de um metro e oitenta e cinco, com ombro de quem racha lenha, e mais uma moça do lado. O ombro dela encostou no dele. A coxa dela encostou na dele. Vibêke esticou as pernas no banco da frente, sorriu satisfeita e fechou os olhos. A carruagem rangia. Os campos de centeio passavam pela janela. A mão de Aurora desceu pro banco, entre os dois. A de Josh, que estava aberta em cima do joelho, desceu também e encontrou a dela. Os dedos dele entraram nos dela, devagar. O polegar começou a ir e voltar nas costas da mão dela, um centímetro pra lá, um centímetro pra cá. Aurora encostou a cabeça no ombro dele. Josh soltou o ar de uma vez, e o ombro desceu um pouco, pra ela caber. Ela dormiu assim.', 1.2),
  ('k084', 'N', 'Acordou com um solavanco. Sentiu o ombro quente debaixo da bochecha, a mão dele ainda fechada na dela, a respiração lenta dele. Josh tinha dormido também. E sentiu que alguém olhava. Vibêke estava acordada, apoiada no cotovelo, olhando pros dois sabe-se lá desde quando. Quando viu que Aurora tinha acordado, abriu a boca num ó enorme e sem som, tampou a boca com as duas mãos, e bateu três palmas mudas no ar. Depois pôs as mãos no peito e apontou pros dois. Aurora apertou os lábios pra não rir e acordar o Josh. Pensou em soltar a mão dele antes que ele acordasse. Vibêke viu o pensamento passar pelo rosto dela, e balançou a cabeça, como quem dizia: não solta. Depois deitou de novo e fingiu que dormia. Ninguém ia contar à Eleonora nem ao pai de Aurora que a filha deles tinha entrado em Copenhague de mão dada com o afilhado do pai. Vibêke tinha decidido isso sem dizer uma palavra.', 1.2),
- ('k085', 'N', 'Josh acordou quando a carruagem trocou o cascalho pelo calçamento da cidade. Soltou a mão dela sem pressa, e cada um foi pro seu canto do banco. Vibêke acordou logo depois, reclamando do pescoço e jurando que tinha dormido a viagem inteira. A carruagem entrou na Brédigueide no fim da tarde. Aurora viu o tijolo vermelho, a aldrava de leão. E viu o pai e a mãe esperando na soleira. Pela cara dos dois, soube na hora que alguma coisa tinha acontecido enquanto ela estava fora. O pai estava com as mãos cruzadas nas costas e o queixo baixo, como ficava quando tinha uma notícia ruim pra dar. A mãe tinha olheiras, e não tinha escondido com pó. Isso não era da Eleonora. Ela sempre escondia qualquer traço de cansaço: pra Eleonora, uma senhora com cara de cansada era falta de etiqueta. Josh desceu e deu a mão pra ela descer. Aurora pisou na pedra fria da Brédigueide com a muda no colo, o lenço no bolso e o livro do Hênrik debaixo do braço.', 0.2),
+ ('k085a', 'N', 'TAKE', 0.35),  # k085 original 0–44,6 s (até "não tinha escondido com pó")
+ ('k085b', 'N', 'TAKE', 0.4),   # 'Isso não era da Eleonora. Ela sempre escondia qualquer traço de cansaço: pra Eleonora, uma senhora com cara de cansada era falta de etiqueta.' (refeito: saía "Elonóra")
+ ('k085c', 'N', 'TAKE', 0.2),   # k085 original 54,5 s–fim ("Josh desceu e deu a mão...")
  ('k086', 'AU', AI + 'Papai.', 0.2),
  ('k087', 'RAJ', RAJP + 'Filha.', 0.2),
  ('k088', 'N', 'O pai a abraçou demorado. Quando soltou, disse sem rodeio:', 0.15),
@@ -244,3 +246,4 @@ if __name__ == "__main__":
 # Refeitos: k004 k005 k006 k015 k035 k044 (falas noturnas sussurradas, yin 93–108 Hz → AUN/VBN sem sussurro),
 #   k029 k053 k059 ("deu de ombros" → "encolheu os ombros") k068 k074 k087.
 # 30/12 (autora): cochicho só até k015; de k017 a k044 voz baixa falada (AUF/VBF), conferida por pyin (vozeado ≥ 0,6).
+# 30/12 (autora): k021 'chá' (saía 'ché'), k053 'E Aurora disse' ('respondeu' saía 'respongueu'), k059 'deu de ombros' (take v1), k085 dividido para refazer só 'Eleonora'.
