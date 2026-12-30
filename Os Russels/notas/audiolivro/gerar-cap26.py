@@ -162,7 +162,7 @@ SEG = [
  ('m068', 'JOSHS', JP + 'O senhor tem.', 0.3),
  ('m069', 'N', 'E a voz saiu de alguém que ele não conhecia.', 1.2),
  ('m070', 'N', 'Aurora estava na escada. Tinha descido até o patamar e parado ali, com uma mão no corrimão, esperando a vez dela. Quando a porta do escritório abriu e Josh saiu, ela levantou o rosto, e ele viu o momento exato em que ela leu a cara dele. Ela não perguntou nada. Ele não disse nada. Passou por ela no degrau, tão perto que o braço dele roçou na manga do vestido dela, e o cheiro dela veio atrás dele até o alto da escada. O padrinho chamou da porta, com a voz mais cansada que Josh já tinha ouvido:', 0.2),
- ('m071', 'RAJ', RAJE + 'Aurôra. Vem, filha.', 0.3),
+ ('m071', 'RAJ', 'TAKE', 0.3),  # 'Vem, filha.' recortado do take original: o 'Aurôra' saía 'Maurora'; a narração já diz que ele chamou,
  ('m072', 'N', 'Josh entrou no quarto leste e fechou a porta.', 1.2),
  ('m073', 'N', 'A carta continuava no canto da escrivaninha. Pra quando precisasse de coragem. A mãe tinha escrito aquilo em março, sem saber de Líndberg nem de navio nenhum. Coragem ele tinha tido: tinha pedido a moça, e dito a verdade inteira. E tinha ouvido não. Nenhuma carta de mãe pagava dezoito mil e seiscentos rigsdáler. Josh abriu a mala que ainda nem tinha desfeito. Afastou as camisas, o terno que a mãe tinha passado pra viagem, o livro de botânica, e enfiou a carta lá no fundo, embaixo de tudo. Fechou a mala. Empurrou pra debaixo da cama com o pé. Depois sentou no chão, com as costas na cama, porque não confiava em ficar em pé.', 0.4),
  ('m074', 'N', 'Lá embaixo, a porta do escritório ficou fechada um tempo longo. Abriu. Ele ouviu os passos da Aurora na escada, devagar, e ouviu o décimo segundo degrau ranger debaixo dela. Naquela noite, ela nem tentou pular. Ouviu a porta do quarto dela fechar. E depois ouviu Aurora chorar. Baixinho, de rosto enfiado no travesseiro, pra casa não ouvir. Chegava nele mesmo assim, atravessando o corredor e as duas portas.', 0.4),
@@ -227,3 +227,7 @@ if __name__ == "__main__":
 
 
 
+
+
+# Cap 26, 1ª geração (30/12). m074 refeito (12º degrau range). Takes trocados: m039 'Ao Líndberg' (o 1º saiu com 227 Hz, voz de moça; v2 = 89 Hz),
+#   m056 'Ele ameaçou a Aurôra' (v1; o 1º dizia 'Urora'), m071 recortado. A cota acabou antes de refazer m019 ('Josh engoliu').
