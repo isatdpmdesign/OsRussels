@@ -334,9 +334,10 @@ porque não confiava em ficar em pé.
 
 Lá embaixo, a porta do escritório ficou fechada um
 tempo longo. Abriu. Ele ouviu os passos da Aurora
-na escada, devagar, e contou: ela pulou o décimo
-segundo degrau, como sempre pulava, até numa noite
-dessas. Ouviu a porta do quarto dela fechar.
+na escada, devagar, e ouviu o décimo segundo
+degrau ranger debaixo dela. Naquela noite, ela
+nem tentou pular. Ouviu a porta do quarto dela
+fechar.
 
 E depois ouviu Aurora chorar.
 
